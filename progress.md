@@ -2291,3 +2291,79 @@ Değerlendirme protokolü NB32/NB39/NB46 ile birebir aynı: f1_raw / f1_8020 / m
 
 **Sonraki adım:** 63k hattı (NB50-54) tamamlandı. Odak yarışma paneli çalışmasına (CFTR/KANSER/PAH/MASTER, PAH Bayes-tavanı çelişkisi en yüksek öncelik) geri dönecek.
 
+## NB55 — 63k Genis Veri: Single-Score Baseline Tablosu (Table 1) ve Makale İddia Doğrulama (2026-09-14, v2 düzeltildi) ✅
+
+**Amaç:** Bir akademik makale taslağında ("Table 1" / attribution bölümü) yer alan ama repoda hiçbir notebook tarafından hesaplanmamış sayıları (DITTO tek-başına F1/hata/AUC, model-vs-DITTO hata oranı, AF≥0.01 stratumu, ID-quintile stabilitesi) NB54'ün sabit split ve final sonuçlarını referans alarak **gerçekten hesaplamak** ve makale iddialarıyla karşılaştırmak. Model YENİDEN EĞİTİLMEDİ — `results/v35_63k_final/nb54_split_indices.json` ve `nb54_final_results.json` olduğu gibi yüklendi.
+
+**⚠️ v1→v2 düzeltmesi:** İlk sürümde iki gerçek hata vardı, koordinatör geri bildirimiyle düzeltildi:
+1. **AF sütunu yanlıştı.** İlk sürüm `gnomad4__af`'in test setinde %88.9 eksik olması nedeniyle `gnomad__af` (v2) fallback'ine geçmişti. Ama makale açıkça **gnomAD v4** referans alıyor ve `gnomad4__af` parquette mevcut (tüm missense sette sadece %11 eksik dolaylı yoldan kontrol edildiğinde de tutarlı). Doğru sütunla (v4, birincil) tekrar koşulunca **AF≥0.01 iddiası makaleyle BİREBİR eşleşti**: n=1019, 0 patojenik — v2 ile hesaplanan "n=1579/7680, 1–3 patojenik" YANLIŞTI (yanlış sütun kullanımının sonucuydu).
+2. **"184 hata" rakamının kök nedeni bulundu.** 0.9799 aslında DITTO'nun **train F1'i**dir (train-seçili threshold=0.87'de eğitim setinde hesaplanan F1=0.97991), test F1'i değil. Gerçek test F1=0.9782, test hata sayısı=199. 184 hata hiçbir test-threshold'unda üretilmiyor (test-optimal eşik=0.768'de bile 192 hata) — bu da makalenin train değerini test değeri olarak raporladığı hipotezini doğruluyor.
+
+**1. Single-score baseline tablosu (Table 1, test seti, n=12194):**
+
+| Skor | Test F1 | Hata | AUC | AUC-PR |
+|---|---|---|---|---|
+| LGBM (bizim model) | 0.9902 | 89 | 0.9945 | 0.9889 |
+| DITTO | 0.9782 | 199 | 0.9966 | 0.9930 |
+| MetaRNN | 0.9632 | 333 | 0.9961 | 0.9936 |
+| ClinPred | 0.9605 | 356 | 0.9942 | 0.9903 |
+| BayesDel | 0.9428 | 511 | 0.9933 | 0.9889 |
+| REVEL | 0.9089 | 817 | 0.9771 | 0.9627 |
+| MISTIC | 0.8886 | 1010 | 0.9640 | 0.9515 |
+| AlphaMissense | 0.8617 | 1245 | 0.9577 | 0.9359 |
+| PrimateAI | 0.7396 | 2684 | 0.8693 | 0.7786 |
+
+(floor F1(test)=0.5430; tabloda 14 skorun tamamı var, `nb55_single_score_table.csv`'de tam liste.) **Dikkat çeken ek bulgu:** DITTO ve MetaRNN, modelden **daha yüksek AUC/AUC-PR**'a sahip — yani "model daha iyi karar veriyor (F1/hata) ama daha iyi sıralamıyor (AUC)" tezi veriyle güçlü şekilde destekleniyor, bu makalenin argümanını zayıflatmıyor, güçlendiriyor.
+
+**2. ID-quintile stabilite analizi:** `clinvar__id` missense parquette yok; `full_63k.parquet`'ten `base__so=='MIS'` filtresiyle yeniden türetilip `(chrom,pos,ref,alt)` anahtarıyla hizalandı (60970/60970 satır eşleşti, 200 satırlık örneklem kontrolünde 0 uyumsuzluk). Sonuç: DITTO AUC en eski quintile=0.9960, en yeni quintile=0.9954 (fark=-0.0006) — **yön makalenin iddiasıyla tutarlı** (eski > yeni), mutlak değerler (makale: 0.9970/0.9958) küçük farkla örtüşüyor.
+
+**3. Rare-stratum (AF) analizi — DÜZELTİLDİ (gnomAD v4 birincil, v2 ikincil/karşılaştırma):** `gnomad4__af` (v4, makalenin referans aldığı sürüm) ile AF≥0.01 stratumu **tüm missense sette n=1019, 0 patojenik — makale iddiasıyla BİREBİR eşleşiyor**; test alt-kümesinde de 0 patojenik. `gnomad__af` (v2, ikincil/karşılaştırma) ile aynı stratum **farklı sonuç** veriyor (tüm sette n=7680, 3 patojenik; test'te n=1579, 1 patojenik) — hangi gnomAD sürümünün kullanıldığı sonucu kökten değiştiriyor, bu ayrı bir metodolojik bulgu (makale hangi sürümü kullandığını netleştirmeli).
+
+**⭐ En önemli bulgu (v2, düzeltilmiş): makale iddialarının 5/7'si BİREBİR/tolerans dahilinde doğrulandı, kalan 2'si ("0.9799 F1" ve "184 hata") aynı kökten kaynaklanan tek bir hata:**
+
+| İddia | Makale | Gerçek | Sonuç |
+|---|---|---|---|
+| DITTO AUC | 0.9965 | 0.9966 | ✅ |
+| Model ≈ DITTO hatasının yarısı | ~0.5 | 0.4472 (89/199) | ✅ |
+| Model daha iyi sıralamıyor | — | AUC farkı −0.0021 (DITTO önde) | ✅ |
+| DITTO quintile stabilitesi | 0.9970 → 0.9958 | 0.9960 → 0.9954 | ✅ yön doğru |
+| AF≥0.01: n=1019, 0 patojenik | n=1019, 0 | gnomAD v4: n=1019, 0 | ✅ **birebir** |
+| DITTO F1 = 0.9799 | test F1 iddiası | bu aslında **train F1**; gerçek test F1=0.9782 | ❌ |
+| DITTO 184 hata | 184 | 199 (184 hiçbir test-threshold'da çıkmıyor) | ❌ |
+
+Kalan 2 hata, **tek bir kök nedenden** geliyor: makale DITTO'nun train-set F1'ini (threshold=0.87'de 0.9799) test F1'i sanmış. Düzeltme basit: metni "F1=0.9782, 199 hata" olarak güncellemek yeterli; hata oranı argümanı (89/199=0.447≈yarısı) bundan etkilenmiyor, hatta biraz güçleniyor.
+
+**Çıktılar:** `results/v36_63k_single_score/` (nb55_single_score_table.csv = Table 1, nb55_id_quintile.csv, nb55_af_strata.csv — artık `af_column`/`af_version` sütunuyla v4/v2 ayrımı içeriyor, nb55_claims_comparison.csv, nb55_summary.json, nb55_summary.png), `reports/NB55_single_score_report.pdf`, `notebooks/55_63k_single_score_baselines.ipynb`.
+
+**Yan not (ortam):** Notebook çalıştırılırken `fpdf` (eski PyFPDF 1.7.2) ve `fpdf2` (2.8.7) aynı ortamda çakışıyordu (aynı `fpdf` namespace'ini paylaşıyorlar) ve bu, `multi_cell` sonrası `x` imlecinin sağ kenarda kalıp bir sonraki `multi_cell` çağrısını "Not enough horizontal space" hatasıyla patlatmasına yol açıyordu (deprecated `ln=True` parametresi bu senaryoda x'i sıfırlamıyor). Düzeltme: eski `fpdf` paketi kaldırıldı, `fpdf2` 2.8.8'e yükseltildi, tüm `cell`/`multi_cell` çağrılarında `ln=True` yerine açık `new_x=XPos.LMARGIN, new_y=YPos.NEXT` kullanıldı ve her tablo satırından önce `set_x(self.l_margin)` eklendi. Bu, bundan sonraki fpdf2 tabanlı raporlar için de geçerli bir düzeltme (NB56'da da aynı hata çıktı, aynı şekilde düzeltildi).
+
+**Sonraki adım:** Makale taslağındaki Table 1 ve ilgili cümleler NB55 v2'nin gerçek sayılarına göre güncellenmeli: (a) DITTO F1/hata → 0.9782/199 (train-test karışıklığı açıklamasıyla), (b) AF≥0.01 iddiası zaten doğru ama hangi gnomAD sürümünün (v4) kullanıldığı metinde açıkça belirtilmeli.
+
+## NB56 — 63k Genis Veri: ID/Literatür Sızıntı Denetimi ve Yeniden-Koşu (2026-09-14) ✅
+
+**Amaç:** Doğrulama raporunun 2. maddesi ("tüm identifier, transcript ve serbest-metin sütunları feature havuzundan çıkarıldı" iddiası) test edildi. NB54'ün final 200-feature listesinde hâlâ `gwas_catalog__pmid`, `dbsnp__rsid`, `genehancer__target_genes` ve GWAS Catalog serbest-metin alanları bulunuyordu — NB51'in ikinci-tur sızıntı denetimi bu aileyi kaçırmıştı. Bu notebook (1) 533 sütunun tamamını isim-örüntüsü + ampirik (kardinalite) taramasından geçirdi, (2) yeni bulunan sütunları **KESİN** (identifier/literatür, çıkarılacak) ve **TARTIŞMALI** (sınırda) olarak ikiye ayırdı, (3) NB52→53→54 zincirini **aynı train/test split** ile bu sütunlar olmadan tekrarladı, (4) üç kollu bir karşılaştırma yaptı: Kol A (NB54 baseline, JSON'dan okunur, yeniden eğitilmez), Kol B (KESİN çıkarılmış), Kol C (KESİN+TARTIŞMALI çıkarılmış).
+
+**Tarama sonucu:** 522 sütunluk NB52 A4-eşdeğer tam havuzda (numeric+categorical+binary, meta-predictor dahil) **25 KESİN sızıntı sütunu** (`gwas_catalog__pmid`, `dbsnp__rsid`, `dbsnp_common__rsid`, `genehancer__ident`, `genehancer__target_genes`, `civic__id`, `mirbase__id`, `pharmgkb__id`, `mutpred1__external_protein_id`, 4×`*__all_annotations` serbest-metin blogu, `gwas_catalog__all_annots/init_samp/rep_samp/disease/ci/or_beta`, `civic__description/diseases`, 3×`swissprot_*__pubmed`, `denovo__PubmedId` vb.) ve **13 TARTIŞMALI sütun** (`gwas_catalog__pval/risk_allele/risk_allele_match`, `civic__molecular_profile_score`, `grasp__phenotype`, `gtex__gtex_gene/tissue`, `cancer_hotspots__samples`, `denovo__PrimaryPhenotype/Validation`, `pharmgkb__chemicals`, `repeat__repeatname`, `ncrna__ncrnaname`) bulundu. **`gwas_catalog__pval`/`vest__pval` gibi gerçek istatistiksel skorlar** isim-örüntüsünde yanlış-pozitif üretti (`*__pval$`), tek tek gerekçeyle elendi — otomatik isim eşleştirmesine güvenilmedi.
+
+**NB54'ün final-200 listesinde kaç tanesi vardı:** **11 KESİN + 2 TARTIŞMALI = 13 sütun** — doğrulama raporunun iddiasının aksine, "tüm identifier sütunları çıkarıldı" **YANLIŞTI**, model bu sızıntı ailesinin önemli bir kısmını hâlâ kullanıyordu.
+
+**Kilit sorunun cevabı — tek-değişkenli AUC:** `gwas_catalog__pmid` AUC=0.5602, `dbsnp__rsid` AUC=0.5152 — ikisi de rastgele tahmine (0.50) çok yakın, tek başına neredeyse hiç ayırt edici sinyal taşımıyorlar.
+
+**Üç kollu karşılaştırma (test seti, floor-F1=0.5430):**
+
+| Kol | Feature havuzu | Final n_feature | Test F1 | Test MCC | Gen-holdout F1 | Δ (A'ya göre) |
+|---|---|---|---|---|---|---|
+| A — baseline (NB54, sızıntı dahil) | 606 (tam havuz) | 200 | 0.9902 | (NB54 referans) | 0.9881 | — |
+| B — KESİN çıkarılmış | 497 (522−25) | 200 | 0.9891 | — | — | **−0.0011** |
+| C — KESİN+TARTIŞMALI çıkarılmış | 484 (522−38) | 200 | 0.9884 | — | — | **−0.0018** |
+
+**⭐ Karar: DÜŞÜŞ KÜÇÜK (<0.002) — makalenin ana argümanı SAĞLAM kalıyor.** Bu 25+13 sütunun çıkarılması skoru pratik olarak değiştirmiyor (A→B: −0.0011, A→C: −0.0018, ikisi de floor'un çok üstünde ve NB54'ün F1≈0.99 sonucunun bu sütunlara **bağımlı olmadığını** kanıtlıyor). Bu, makalenin "identifier/literatür sütunları makul katkı sağlamıyor" örtük varsayımını **destekliyor** — sadece o sütunların fiilen çıkarılmadığı iddiası yanlıştı, çıkarılınca sonucun değişmediği doğru çıktı.
+
+**Limitation (dürüstlük notu):** Optuna hiperparametre optimizasyonu bu notebook'ta **yeniden koşulmadı** — NB53'ün 100-trial (~3336s) sonucundaki LGBM parametreleri, yeni (ID-sızıntı çıkarılmış) feature havuzu için de aynen kullanıldı. Yeni havuzda hafif farklı optimal parametreler bulunabilirdi; bu, ölçülen küçük düşüşün bir kısmını açıklayabilir (yani gerçek düşüş muhtemelen ölçülenden bile daha küçük).
+
+**Yan not (ortam):** Aynı fpdf2 "Not enough horizontal space" hatası (bkz. NB55) bu notebook'ta da çıktı, aynı düzeltmeyle (`new_x=XPos.LMARGIN, new_y=YPos.NEXT` + her satırdan önce `set_x(self.l_margin)`) giderildi.
+
+**Çıktılar:** `results/v37_63k_id_leak_rerun/` (nb56_column_adjudication.csv, nb56_comparison.csv, nb56_comparison_summary.png, nb56_feature_list_B.json, nb56_feature_list_C.json, nb56_summary.json), `reports/NB56_id_leak_rerun_report.pdf`, `notebooks/56_63k_id_leak_rerun.ipynb`. `src/columns_63k.py`'a `NB56_ID_LEAK_COLS` (25 KESİN sütun) eklendi — gelecekteki tüm 63k notebook'larında feature havuzundan çıkarılmalı.
+
+**Sonraki adım:** Makale metni §4.2.4'teki "tüm identifier sütunları çıkarıldı" cümlesi düzeltilmeli — ya (a) gerçeğe uydurulmalı ("25 KESİN + 13 TARTIŞMALI identifier/literatür sütunu ayrıca test edildi, çıkarılması F1'i pratik olarak değiştirmedi: −0.0011/−0.0018, ana bulgu bu sütunlara bağımlı değildi") ya da (b) NB56'nın Kol B/C sonucu final model olarak benimsenip rapor buna göre yeniden yazılmalı (önerilmez — kazanç yok, sadece karmaşıklık artar). Doğrulama raporunun kalan maddeleri (606→533 sütun anlatısı, cardioboost cümlesi, 60,952→60,970, H4/Tablo 3 ifadesi, bölüm çapraz-referansları) hâlâ düzeltilmeyi bekliyor.
+

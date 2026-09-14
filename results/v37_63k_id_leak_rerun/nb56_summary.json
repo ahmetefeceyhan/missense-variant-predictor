@@ -1,0 +1,22 @@
+{
+  "amac": "NB51 ikinci-tur sizinti denetiminin kacirdigi ID/literatur-referans sutun ailesini (gwas_catalog__pmid, dbsnp__rsid, genehancer__target_genes vb.) kapatmak ve etkisini olcmek.",
+  "split_kaynagi": "results/v35_63k_final/nb54_split_indices.json (yeniden uretilmedi)",
+  "optuna_yeniden_kosulmadi": true,
+  "optuna_limitation_notu": "NB53 parametreleri (100 trial, ~3336s) aynen kullanildi; yeni feature havuzu icin yeniden optimize edilmedi.",
+  "n_kesin_sizinti_sutunu": 25,
+  "n_tartismali_sutun": 13,
+  "n_kesin_sizinti_nb54_final200de": 11,
+  "n_tartismali_nb54_final200de": 2,
+  "pool_full": 522,
+  "pool_B_no_id_leak": 497,
+  "pool_C_no_id_and_disputed": 484,
+  "univariate_auc_gwas_catalog_pmid": 0.5602,
+  "univariate_auc_dbsnp_rsid": 0.5152,
+  "kol_A_test_f1": 0.990210097899021,
+  "kol_B_test_f1": 0.9891292412429998,
+  "kol_C_test_f1": 0.9883746435621847,
+  "delta_A_to_B": 0.0010808566560212007,
+  "delta_A_to_C": 0.0018354543368362952,
+  "floor_f1_test": 0.5429561476878958,
+  "karar": "DUSUS KUCUK (<0.002) -- makalenin ana argumani SAGLAM kaliyor. Bu sutunlarin cikarilmasi skoru pratik olarak degistirmiyor; NB54un F1~0.99 sonucu bu sutunlara BAGIMLI DEGILDI. Rapora durustce \"bu sutunlar da cikarildi, etkisi olculdu ve ihmal edilebilir cikti\" seklinde eklenebilir."
+}

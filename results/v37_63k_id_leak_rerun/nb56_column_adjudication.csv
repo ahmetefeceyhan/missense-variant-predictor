@@ -1,0 +1,39 @@
+col,category,dtype,missing_pct,nunique,univariate_auc,gerekce,in_nb54_final_200
+gwas_catalog__pmid,KESIN,float64,0.9517,598,0.5602,Literatur referans ID (PubMed) -- makalenin elestirdigi kategorinin tam kendisi.,True
+denovo__PubmedId,KESIN,category,0.9999,4,,Literatur referans ID (PubMed).,False
+swissprot_binding__pubmed,KESIN,category,0.9961,89,0.4058,"PubMed ID listesi, serbest metin.",False
+swissprot_domains__pubmed,KESIN,category,0.9753,182,0.4768,"PubMed ID listesi, serbest metin.",False
+swissprot_ptm__pubmed,KESIN,category,0.9906,238,0.4435,"PubMed ID listesi, serbest metin.",False
+dbsnp__rsid,KESIN,category,0.0278,57337,0.5152,"Varyant identifier (dbSNP) -- 57337 essiz deger, saf ID.",True
+dbsnp_common__rsid,KESIN,category,0.9187,4957,0.348,Varyant identifier (dbSNP yaygin alt-kume).,False
+genehancer__ident,KESIN,category,0.7463,5432,0.5178,GeneHancer eleman ID -- kayit tanimlayicisi.,False
+civic__id,KESIN,float64,0.9978,134,0.7902,CIViC veritabani kayit ID.,False
+mirbase__id,KESIN,category,1.0,2,,miRBase kayit ID.,False
+pharmgkb__id,KESIN,category,0.9978,131,0.8145,PharmGKB kayit ID.,False
+mutpred1__external_protein_id,KESIN,category,0.6011,2467,0.3836,Harici protein veritabani ID (UniProt benzeri).,True
+gwas_catalog__all_annots,KESIN,category,0.9517,2916,0.5394,Serbest metin GWAS calisma metadata blogu.,True
+gwas_catalog__init_samp,KESIN,category,0.9517,867,0.443,Serbest metin ornek/kohort tanimi.,True
+gwas_catalog__rep_samp,KESIN,category,0.9949,187,0.6512,Serbest metin replikasyon-ornek tanimi.,False
+gwas_catalog__disease,KESIN,category,0.9517,1715,0.5393,"Serbest metin hastalik/ozellik etiketi, literatur kaydina bagli.",True
+gwas_catalog__ci,KESIN,category,0.9559,2351,0.7405,"Serbest metin guven araligi stringi, literatur kaydina bagli.",False
+gwas_catalog__or_beta,KESIN,float64,0.9554,2447,0.8211,"Belirli bir GWAS calismasindan etki buyuklugu (kayit-duzeyi, varyant ozelligi degil).",True
+genehancer__target_genes,KESIN,category,0.7463,5422,0.4594,Serbest metin gen listesi.,True
+civic__description,KESIN,category,0.9996,13,0.6087,Serbest metin aciklama.,False
+civic__diseases,KESIN,category,0.9978,47,0.6292,"Serbest metin hastalik listesi, literatur kurasyonu.",False
+eve__all_annotations,KESIN,category,0.4637,32366,0.5115,"Neredeyse satir-benzersiz serbest-metin blogu (nunique/n=0.99), skor degil.",True
+gmvp__all_annotations,KESIN,category,0.0321,59003,0.4852,"Neredeyse satir-benzersiz serbest-metin blogu, skor degil.",True
+metarnn__all_annotations,KESIN,category,0.0003,60936,0.5045,"Neredeyse satir-benzersiz serbest-metin blogu, skor degil.",True
+mutpred2__all_annotations,KESIN,category,0.0031,60464,0.4654,"Neredeyse satir-benzersiz serbest-metin blogu, skor degil.",False
+gwas_catalog__pval,TARTISMALI,float64,0.9517,101,0.6136,"Belirli bir literatur calismasinin istatistiksel p-degeri -- varyantin kendi ozelligi degil, kayit-duzeyinde.",True
+gwas_catalog__risk_allele,TARTISMALI,category,0.9517,5,0.4433,Belirli bir yayimlanmis GWAS kaydina bagli.,False
+gwas_catalog__risk_allele_match,TARTISMALI,category,0.9517,2,0.4305,Belirli bir yayimlanmis GWAS kaydina bagli.,False
+civic__molecular_profile_score,TARTISMALI,float64,0.9978,44,0.6187,CIViC kurasyon-yogunlugu proxysi (dolayli sizinti riski).,False
+grasp__phenotype,TARTISMALI,category,0.9375,2895,0.5793,"Serbest metin fenotip, literatur-kuratorlu GRASP veritabanindan.",False
+gtex__gtex_gene,TARTISMALI,category,0.9147,4782,0.4025,"Gen identifier string (base__hugo ile ortusuyor), yuksek kardinalite.",False
+gtex__gtex_tissue,TARTISMALI,category,0.9147,3645,0.7055,"Doku etiketi -- dolayli, cogunlukla annotasyon-kapsam proxysi.",False
+cancer_hotspots__samples,TARTISMALI,category,0.9918,417,0.3651,"Ornek-sayisi stringi, literatur-kuratorlu hotspot veritabanina bagli (kurasyon-yogunlugu sinyali).",True
+denovo__PrimaryPhenotype,TARTISMALI,category,0.9999,4,,Kucuk-n literatur-kuratorlu fenotip etiketi.,False
+denovo__Validation,TARTISMALI,category,0.9999,3,,Literatur-kuratorlu dogrulama durumu (kurasyon-yogunlugu sinyali).,False
+pharmgkb__chemicals,TARTISMALI,category,0.9978,98,0.6338,"Serbest metin liste, PharmGKB kurasyonu.",False
+repeat__repeatname,TARTISMALI,category,0.9893,245,0.6687,"Tekrar-elemani identifier, orta kardinalite (yapisal, tartismali derecede mesru).",False
+ncrna__ncrnaname,TARTISMALI,category,0.999,41,1.0,ncRNA kayit adi/identifier.,False

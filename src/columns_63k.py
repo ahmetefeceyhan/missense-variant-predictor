@@ -176,6 +176,45 @@ NB51_ADDITIONAL_ID_LEAK_COLS = [
     'litvar_full__rsid', 'litvar_full__reference_count', 'litvar_full__pmids',
 ]
 
+# NB56'da bulunan ikinci-tur sizinti ailesi: NB51'in taramasi 'mupit__hugo',
+# 'omim__omim_id', 'litvar_full__*' gibi ID sutunlarini yakaladi ama NB54'un
+# final 200-feature listesinde HALA 'gwas_catalog__pmid' (literatur-referans ID'si),
+# 'dbsnp__rsid' (varyant ID'si) ve birden fazla '*__all_annots' / '*__all_annotations'
+# serbest-metin sutunu duruyordu -- makalenin "tum identifier/literatur-referans
+# sutunlari cikarildi" iddiasiyla celisen bir bosluk. Bu liste, sistematik bir
+# tarama (isim oruntusu + yuksek-kardinalite ampirik kontrolu; bkz.
+# results/v37_63k_id_leak_rerun/nb56_column_adjudication.csv) ile NB50/NB51'in
+# kacirdigi KESIN identifier / literatur-referans / serbest-metin sutunlarini
+# toplar. Yalnizca ".../*__pval", "genehancer__score" gibi GERCEK istatistiksel
+# skorlar (isim orusunde 'pval' geciyor diye yanlislikla eslesenler, orn.
+# chasmplus_*__pval, vest__pval) BURAYA DAHIL EDILMEDI -- bunlar zaten
+# LEAKY_META_PREDICTOR_SCORES ailesinin bir parcasi, ID degil.
+NB56_ID_LEAK_COLS = [
+    # --- Literatur-referans ID'leri (PubMed / calisma kaydi) ---
+    'gwas_catalog__pmid',          # PubMed ID -- literatur referansinin kendisi
+    'denovo__PubmedId',            # PubMed ID
+    'swissprot_binding__pubmed',   # PubMed ID listesi (serbest metin)
+    'swissprot_domains__pubmed',   # PubMed ID listesi (serbest metin)
+    'swissprot_ptm__pubmed',       # PubMed ID listesi (serbest metin)
+    # --- Varyant/kayit identifier'lari ---
+    'dbsnp__rsid',                 # dbSNP varyant ID'si
+    'dbsnp_common__rsid',          # dbSNP varyant ID'si (yaygin alt-kume)
+    'genehancer__ident',           # GeneHancer eleman ID'si
+    'civic__id',                   # CIViC veritabani kayit ID'si
+    'mirbase__id',                 # miRBase ID'si
+    'pharmgkb__id',                # PharmGKB ID'si
+    'mutpred1__external_protein_id',  # harici protein veritabani ID'si (UniProt benzeri)
+    # --- Serbest metin / calisma metadata'si (GWAS Catalog kayit alanlari) ---
+    'gwas_catalog__all_annots', 'gwas_catalog__init_samp', 'gwas_catalog__rep_samp',
+    'gwas_catalog__disease', 'gwas_catalog__ci', 'gwas_catalog__or_beta',
+    'genehancer__target_genes',    # serbest metin gen listesi
+    'civic__description', 'civic__diseases',  # serbest metin (literatur kurasyonu)
+    # --- '*__all_annotations' ailesi: neredeyse satir-benzersiz serbest-metin blogu,
+    #     skor DEGIL (yuksek kardinalite: nunique/n > 0.98, bkz. adjudication CSV) ---
+    'eve__all_annotations', 'gmvp__all_annotations', 'metarnn__all_annotations',
+    'mutpred2__all_annotations',
+]
+
 # ============================================================================
 # 5. PRED / CLASS STRING SUTUNLARI (kategorik, sayisal DEGIL)
 # ============================================================================

@@ -1,0 +1,12 @@
+iddia_no,iddia,makale_deger,gercek_deger,uyusuyor_mu,not
+1,DITTO tek basina F1=0.9799,0.9799,0.9782347150825769,True,0.9799 = DITTO TRAIN F1 (train-threshold=0.87'da egitim setinde); gercek TEST F1 = 0.9782. Makale train degerini test degeri olarak raporlamis.
+1,DITTO 184 hata,184,199,False,0.9799 = DITTO train F1; test F1 = 0.9782 / 199 hata. Makale train degerini test degeri olarak raporlamis. 184 hata hicbir test-threshold'unda cikmiyor (test-optimal thr'de bile 192 hata) -- bu da kok nedeni dogruluyor.
+1,DITTO AUC=0.9965,0.9965,0.9965774878026328,True,
+2,Model hatanin yarisini yapiyor (model_hata/ditto_hata ~ 0.5),0.5,0.4472361809045226,True,"89/199 = 0.4472 -- ""yaklasik yarisi"" iddiasi dogru, model DITTO'nun hatalarinin yarisindan biraz daha azini yapiyor (yani biraz daha iyi)."
+2,"Model DITTO'dan daha iyi siralamiyor (AUC farki onemsiz, <0.01)",AUC farki kucuk,-0.002108677391144176,True,"AUC farki -0.0021 -- onemsiz, DITTO ve model neredeyse ayni siralama gucune sahip."
+4,DITTO AUC en eski quintile=0.9970,0.997,0.9960232960295954,True,
+4,DITTO AUC en yeni quintile=0.9958,0.9958,0.9954405289502748,True,"Yon dogru (eski>yeni), mutlak degerler kucuk farkla uyusuyor."
+3,"AF>=0.01 stratumunda (tum missense, gnomAD v4) hicbir patojenik yok, n=1019","n=1019, patojenik=0","n=1019, patojenik=0",True,"BIREBIR ESLESIYOR. Ilk surumde yanlislikla gnomad__af (v2) kullanilmisti ve iddia ""yanlis"" gorunmustu -- dogru sutun gnomad4__af (v4), makale haklı."
+3,"AF>=0.01 stratumunda (test, gnomAD v4) hicbir patojenik yok",patojenik=0 (test alt-kumesi icin ayri sayi verilmemis),"n=198, patojenik=0",True,Test alt-kumesinde de 0 patojenik -- tam-veri bulgusuyla tutarli.
+3,"(KARSILASTIRMA, gnomAD v2) AF>=0.01 stratumunda (tum missense)",referans degil (v4 iddiasi),"n=7680, patojenik=3",,"gnomAD v2 (gnomad__af) ile hesaplanirsa FARKLI sonuc cikiyor (3 patojenik, n=7680) -- hangi gnomAD surumunun kullanildigi sonucu koklu sekilde degistiriyor, ayri bir bulgu."
+3,"(KARSILASTIRMA, gnomAD v2) AF>=0.01 stratumunda (test)",referans degil (v4 iddiasi),"n=1579, patojenik=1",,gnomAD v2 (gnomad__af) ile hesaplanirsa test setinde de 1 patojenik cikiyor.
