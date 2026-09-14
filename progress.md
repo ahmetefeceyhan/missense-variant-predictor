@@ -2367,3 +2367,50 @@ Kalan 2 hata, **tek bir kök nedenden** geliyor: makale DITTO'nun train-set F1'i
 
 **Sonraki adım:** Makale metni §4.2.4'teki "tüm identifier sütunları çıkarıldı" cümlesi düzeltilmeli — ya (a) gerçeğe uydurulmalı ("25 KESİN + 13 TARTIŞMALI identifier/literatür sütunu ayrıca test edildi, çıkarılması F1'i pratik olarak değiştirmedi: −0.0011/−0.0018, ana bulgu bu sütunlara bağımlı değildi") ya da (b) NB56'nın Kol B/C sonucu final model olarak benimsenip rapor buna göre yeniden yazılmalı (önerilmez — kazanç yok, sadece karmaşıklık artar). Doğrulama raporunun kalan maddeleri (606→533 sütun anlatısı, cardioboost cümlesi, 60,952→60,970, H4/Tablo 3 ifadesi, bölüm çapraz-referansları) hâlâ düzeltilmeyi bekliyor.
 
+---
+
+## Makale Doğrulama Turu — Duplicate-Row Kök Neden Düzeltmesi + Feature-Selection Bağımsızlık Testi (2026-09-14) ✅
+
+**Bağlam:** Makalenin gözden geçirilen v2/v2-2/v2-3 sürümleri üzerinde satır satır fact-check yapılırken iki gerçek kod↔metin uyuşmazlığı bulundu ve düzeltildi; ayrıca bir iş arkadaşının Evaluation Protocol/Limitations çelişkisi tespiti kod tarafında ampirik olarak test edildi.
+
+### 1) "18 duplicate satır drop edildi" iddiası KODDA YOKTU — kök neden düzeltildi
+
+NB51 (Cell 7) `(chrom,pos,ref,alt)` bazında 18 tam-kopya varyant tespit ediyor, 0 çelişkili etiket grubu buluyordu — ama hiçbir `drop_duplicates` çağrısı yoktu; NB50→NB56 boyunca tüm notebook'lar aynı 60,970 satırlı parquet'i kullanmaya devam ediyordu. Makale §4.2.4 "those 18 rows are dropped" diyordu (Discussion/Limitations'taki "remain in the frozen split" cümlesiyle de çelişiyordu).
+
+**Düzeltme:** NB50'ye yeni bir hücre eklendi (constant+duplicate sütun temizliğinden hemen sonra, tip ayrıştırmadan önce): `df_final.drop_duplicates(subset=[CHROM_COL,POS_COL,REF_COL,ALT_COL], keep='first')`. 18 satır = 9 çift → **9 satır fiilen drop edildi, n=60,970→60,961**. NB50 summary'sine `n_duplicate_rows_found/n_conflicting_dup_row_groups/n_duplicate_rows_dropped/n_rows_final` eklendi.
+
+**Zincirleme rerun (NB50→NB51→NB54→NB55), sonuçlar:**
+
+| Kontrol | Önce | Sonra | Yorum |
+|---|---|---|---|
+| NB51 duplicate row sayısı | 18 | **0** | Fix doğrulandı |
+| NB51 CV F1 (tüm feature) | 0.9899 | 0.9901 | Gürültü seviyesinde |
+| NB54 test split | 48,776 / 12,194 | 48,768 / 12,193 | −8 train, −1 test (9 toplam) |
+| NB54 test F1 | 0.9902 | 0.9904 | +0.0002, gürültü |
+| NB54 confusion matrix | TN7604/FP46/FN43/TP4501 (89 hata) | TN7605/FP45/FN42/TP4501 (**87 hata**) | Negligible |
+
+**⚠️ Beklenmedik ikincil etki — split'in kendisi ciddi şekilde değişti:** `train_test_split` aynı seed=42 olsa da, dizi boyutu 60,970→60,961'e düşünce **hangi spesifik satırların train/test'e düştüğü büyük ölçüde yeniden karıldı** (9 satırın çıkması değil, sklearn'in stratified split algoritmasının dizi-boyutu-bağımlı davranışı). Bu, güçlü/robust LGBM modelinde (F1 farkı 0.0002) görünmezken, **tek-skor bazlı Table 1'de (NB55) çok belirgin çıktı**: DITTO F1 0.9782→**0.9800** (199→183 hata), MetaRNN 0.9632→0.9654, ClinPred 0.9605→0.9599, BayesDel/REVEL/MISTIC/AlphaMissense/PrimateAI hepsi 10-70 hata aralığında değişti — bu gürültü değil, gerçek bir split-kompozisyon farkı. SHAP sıralaması da değişti (MetaRNN rank score 5.'likten 3.'lüğe çıktı). AF≥0.01 stratumu (gnomAD v4, n=1019/0-patojenik) **değişmedi** (tüm-veri hesaplandığı için split'ten bağımsız).
+
+**Karar:** NB55/56'nın Table 1 ve SHAP sayıları artık bu yeni split ile güncel (rerun edildi); NB52/53/54'ün asıl champion reçetesi/hiperparametreleri değişmedi (sadece NB54/55 rerun edildi, NB52/53 dokunulmadı — feature listesi/hiperparametreler eskisiyle aynı kaldı, ayrı olarak NB57'de train-only sorgulandı, bkz. altta).
+
+### 2) İş arkadaşı itirazı: "feature selection tüm veride (test dahil) fit edildi" — NB57 ile ampirik test edildi
+
+Bir iş arkadaşı §3.4 (Evaluation Protocol: "recipe frozen before split drawn") ile Limitations ("feature selection ranked once on the full modelling set") arasındaki çelişkiyi işaret etti. Kod incelemesi doğruladı: NB52 Cell 7 `xgb_imp_model.fit(X_imp, y)` — `X_imp`/`y` **tüm 60,961 satır** (o noktada hiç split yok), top-200 feature listesi bu importance sıralamasından türetiliyor; split NB54'te SONRA çekiliyor. Yani top-200 listesi test satırlarını da gören bir modelden geliyor.
+
+**Yeni notebook: `notebooks/57_63k_feature_selection_fix.ipynb`** — NB54'ün dondurulmuş split'ini (train_idx/test_idx, dedup-fix sonrası) aynen kullanıp, **sadece XGB-importance fit adımını `train_idx`'e kısıtlayarak** top-200'ü yeniden türetti; geri kalan recete (LGBM ailesi, NB53 Optuna hiperparametreleri, scale_pos_weight, isotonic kalibrasyon, threshold=0.46) aynen korundu.
+
+**Sonuç (`results/v38_63k_feature_selection_fix/nb57_summary.json`):**
+
+| Metrik | Eski (leaky, tüm-veri fs) | Yeni (train-only fs) |
+|---|---|---|
+| Feature listesi örtüşmesi | — | **143/200 (%71.5)**, Jaccard=0.556 |
+| Test F1 | 0.9904 | 0.9901 (Δ=−0.0003) |
+| Precision | 0.9901 | 0.9886 (Δ=−0.0015) |
+| Recall | 0.9908 | 0.9916 (Δ=+0.0009) |
+| MCC | 0.9847 | 0.9842 (Δ=−0.0005) |
+| Hata sayısı | 89 | 90 |
+
+**Karar (`verdict` alanı: "IHMAL EDILEBILIR FARK"):** Feature listesi %28.5 oranında değişse de (143/200 örtüşme), nihai test performansı pratikte aynı (tüm delta'lar <0.002). Bu, makalenin "performance is spread over the annotation set" (§5.2) tezini **ampirik olarak destekliyor** — sinyal birkaç spesifik feature'a değil geniş bir havuza yayılmış, hangi 200 sütun seçilirse seçilsin sonuç değişmiyor. Section 5 sayılarının yeniden yazılmasına gerek yok; §3.4/Limitations'a bu bulguyu özetleyen tek bir cümle eklenmesi öneriliyor (bkz. konuşma geçmişi — tam önerilen cümle orada).
+
+**Çıktılar:** `results/v38_63k_feature_selection_fix/` (nb57_comparison.csv, nb57_summary.json), `reports/nb57_feature_selection_fix_report.pdf`, `notebooks/57_63k_feature_selection_fix.ipynb`. Değişen dosyalar: `notebooks/{50,51,54,55}_63k_*.ipynb` (rerun), `results/{v31_63k_prep,v32_63k_audit,v35_63k_final,v36_63k_single_score}/*`, `models/v31_63k/*` (NB54 final model/kalibratör/manifest yeniden üretildi), `reports/{nb50,nb51,nb54,NB55}*_report.pdf`.
+

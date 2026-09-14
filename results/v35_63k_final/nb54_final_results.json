@@ -255,19 +255,19 @@
   ],
   "calibration_method": "isotonic",
   "final_threshold": 0.45999999999999985,
-  "scale_pos_weight_train": 1.6832434811310375,
+  "scale_pos_weight_train": 1.6836891921637684,
   "seed": 42,
   "test_size": 0.2,
   "test_metrics": {
-    "f1": 0.990210097899021,
-    "auc_roc": 0.9944688104114886,
-    "auc_pr": 0.988940559317849,
-    "mcc": 0.9843921008720925,
-    "precision": 0.9898834396305256,
-    "recall": 0.9905369718309859,
-    "specificity": 0.9939869281045751,
-    "balanced_accuracy": 0.9922619499677805,
-    "cohens_kappa": 0.9843919646344463
+    "f1": 0.9904279898778744,
+    "auc_roc": 0.994822113745344,
+    "auc_pr": 0.9896483717026575,
+    "mcc": 0.9847407375049164,
+    "precision": 0.9901011878574572,
+    "recall": 0.9907550077041603,
+    "specificity": 0.9941176470588236,
+    "balanced_accuracy": 0.9924363273814919,
+    "cohens_kappa": 0.9847406011813965
   },
   "train_metrics": {
     "f1": 1.0,
@@ -280,8 +280,8 @@
     "balanced_accuracy": 1.0,
     "cohens_kappa": 1.0
   },
-  "cv_test_gap": 0.0004901329463126158,
-  "gene_holdout_f1": 0.9881060293915671,
-  "gene_gap": 0.0021040685074539267,
-  "floor_f1_test": 0.5429561476878958
+  "cv_test_gap": 0.0002722409674592585,
+  "gene_holdout_f1": 0.9884312055178478,
+  "gene_gap": 0.0019967843600265933,
+  "floor_f1_test": 0.5429015296367113
 }
