@@ -2414,3 +2414,89 @@ Bir iş arkadaşı §3.4 (Evaluation Protocol: "recipe frozen before split drawn
 
 **Çıktılar:** `results/v38_63k_feature_selection_fix/` (nb57_comparison.csv, nb57_summary.json), `reports/nb57_feature_selection_fix_report.pdf`, `notebooks/57_63k_feature_selection_fix.ipynb`. Değişen dosyalar: `notebooks/{50,51,54,55}_63k_*.ipynb` (rerun), `results/{v31_63k_prep,v32_63k_audit,v35_63k_final,v36_63k_single_score}/*`, `models/v31_63k/*` (NB54 final model/kalibratör/manifest yeniden üretildi), `reports/{nb50,nb51,nb54,NB55}*_report.pdf`.
 
+
+---
+
+## Makale v3 Revizyonu — Danışman Yorumları, Tablo 1 Kaynağı ve ID-Sütunu Analizi (2026-10-18) ✅
+
+**Bağlam:** `Missense_Paper_v3_full.docx` üzerindeki 17 yorum (6 danışman + 11 önceki fact-check) proje dosyalarına karşı doğrulanarak işlendi; revize dosya `~/Downloads/Missense_Paper_v3_revised.docx`. Yeni hesaplamaların betik + çıktıları: `results/v39_63k_paper_checks/`.
+
+### 1) Makale hangi koşuyu raporluyor — KARAR
+Makaledeki tüm 63k sayıları **dedup-öncesi** koşudan (commit `d6d72d4`: 60,970 satır, split 48,776/12,194, test F1=0.9902, 89 hata, gen gap 0.0056, meta-ablasyon 0.0021). `results/` klasörü artık dedup-sonrası (HEAD) — makale iddiası doğrulanırken **`git show d6d72d4:<path>`** ile kıyaslanmalı, yoksa sahte çelişki çıkar. Kullanıcı kararı: makale dedup-öncesi sayıları korur; 18 kopya satır (9 çift, 0 çelişkili etiket) "frozen split'te tutuldu" olarak yazıldı, HEAD sonucu (F1=0.9904) yalnızca duyarlılık cümlesi.
+
+### 2) Doğrulama sırasında bulunan/düzeltilen makale hataları
+| İddia (eski metin) | Gerçek (kaynak) |
+|---|---|
+| Non-missense 2,482 satır "nonsense/frameshift, en kolay çağrılar" | Çoğu intronik 680, sinonim 632, start-loss (MLO, `p.Met1?`) 566, kompleks ikame 208; stop-gained yalnız 68, frameshift 0. AlphaMissense %91, REVEL %35 eksik → geri eklenince F1'in düşmesi (−0.0017) tutarlı (`nonmis_63k.parquet`) |
+| Meta blok "33 sütun, 24 rank + 6 pred" | 63 sütun = 33 skor + 24 rankscore + 6 kategorik pred (`src/columns_63k.py`) |
+| "Şema turu 606'ya indirdi"; "34 sütun dışlandı" | Şema turu −170; ampirik tur −5 ID/literatür (→606) ve 30 sütunu (24 rank + 6 VARITY/VEST) **meta bloğa taşıdı, çıkarmadı** (bu yüzden `metarnn__rank_score` SHAP'ta görünüyor). 533 = 522 özellik + 11 kayıt sütunu (koordinat, gen, so, 4 etiket türevi) |
+| DITTO F1=0.9799 / 184 hata; Tablo 1 "comparable split" | 0.9799 DITTO'nun **train** F1'i; aynı test bölümünde 0.9782/199/AUC 0.9966. Tablo 1'in 5 baseline satırı NB55 v2 (d6d72d4) aynı-bölüm değerleriyle değiştirildi |
+| DITTO quintile 0.9970 → 0.9958 | 0.9960 → 0.9954, **test bölümünde** (her quintile 2,439) |
+| Tablo 1 Newest/Rare sütunları (repo'da kaynak yoktu) | 10 değerin hepsi birebir yeniden üretildi (`table1_newest_rare_strata.*`). Rare tanımı yanlış yazılmıştı: n=21,850 = gnomAD v4'te yok **VE (All of Us maks AF<1e-4 VEYA All of Us'ta yok)**; dar tanım (AoU NaN hariç) yalnız 7,926 verir. Tuzak: `NaN < 1e-4` → False |
+| "Tier ayrımı benign sınıfı çok küçük bırakır" | Yanlış (Benign=15,993). Gerçek gerekçe: 25,629 kayıt (%40; P/LP 11,746 + B/LB 13,883) tek güven katmanına atanamaz |
+
+Ek: danışmanın istediği Methodology şeması (Fig. 1), 7 yeni kaynak (Hido, Sperrin, He&Garcia, Wolpert, Ting&Witten, Grinsztajn, Guyon) + Richards 2015 (ACMG/AMP) eklendi; atıfsız MutPred2 ve Kim et al. çıkarıldı; sarı işaretli iki bölüm (Intro özeti, Related Works boşluk paragrafı) yazıldı.
+
+### 3) "ID sızıntısı" sütunları gerçekte ne? (NB56'nın final-200'deki 13 sütunu)
+Soru: NB56'nın "KESİN sızıntı" dediği sütunlar etiketi gerçekten kodluyor mu? Kodlama: `OrdinalEncoder(handle_unknown=-1)` — eğitimde görülmeyen değer testte −1 olur, yani satıra-özgü değer teste taşınamaz; taşınan bilgi çoğunlukla **doluluk**. (`id_columns_profile.*`, `id_columns_reliance.*`; pre-dedup veri + makale split'i)
+
+| Grup | Sütunlar | Test değerinin eğitimde görülme oranı | Gerçek anlamı |
+|---|---|---|---|
+| GWAS Catalog (6) | pmid, pval, or_beta, disease, init_samp, all_annots | %1–99 (pmid %86) | Varyant bir **GWAS hit'i** (kompleks özellik); dolu olanların yalnız %4.6'sı patojenik → **popülasyon frekansı vekili**. PMID = GWAS çalışması, ClinVar kaynağı değil |
+| dbSNP (1) | dbsnp__rsid | %5 | Değer taşınmıyor; sinyal = rsID yokluğu (patojenik %7.4 vs benign %0.1) → **yenilik/nadirlik vekili** |
+| `*_all_annotations` (3) | eve, gmvp, metarnn | %0–1.6 | ID değil; skorların transkript-bazlı **metin kopyası** (modelde sayısal hâlleri zaten var) |
+| Gen/bölge kimliği (2) | mutpred1__external_protein_id, genehancer__target_genes | %96 / %77 | **Gen ezberi kanalı** (UniProt accession ≈ gen adı); gen-holdout gap küçük (0.0021) |
+| Kanser hotspot (1) | cancer_hotspots__samples | %22 | Fonksiyonel kanıt (dolu olanların %99'u patojenik); ACMG PM1 ile ortak-kanıt kanalı |
+
+- **Model bağımlılığı:** 13 sütunun final LGBM'deki toplam gain payı **%0.26**; en yükseği `metarnn__all_annotations` (36./200). (Gain HEAD modelinden — özellik listesi aynı, eğitim verisi dedup-sonrası; yaklaşık.)
+- **Karşılaştırma:** ikinci turda çıkarılan `litvar_full__reference_count` da zayıf (AUC 0.45); `omim__omim_id` doluluk P %53 / B %34.
+- **Sonuç:** hiçbiri ClinVar etiketini kodlamıyor. Makaleye eklendi: "13 sütun kaçırıldı, etiketi kodlamıyor, çıkarılınca F1 0.9902→0.9884 (yeniden ayarlamasız)"; şema turu cümlesi "predefined list" olarak yumuşatıldı.
+
+### 4) Asıl gizli kanal: annotasyon KAPSAM yanlılığı (makaleye bilinçli olarak YAZILMADI)
+`mutpred1__external_protein_id` doluluğu MutPred1 skoru doluluğuyla birebir aynı (%100). MutPred1 skoru **patojeniklerin %85'inde, benign'lerin %13'ünde** var → yalnız doluluk AUC=**0.863**. EVE'de daha zayıf (P %79 / B %39; doluluk AUC 0.698). Bu ID sızıntısı değil, modülün hangi varyantlar için önceden hesaplandığından gelen **kapsam/ascertainment yanlılığı**; ID sütunu çıkarılsa bile skorun eksikliği üzerinden modele giriyor. Kapsamın kaynağı OpenCRAVAT dokümanlarında doğrulanamadı.
+
+**Karar (kullanıcı):** makaleye ayrı sınırlılık olarak yazılmadı — neden kanıtlanamıyor, genel "eksiklik bilgi taşır (123 sütun |phi|>0.10)" ve "ortak kuratör kanıtı" argümanları zaten kapsıyor. **Hakem "eksiklik neden etiketle ilişkili?" diye sorarsa yanıt notu olarak kullanılacak.**
+
+---
+
+## ✅ Makale v7: 38 ID sütunu + 9 duplicate çift drop, pipeline rerun (2026-10-22 → 2026-10-27) — TAMAMLANDI
+
+**Danışman kararı:** NB56 taramasındaki 38 sütun (25 kesin + 13 tartışmalı) + `litvar__rsid` (dbsnp__rsid ikizi) feature havuzundan çıkarıldı; 9 duplicate çift dedup edildi (bir kopya tutuldu). NB50→NB57 zinciri yeniden koşuldu; `~/Downloads/Missense Paper v7.docx` üretildi (tracked change, yazar "ID-drop rerun").
+
+### Kod değişiklikleri
+- `src/columns_63k.py`: `NB56_DISPUTED_COLS` (13), `NB56_ID_TWIN_COLS = ['litvar__rsid']`; NB50 Cell 5 `drop_cols`'a bağlandı.
+- NB55: `len(df)==60970` sabiti kaldırıldı (ID-quintile'ı sessizce atlatıyordu); NB54 confusion matrix'i artık `nb54_test_errors.csv`'den hesaplanıyor (eskiden 7604/46/43/4501 sabit yazılıydı → yeni koşuda yanlış hata sayısı 89 raporluyordu, gerçek 90).
+- **A5 bug fix (NB52):** label-quality kazananı yalnızca yazdırılıyordu, zincire aktarılmıyordu; `max()` farklı n'li kolları da kıyaslıyordu. Artık yalnız `all_labels` vs `label_conf_weighted` arasından seçilip `A5_KWARGS` ile A6/A7'ye, `champion_recipe['sample_weight_col']` ile NB53 (Optuna/OOF/stacking/non-missense, `fold_fit_kwargs`), NB54 (final + gene-holdout fit) ve NB57'ye aktarılıyor. Ağırlık yalnız lgbm/xgboost fit'lerine verilir (NB52 sözleşmesi).
+- `cv_f1_final/cv_mcc_final/genegroup_f1_final` artık kazanan A7 kolundan (eskiden hep A7_with_fe).
+- **Reçete guard'ları:** NB53/54/57 Cell 1'de missing/balancing/FE/stacking/nonmissense/meta/feature_set değerleri uygulanan koddan farklı bir değere dönerse assert ile durur (eskiden sessizce yok sayılırdı).
+
+### Yeni koşu sonuçları (n=60,961, 484 aday feature, floor 0.5429)
+- NB52: A1 lgbm 0.9898±0.0017 → native 0.9899 → spw 0.9900 → top200 0.9900 → **A5 kazanan label_conf_weighted 0.9901** (all_labels 0.9900) → meta retained (without_meta 0.9865, 172 kolon) → no_fe (with_fe 0.9898).
+- NB53: Optuna 0.9905; stacking LR 0.9898 / GBM 0.9903 (kullanılmadı); base korelasyon 0.9906–0.9990; isotonic ECE 0.0058→0.0006; τ=0.49 (F1-max = MCC-max, MCC 0.9849); non-missense Δ −0.0020.
+- NB54 test (n=12,193): F1 **0.9901**, P 0.9914, R 0.9888, spec 0.9949, MCC 0.9842, AUC 0.9976, AUC-PR 0.9957; CM TN 7611 / FP 39 / FN 51 / TP 4492 (90 hata, gen başına ≤2); CV-test gap 0.0004; gene-holdout 0.9885; SHAP: DITTO 8.73 ≫ MetaRNN rank 2.10, MetaRNN 1.51, gnomAD 1.38, AoU max AF 1.23.
+- NB55: DITTO test F1 0.9800 / 183 hata / AUC 0.9974 → model AUC'si DITTO'dan yalnız +0.0003 yüksek (eski koşuda −0.0021 düşüktü); hata oranı 90/183 = 0.49.
+- NB57 (train-only top-200): overlap 150/200, F1 0.9903 (88 hata), Δ +0.0002.
+
+### Makale v7 notları
+- Yalnız reçeteye/koşuya bağlı yerler güncellendi + kararlaştırılan silmeler (C15 kutusu, Abstract'taki 38-sütun cümlesi, §3.4 identifier audit/dedup rerun, §5.3 birinci ve ikinci kontrol, §4.4 son cümle, Limitations'taki iki cümle). Diff: `results/v40_63k_idcols_dedup/v6_v7_worddiff.txt`.
+- §4.2 "weight did not help … and was dropped" → reçeteyle çelişeceği için "retained by a margin within one fold SD (0.9901 against 0.9900)"; "never enters the model" → "… as a feature".
+- AUC artık DITTO'dan nümerik olarak yüksek → "does not rank variants better" ifadeleri "materially better" yapıldı; "isotonic ties may explain the AUC gap" parantezi kaldırıldı.
+- §4.1/§4.2 sayımları da dedup-sonrasına çekildi (60,961 / 22,715 / p=0.3726; review 60,960/60,961, 56,467 multiple, 4,485 expert, 8 guideline); "unique missense variants" ifadesiyle 63,452−2,482 aritmetiği kapatıldı, §4.6'daki "(one copy of each duplicate pair)" silindi. Makalede satır-dedup'ından bahseden yer kalmadı. (Düşen 9 kayıt: 7 patho, 2 benign; non-missense set'te 1 kopya daha var, NB50 onu dedup etmiyor — makale sayılarını etkilemiyor.)
+- §4.3 "15 of the 50 most frequent genes one-sided" → 16 (dedup RAI1'i listeye sokuyor; doğrulandı).
+
+## ✅ Meta-Predictor Ablasyonu Rank-Score Düzeltmesi (2026-11-24)
+
+**Bulgu (v9 fact-check):** NB50 `meta_rankscore_cols` listesini hesaplıyor ama `nb50_column_lists.json`'a yazmıyordu. NB51/NB52 listeyi `col_lists.get('meta_rankscore_cols', [])` ile okuduğu için boş liste alıyordu (NB51 çıktısı: `rankscore=0`). Yani meta ablasyonları 63 değil 39 sütun (NB51), top-200'de 43 değil 28 sütun (NB52 A6) çıkarıyordu; monoton rank-score ikizleri (ör. `metarnn__rank_score`) modelde kalıyordu. Makale metni "63 sütun" diyordu → metin ile kod çelişiyordu.
+
+**Düzeltme:** NB50 Cell 7 `meta_json`'a `'meta_rankscore_cols': meta_rankscore_cols` eklendi (tek satır). NB50→NB51→NB52 yeniden koşuldu (kernel `teknofest-py312`; log: `results/v40_63k_idcols_dedup/chain_meta_rankscore_fix.log`). NB53/54/55/57 koşulmadı: reçete, top-200 listesi ve hipotez karnesi byte düzeyinde aynı (A6 kararı yine "dahil et").
+
+| | Eski (rank-score'lar modelde kaldı) | Yeni (63 / 43 sütun) |
+|---|---|---|
+| NB51 meta ablasyonu (484 feature) | 0.9900 → 0.9875, Δ 0.0025 | 0.9900 → 0.9869, **Δ 0.0031** |
+| NB51 gen-ezberi farkı (meta'sız set) | 0.0028 | **0.0036** (0.9869 vs 0.9833) |
+| NB52 A6 (top-200) | 28 sütun, 0.9865, Δ 0.0036 | **43 sütun, 0.9855, Δ 0.0046** |
+
+- Yorumlar değişmedi: tüm meta bloğu çıkınca bile F1 0.9869 (floor 0.5429); top-200 düşüşü yine tam havuzdakinden büyük (0.0046 > 0.0031); gen farkı hâlâ ihmal edilebilir.
+- NB51 yüksek-AUC sınıflandırması artık kendiliğinden 23 meta / 4 pop / 2 func / 1 unknown (cardioboost) → makaledeki elle yapılan sınıflandırmayla aynı.
+- **Makale:** `~/Downloads/Missense Paper-v9_efe-revised_meta-fix.docx` — 6 yerde tracked change (yazar "Meta ablation fix"): §3.2, §4.4(3), §4.4(4), §5.2, §5.4, Tablo 2 başlığı. Metinde rerun'dan bahsedilmedi.
+- **Yan etki (kapandı):** SmallMLP (H8) deterministik değil — yeniden koşuda 0.9837 → 0.9833 (gap 0.0061 → 0.0065; H8 kararı aynı). Fit süreleri makine yüküne bağlı: A4 all/top200 56.7/37.6 s → 51.5/31.8 s. Kullanıcı onayıyla makalede de güncellendi (aynı dosya, 5 tracked change daha): §5.4 "57 s to 38 s" → "52 s to 32 s"; Tablo 2 başlığı small MLP 0.9837 → 0.9833; Tablo 3 H7 "34% faster" → "38% faster"; H8 0.9837 → 0.9833, gap 0.0061 → 0.0065. Metin/yorum değişmedi.

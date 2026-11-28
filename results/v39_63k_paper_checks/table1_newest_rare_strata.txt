@@ -1,0 +1,7 @@
+labeled missense n = 60970 prev = 0.3727
+ALL      {'alphamissense': np.float64(0.9592), 'revel': np.float64(0.9763), 'clinpred': np.float64(0.9944), 'metarnn': np.float64(0.996), 'ditto': np.float64(0.9968)}
+newest n= 585 prev 0.648 {'alphamissense': np.float64(0.9707), 'revel': np.float64(0.9852), 'clinpred': np.float64(0.9906), 'metarnn': np.float64(0.9919), 'ditto': np.float64(0.9954)}
+rare A: g4 absent & AoU<1e-4 (NaN excluded) n= 7926 p= 0.741 {'alphamissense': np.float64(0.9271), 'revel': np.float64(0.9649), 'clinpred': np.float64(0.9696), 'metarnn': np.float64(0.9805), 'ditto': np.float64(0.9901)}
+rare B: g4 absent & (AoU<1e-4 or NaN) n= 21850 p= 0.873 {'alphamissense': np.float64(0.9524), 'revel': np.float64(0.9683), 'clinpred': np.float64(0.9821), 'metarnn': np.float64(0.985), 'ditto': np.float64(0.9902)}
+rare C: g4 NaN only & AoU<1e-4 n= 7926 p= 0.741 {'alphamissense': np.float64(0.9271), 'revel': np.float64(0.9649), 'clinpred': np.float64(0.9696), 'metarnn': np.float64(0.9805), 'ditto': np.float64(0.9901)}
+rare D: g4 NaN only & (AoU<1e-4 or NaN) n= 21850 p= 0.873 {'alphamissense': np.float64(0.9524), 'revel': np.float64(0.9683), 'clinpred': np.float64(0.9821), 'metarnn': np.float64(0.985), 'ditto': np.float64(0.9902)}

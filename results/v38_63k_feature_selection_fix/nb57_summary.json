@@ -1,17 +1,17 @@
 {
-  "n_candidate_features": 522,
-  "feature_overlap_count": 143,
-  "feature_overlap_pct": 0.715,
-  "jaccard_similarity": 0.556420233463035,
-  "old_test_f1": 0.9904279898778744,
-  "new_test_f1": 0.9901098901098901,
-  "delta_f1": -0.0003180997679842479,
-  "new_test_errors": 90,
+  "n_candidate_features": 484,
+  "feature_overlap_count": 150,
+  "feature_overlap_pct": 0.75,
+  "jaccard_similarity": 0.6,
+  "old_test_f1": 0.9900815516861362,
+  "new_test_f1": 0.9903083700440528,
+  "delta_f1": 0.00022681835791660276,
+  "new_test_errors": 88,
   "new_confusion_matrix": {
-    "tn": 7598,
-    "fp": 52,
-    "fn": 38,
-    "tp": 4505
+    "tn": 7609,
+    "fp": 41,
+    "fn": 47,
+    "tp": 4496
   },
   "floor_f1_test": 0.5429015296367113,
   "verdict": "IHMAL EDILEBILIR FARK -- feature listesi train-only fit edilse de sonuc pratikte ayni"

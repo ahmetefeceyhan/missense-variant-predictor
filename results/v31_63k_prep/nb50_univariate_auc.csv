@@ -32,10 +32,10 @@ gnomad__af,0.9522890313640638
 cardioboost__cardiomyopathy,0.9498939043209876
 metasvm__rankscore,0.9496166691049678
 metasvm__score,0.9496166650338627
-mutpred1__mutpred_general_score,0.9493719313040827
 mutpred1__mutpred_rankscore,0.9493719313040827
-metalr__rankscore,0.9490008551356278
+mutpred1__mutpred_general_score,0.9493719313040827
 metalr__score,0.9490008551356278
+metalr__rankscore,0.9490008551356278
 gnomad4__af_rem,0.9483877691542814
 regeneron__ALL_AF,0.9481480383790073
 allofus250k__gvs_all_af,0.9472512775280981
@@ -108,8 +108,8 @@ lrt__lrt_score,0.8452841497066662
 gnomad__af_asj,0.8404348058461387
 gnomad4__af_nfe,0.8395370260376794
 gnomad4__ac_nfe,0.838107824503049
-cscape_coding__score,0.8311356096591519
 cscape_coding__rankscore,0.8311356096591519
+cscape_coding__score,0.8311356096591519
 cscape__score,0.8309495463326877
 uk10k_cohort__uk10k_af,0.830608781384752
 alfa_european__european_alt,0.8292103848630146
@@ -124,7 +124,6 @@ uk10k_cohort__uk10k_alspac_af,0.8236681117608274
 uk10k_cohort__uk10k_alspac_ac,0.8220795658216916
 chasmplus_CHOL__score,0.8213230649487955
 chasmplus_CHOL__pval,0.8213230493948569
-gwas_catalog__or_beta,0.8211080827618544
 allofus250k__gvs_eur_af,0.8204437789381241
 allofus250k__gvs_eur_ac,0.8202335836491238
 chasmplus_KICH__score,0.8199748973718877
@@ -148,7 +147,6 @@ siphy__logodds,0.8011211545941653
 siphy__logodds_rank,0.80112090613555
 chasmplus_ACC__score,0.7941768261690264
 chasmplus_ACC__pval,0.7941757719576379
-civic__id,0.7902222222222223
 chasmplus_PAAD__score,0.7897961446436461
 chasmplus_PAAD__pval,0.7897956359722494
 chasmplus_LAML__score,0.7891301082901608
@@ -193,8 +191,8 @@ allofus250k__gvs_mid_ac,0.7415850974877192
 gnomad4__nhomalt_rem,0.7402717281310771
 chasmplus_SKCM__pval,0.7395051839134098
 chasmplus_SKCM__score,0.7395051695116149
-phastcons__phastcons470_mamm,0.7383979321501082
 phastcons__phastcons470_mamm_r,0.7383979321501082
+phastcons__phastcons470_mamm,0.7383979321501082
 chasmplus_LUAD__score,0.7345781714496771
 chasmplus_LUAD__pval,0.734577939292743
 chasmplus_ESCA__score,0.7332245294624823
@@ -248,8 +246,8 @@ sift__med,0.6913815342982846
 gnomad3__af_asj,0.6837113396241428
 chasmplus_UCEC__pval,0.6826193728373631
 chasmplus_UCEC__score,0.682619369957004
-phastcons__phastcons17way_primate,0.6774702573637421
 phastcons__phastcons17way_primate_r,0.6774702573637421
+phastcons__phastcons17way_primate,0.6774702573637421
 gnomad4__af_eas,0.6734462307401248
 gnomad4__ac_eas,0.6710584901841732
 gnomad4__an_eas,0.6685653757820542
@@ -280,10 +278,8 @@ gnomad3__af_eas,0.6248381073441901
 ccr__syn_density,0.6244753206373883
 thousandgenomes_european__gbr_af,0.6212680821821309
 spliceai__ds_dl,0.6203653316669977
-civic__molecular_profile_score,0.6186666666666667
 gnomad4__nhomalt_asj,0.6169667291430181
 gnomad4__an,0.61672512825251
-gwas_catalog__pval,0.6135681103031849
 gnomad4__af_ami,0.613330946472726
 gnomad4__ac_ami,0.6133226969544979
 gnomad4__an_fin,0.6121948228223472
@@ -306,7 +302,6 @@ gnomad4__an_rem,0.5623876415617328
 abraom__allele_freq,0.5621212121212121
 allofus250k__gvs_afr_an,0.5610399883440048
 allofus250k__gvs_eur_an,0.5604179487645722
-gwas_catalog__pmid,0.5602356805715014
 spliceai__ds_dg,0.5589188613189432
 allofus250k__gvs_amr_an,0.5571492909283977
 spliceai__ds_ag,0.5559379414134058
@@ -319,8 +314,8 @@ allofus250k__gvs_sas_an,0.5330826554053619
 base__exonno,0.5278453229357147
 segway__mean_score,0.5274016389911922
 allofus250k__gvs_mid_an,0.5211647414990048
-fitcons__fitcons_coding_score,0.5159657117245555
 fitcons__fitcons_coding_rankscore,0.5159657117245555
+fitcons__fitcons_coding_score,0.5159657117245555
 segway__sum_score,0.5139671760870028
 genehancer__score,0.5121451400551091
 spliceai__ds_al,0.5093929669050299

@@ -1,11 +1,11 @@
 {
-  "cv_f1_all_features_incl_meta": 0.9901179614257345,
-  "cv_auc_all_features_incl_meta": 0.9995586030873183,
+  "cv_f1_all_features_incl_meta": 0.9899894404356117,
+  "cv_auc_all_features_incl_meta": 0.9995471101499518,
   "red_flag_quick_signal": true,
   "n_high_auc_gt_095": 30,
-  "n_high_auc_unknown_investigate": 8,
-  "meta_ablation_f1_delta": 0.002026859266628822,
-  "gene_memorization_gap": 0.0036076193432076353,
+  "n_high_auc_unknown_investigate": 1,
+  "meta_ablation_f1_delta": 0.003095550595655583,
+  "gene_memorization_gap": 0.0035939922414390812,
   "n_duplicate_rows": 0,
   "n_conflicting_label_groups": 0,
   "floor_f1": 0.5429274821932215

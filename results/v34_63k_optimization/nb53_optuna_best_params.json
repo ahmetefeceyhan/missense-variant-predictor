@@ -1,16 +1,16 @@
 {
   "best_params": {
-    "num_leaves": 150,
-    "max_depth": 4,
-    "learning_rate": 0.11455183364566728,
-    "n_estimators": 488,
-    "min_child_samples": 75,
-    "subsample": 0.8566043114169304,
-    "colsample_bytree": 0.6341508096539421,
-    "reg_alpha": 7.450048837777351e-08,
-    "reg_lambda": 0.012235743786081084
+    "num_leaves": 45,
+    "max_depth": 6,
+    "learning_rate": 0.15916740425833004,
+    "n_estimators": 496,
+    "min_child_samples": 65,
+    "subsample": 0.8631452695906531,
+    "colsample_bytree": 0.9380268055790324,
+    "reg_alpha": 4.752120853395926e-06,
+    "reg_lambda": 0.0017182235893071266
   },
-  "best_cv_f1": 0.9907003864181835,
+  "best_cv_f1": 0.9904966322092168,
   "n_trials": 100,
-  "elapsed_seconds": 3336.7
+  "elapsed_seconds": 4404.9
 }

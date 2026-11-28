@@ -1,0 +1,40 @@
+n 60970
+
+### gwas_catalog__pmid: present 0.048 | present|P=0.006 present|B=0.073 | patho rate among present=0.046 | AUC(presence)=0.466 | nunique=598
+   samples: ['30220432.0', '29875488.0', '30778226.0']
+
+### dbsnp__rsid: present 0.972 | present|P=0.926 present|B=0.999 | patho rate among present=0.355 | AUC(presence)=0.464 | nunique=57337
+   samples: ['rs2273837', 'rs200926094', 'rs2065157059']
+
+### mutpred1__external_protein_id: present 0.399 | present|P=0.854 present|B=0.129 | patho rate among present=0.798 | AUC(presence)=0.863 | nunique=2467
+   samples: ['P02461', 'P08F94', 'O75445']
+
+### gwas_catalog__all_annots: present 0.048 | present|P=0.006 present|B=0.073 | patho rate among present=0.046 | AUC(presence)=0.466 | nunique=2916
+   samples: ['[{"disease": "Urinary albumin excretion (no hypertensive medication)", "pmid": "30220432", "init_samp": "302,6', '[{"disease": "GDP-fucose protein O-fucosyltransferase 1 levels (POFUT1.5634.39.3)", "pmid": "29875488", "init_', '[{"disease": "Waist-to-hip ratio adjusted for BMI (additive genetic model)", "pmid": "30778226", "init_samp": ']
+
+### gwas_catalog__init_samp: present 0.048 | present|P=0.006 present|B=0.073 | patho rate among present=0.046 | AUC(presence)=0.466 | nunique=867
+   samples: ['302,687 European ancestry individuals without hypertensive medication', '3,301 European ancestry individuals', '288,492 European ancestry individuals']
+
+### gwas_catalog__disease: present 0.048 | present|P=0.006 present|B=0.073 | patho rate among present=0.046 | AUC(presence)=0.466 | nunique=1715
+   samples: ['Urinary albumin excretion (no hypertensive medication)', 'GDP-fucose protein O-fucosyltransferase 1 levels (POFUT1.5634.39.3)', 'Waist-to-hip ratio adjusted for BMI (additive genetic model)']
+
+### gwas_catalog__or_beta: present 0.045 | present|P=0.006 present|B=0.068 | patho rate among present=0.049 | AUC(presence)=0.469 | nunique=2447
+   samples: ['0.0685', '0.3557506', '0.031949']
+
+### genehancer__target_genes: present 0.254 | present|P=0.275 present|B=0.241 | patho rate among present=0.404 | AUC(presence)=0.517 | nunique=5422
+   samples: ['ZFP57: 54.60, ZNRD1ASP: 45.36, ZNF311: 37.58, HCG18: 27.69, PPP1R10: 27.11, HCG4P7: 26.35, PAIP1P1: 24.53, TRI', 'PSMD5: 13.31, ENSG00000270917: 12.38, STOM: 12.15, LOC102723324: 12.15, GSN-AS1: 11.72, ENSG00000239593: 11.69', 'SPC24: 6.17, MIR6886: 0.44, LDLR: 0.29']
+
+### eve__all_annotations: present 0.536 | present|P=0.785 present|B=0.388 | patho rate among present=0.546 | AUC(presence)=0.698 | nunique=32366
+   samples: ['[["ENST00000304218", 0.4013059824689864]]', '[["ENST00000398334", 0.058219729574892076], ["ENST00000324138", 0.058219729574892076]]', '[["ENST00000303395", 0.1362629920153502]]']
+
+### gmvp__all_annotations: present 0.968 | present|P=0.964 present|B=0.970 | patho rate among present=0.371 | AUC(presence)=0.497 | nunique=59003
+   samples: ['[["ENST00000355349", 0.9187633043685329]]', '[["ENST00000366600", 0.8185748973376267]]', '[["ENST00000256707", 0.4007542340491416]]']
+
+### metarnn__all_annotations: present 1.000 | present|P=1.000 present|B=1.000 | patho rate among present=0.373 | AUC(presence)=0.500 | nunique=60936
+   samples: ['[["ENST00000650433", 1.2687016e-06, "Tolerated"], ["ENST00000404138", 1.2687016e-06, "Tolerated"], ["ENST00000', '[["ENST00000543106", 0.0022657514, "Tolerated"], ["ENST00000389385", 0.0022657514, "Tolerated"], ["ENST0000055', '[["ENST00000503569", 0.0034231544, "Tolerated"], ["ENST00000226760", 0.0034231544, "Tolerated"]]']
+
+### gwas_catalog__pval: present 0.048 | present|P=0.006 present|B=0.073 | patho rate among present=0.046 | AUC(presence)=0.466 | nunique=101
+   samples: ['4e-09', '0.0', '3e-13']
+
+### cancer_hotspots__samples: present 0.008 | present|P=0.022 present|B=0.000 | patho rate among present=0.990 | AUC(presence)=0.511 | nunique=417
+   samples: ['[["cnsbrain", 1]]', '[["bowel", 4], ["lung", 4], ["cnsbrain", 3], ["esophagusstomach", 3], ["ovaryfallopiantube", 2], ["biliarytrac', '[["kidney", 1]]']

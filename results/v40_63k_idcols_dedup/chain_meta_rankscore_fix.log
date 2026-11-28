@@ -1,0 +1,137 @@
+=== START 50_63k_prep_eda 2026-11-24 12:43:29
+[NbConvertApp] Converting notebook 50_63k_prep_eda.ipynb to notebook
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/jupyterlab/4.3.5/libexec/bin/jupyter-nbconvert", line 8, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/opt/homebrew/Cellar/jupyterlab/4.3.5/libexec/lib/python3.13/site-packages/jupyter_core/application.py", line 283, in launch_instance
+    super().launch_instance(argv=argv, **kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/jupyterlab/4.3.5/libexec/lib/python3.13/site-packages/traitlets/config/application.py", line 1075, in launch_instance
+    app.start()
+    ~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/jupyterlab/4.3.5/libexec/lib/python3.13/site-packages/nbconvert/nbconvertapp.py", line 420, in start
+    self.convert_notebooks()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/jupyterlab/4.3.5/libexec/lib/python3.13/site-packages/nbconvert/nbconvertapp.py", line 597, in convert_notebooks
+    self.convert_single_notebook(notebook_filename)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/jupyterlab/4.3.5/libexec/lib/python3.13/site-packages/nbconvert/nbconvertapp.py", line 563, in convert_single_notebook
+    output, resources = self.export_single_notebook(
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        notebook_filename, resources, input_buffer=input_buffer
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/homebrew/Cellar/jupyterlab/4.3.5/libexec/lib/python3.13/site-packages/nbconvert/nbconvertapp.py", line 487, in export_single_notebook
+    output, resources = self.exporter.from_filename(
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        notebook_filename, resources=resources
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/homebrew/Cellar/jupyterlab/4.3.5/libexec/lib/python3.13/site-packages/nbconvert/exporters/exporter.py", line 201, in from_filename
+    return self.from_file(f, resources=resources, **kw)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/jupyterlab/4.3.5/libexec/lib/python3.13/site-packages/nbconvert/exporters/exporter.py", line 220, in from_file
+    return self.from_notebook_node(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        nbformat.read(file_stream, as_version=4), resources=resources, **kw
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/opt/homebrew/Cellar/jupyterlab/4.3.5/libexec/lib/python3.13/site-packages/nbconvert/exporters/notebook.py", line 36, in from_notebook_node
+    nb_copy, resources = super().from_notebook_node(nb, resources, **kw)
+                         ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/jupyterlab/4.3.5/libexec/lib/python3.13/site-packages/nbconvert/exporters/exporter.py", line 154, in from_notebook_node
+    nb_copy, resources = self._preprocess(nb_copy, resources)
+                         ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/jupyterlab/4.3.5/libexec/lib/python3.13/site-packages/nbconvert/exporters/exporter.py", line 353, in _preprocess
+    nbc, resc = preprocessor(nbc, resc)
+                ~~~~~~~~~~~~^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/jupyterlab/4.3.5/libexec/lib/python3.13/site-packages/nbconvert/preprocessors/base.py", line 48, in __call__
+    return self.preprocess(nb, resources)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/jupyterlab/4.3.5/libexec/lib/python3.13/site-packages/nbconvert/preprocessors/execute.py", line 103, in preprocess
+    self.preprocess_cell(cell, resources, index)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/jupyterlab/4.3.5/libexec/lib/python3.13/site-packages/nbconvert/preprocessors/execute.py", line 124, in preprocess_cell
+    cell = self.execute_cell(cell, index, store_history=True)
+  File "/opt/homebrew/Cellar/jupyterlab/4.3.5/libexec/lib/python3.13/site-packages/jupyter_core/utils/__init__.py", line 165, in wrapped
+    return loop.run_until_complete(inner)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.13/3.13.11_1/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/jupyterlab/4.3.5/libexec/lib/python3.13/site-packages/nbclient/client.py", line 1062, in async_execute_cell
+    await self._check_raise_for_error(cell, cell_index, exec_reply)
+  File "/opt/homebrew/Cellar/jupyterlab/4.3.5/libexec/lib/python3.13/site-packages/nbclient/client.py", line 918, in _check_raise_for_error
+    raise CellExecutionError.from_cell_and_msg(cell, exec_reply_content)
+nbclient.exceptions.CellExecutionError: An error occurred while executing the following cell:
+------------------
+# Cell 2: Chunked CSV -> Parquet donusumu (object -> category)
+import pyarrow as pa
+import pyarrow.parquet as pq
+
+FULL_PARQUET = os.path.join(PARQUET_DIR, 'full_63k.parquet')
+CHUNK_SIZE = 5000
+
+if os.path.exists(FULL_PARQUET):
+    print(f'{FULL_PARQUET} zaten var, donusum atlaniyor.')
+else:
+    # Object sutunlarin cardinality'sini ilk chunk'tan tahmin etmek yerine
+    # tum chunk'lari tek bir DataFrame'de birlestirip sonra category'ye ceviriyoruz --
+    # 63k satir icin bu hala bellekte tasinabilir (asil sisirme object dtype'in
+    # Python-string overhead'inden geliyor, category donusumu bunu cozuyor).
+    reader = pd.read_csv(RAW_CSV, chunksize=CHUNK_SIZE, low_memory=False)
+    chunks = []
+    for i, chunk in enumerate(reader):
+        chunks.append(chunk)
+        if (i + 1) % 5 == 0:
+            print(f'  {(i+1) * CHUNK_SIZE} satir okundu...')
+    df_full = pd.concat(chunks, ignore_index=True)
+    del chunks
+    print('Toplam satir:', len(df_full), 'sutun:', df_full.shape[1])
+
+    # Chunked okuma, farkli chunk'larda ayni sutuna farkli dtype (int/str) atayabilir
+    # (ornegin clinvar__dbsnp_id bazi chunk'larda tumu sayisal gorunup int, bazilarinda
+    # NaN/string karisik oldugu icin object kalabilir) -- concat sonrasi object dtype
+    # icindeki degerler hala karisik Python tipte olabilir. category'ye cevirmeden once
+    # once str'e normalize ediyoruz ki pyarrow tek bir Arrow tipine cevirebilsin.
+    obj_cols = df_full.select_dtypes(include='object').columns
+    for c in obj_cols:
+        df_full[c] = df_full[c].astype(str).replace('nan', np.nan).astype('category')
+
+    df_full.to_parquet(FULL_PARQUET, engine='pyarrow', index=False)
+    print(f'Yazildi: {FULL_PARQUET} ({os.path.getsize(FULL_PARQUET) / 1e6:.1f} MB)')
+    del df_full
+
+df_full = pd.read_parquet(FULL_PARQUET)
+print('Parquet okundu:', df_full.shape)
+------------------
+
+
+[0;31m---------------------------------------------------------------------------[0m
+[0;31mModuleNotFoundError[0m                       Traceback (most recent call last)
+Cell [0;32mIn[2], line 2[0m
+[1;32m      1[0m [38;5;66;03m# Cell 2: Chunked CSV -> Parquet donusumu (object -> category)[39;00m
+[0;32m----> 2[0m [38;5;28;01mimport[39;00m[38;5;250m [39m[38;5;21;01mpyarrow[39;00m[38;5;250m [39m[38;5;28;01mas[39;00m[38;5;250m [39m[38;5;21;01mpa[39;00m
+[1;32m      3[0m [38;5;28;01mimport[39;00m[38;5;250m [39m[38;5;21;01mpyarrow[39;00m[38;5;21;01m.[39;00m[38;5;21;01mparquet[39;00m[38;5;250m [39m[38;5;28;01mas[39;00m[38;5;250m [39m[38;5;21;01mpq[39;00m
+[1;32m      5[0m FULL_PARQUET [38;5;241m=[39m os[38;5;241m.[39mpath[38;5;241m.[39mjoin(PARQUET_DIR, [38;5;124m'[39m[38;5;124mfull_63k.parquet[39m[38;5;124m'[39m)
+
+[0;31mModuleNotFoundError[0m: No module named 'pyarrow'
+
+=== FAIL 50_63k_prep_eda
+##### RESTART kernel=teknofest-py312 2026-11-24 12:43:55
+=== START 50_63k_prep_eda 2026-11-24 12:43:55
+[NbConvertApp] Converting notebook 50_63k_prep_eda.ipynb to notebook
+[NbConvertApp] Writing 50299 bytes to 50_63k_prep_eda.ipynb
+=== END 50_63k_prep_eda 2026-11-24 12:44:11
+=== START 51_63k_leakage_audit 2026-11-24 12:44:11
+[NbConvertApp] Converting notebook 51_63k_leakage_audit.ipynb to notebook
+[NbConvertApp] Writing 33941 bytes to 51_63k_leakage_audit.ipynb
+=== END 51_63k_leakage_audit 2026-11-24 12:45:49
+=== START 52_63k_baseline_hypotheses 2026-11-24 12:45:49
+[NbConvertApp] Converting notebook 52_63k_baseline_hypotheses.ipynb to notebook
+[NbConvertApp] Writing 60879 bytes to 52_63k_baseline_hypotheses.ipynb
+=== END 52_63k_baseline_hypotheses 2026-11-24 14:00:12

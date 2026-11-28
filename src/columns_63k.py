@@ -215,6 +215,22 @@ NB56_ID_LEAK_COLS = [
     'mutpred2__all_annotations',
 ]
 
+# NB56'nin TARTISMALI (borderline) listesi -- ID degil ama kayit/fenotip metadata'si
+# veya gen-duzeyi tanimlayici. NB56'da yalnizca duyarlilik kolu olarak test edilmisti;
+# danisman karari (2026-10-22): NB56_ID_LEAK_COLS ile birlikte (toplam 38) NB50'de
+# feature havuzundan dogrudan cikarilir, pipeline NB50->NB55 yeniden kosulur.
+NB56_DISPUTED_COLS = [
+    'gwas_catalog__pval', 'gwas_catalog__risk_allele', 'gwas_catalog__risk_allele_match',
+    'civic__molecular_profile_score', 'grasp__phenotype', 'gtex__gtex_gene', 'gtex__gtex_tissue',
+    'cancer_hotspots__samples', 'denovo__PrimaryPhenotype', 'denovo__Validation',
+    'pharmgkb__chemicals', 'repeat__repeatname', 'ncrna__ncrnaname',
+]
+
+# 'litvar__rsid', 'dbsnp__rsid'in birebir kopyasi: eskiden duplicate-sutun temizliginde
+# dusuyordu (ikizi dbsnp__rsid havuzda kaliyordu). dbsnp__rsid yukarida cikarilinca bu
+# kopya havuza sizdi -- ayni rsID tanimlayicisi oldugu icin acikca cikariliyor.
+NB56_ID_TWIN_COLS = ['litvar__rsid']
+
 # ============================================================================
 # 5. PRED / CLASS STRING SUTUNLARI (kategorik, sayisal DEGIL)
 # ============================================================================

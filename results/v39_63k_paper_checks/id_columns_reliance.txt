@@ -1,0 +1,35 @@
+split 48776 12194
+
+col | test non-missing | of those seen in train
+gwas_catalog__pmid                0.051    0.862
+dbsnp__rsid                       0.972    0.052
+mutpred1__external_protein_id     0.399    0.961
+gwas_catalog__all_annots          0.051    0.011
+gwas_catalog__init_samp           0.051    0.776
+gwas_catalog__disease             0.051    0.506
+gwas_catalog__or_beta             0.047    0.146
+genehancer__target_genes          0.253    0.769
+eve__all_annotations              0.536    0.016
+gmvp__all_annotations             0.968    0.000
+metarnn__all_annotations          1.000    0.000
+gwas_catalog__pval                0.051    0.995
+cancer_hotspots__samples          0.008    0.223
+
+mutpred1 score present == protein id present: 1.0
+eve score present == eve all_annotations present: 1.0
+
+final model gain share / rank (of 200):
+gwas_catalog__pmid               share=0.0263% rank=79
+dbsnp__rsid                      share=0.0424% rank=51
+mutpred1__external_protein_id    share=0.0197% rank=90
+gwas_catalog__all_annots         share=0.0000% rank=197
+gwas_catalog__init_samp          share=0.0000% rank=197
+gwas_catalog__disease            share=0.0001% rank=192
+gwas_catalog__or_beta            share=0.0122% rank=121
+genehancer__target_genes         share=0.0062% rank=152
+eve__all_annotations             share=0.0327% rank=64
+gmvp__all_annotations            share=0.0471% rank=41
+metarnn__all_annotations         share=0.0508% rank=36
+gwas_catalog__pval               share=0.0149% rank=104
+cancer_hotspots__samples         share=0.0051% rank=158
+sum share of 13 cols: 0.257%

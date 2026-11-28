@@ -3,18 +3,18 @@
   "n_missense": 60970,
   "n_nonmissense": 2482,
   "n_excluded_label": 11,
-  "n_cols_after_leak_cleanup": 606,
+  "n_cols_after_leak_cleanup": 567,
   "n_constant_cols_dropped": 70,
-  "n_duplicate_cols_dropped": 3,
+  "n_duplicate_cols_dropped": 2,
   "n_duplicate_rows_found": 18,
   "n_conflicting_dup_row_groups": 0,
   "n_duplicate_rows_dropped": 9,
   "n_rows_final": 60961,
-  "n_cols_final": 533,
+  "n_cols_final": 495,
   "prevalence_patho": 0.3726,
   "floor_f1": 0.5429,
   "n_meta_predictor_score_cols_retained_separately": 33,
   "n_columns_auc_gt_095": 30,
-  "mean_missing_pct": 0.3794,
-  "n_strong_mnar_cols_phi_gt_01": 123
+  "mean_missing_pct": 0.371,
+  "n_strong_mnar_cols_phi_gt_01": 120
 }

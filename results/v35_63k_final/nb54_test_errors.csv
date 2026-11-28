@@ -9,7 +9,7 @@ RFX7,0,0,0.0,correct
 LMAN1,0,0,0.0,correct
 COL7A1,1,1,1.0,correct
 SCN2A,1,1,1.0,correct
-CACNA1A,0,0,0.0,correct
+CACNA1A,0,0,0.0006374663477122109,correct
 CTNS,1,1,1.0,correct
 JAG1,0,0,0.0,correct
 CACNA1C,1,1,1.0,correct
@@ -75,7 +75,7 @@ EGLN1,0,0,0.0,correct
 AUTS2,0,0,0.0,correct
 RP1,0,0,0.0,correct
 HADHA,1,1,1.0,correct
-PIK3CD,1,1,1.0,correct
+PIK3CD,1,1,0.999901406485637,correct
 NBEA,0,0,0.0,correct
 LDLR,1,1,1.0,correct
 MYBPC3,1,1,1.0,correct
@@ -96,7 +96,7 @@ MRPL44,1,1,1.0,correct
 PIEZO1,0,0,0.0,correct
 ASS1,1,1,1.0,correct
 IDS,1,1,1.0,correct
-MCCC2,1,0,0.3636640910127728,FN
+MCCC2,1,0,0.006525459829889587,FN
 SPAST,1,1,1.0,correct
 BRCA2,0,0,0.0,correct
 GLRA1,1,1,1.0,correct
@@ -112,7 +112,7 @@ SLC12A3,1,1,1.0,correct
 SLC22A5,1,1,1.0,correct
 MPDZ,0,0,0.0,correct
 DVL3,0,0,0.0,correct
-RPE65,0,0,0.32399798777561833,correct
+RPE65,0,0,0.12656825461248944,correct
 KANK4,0,0,0.0,correct
 PRDM5,0,0,0.0,correct
 ROR2,0,0,0.0,correct
@@ -258,7 +258,7 @@ SORL1,0,0,0.0,correct
 ABCA4,1,1,1.0,correct
 KY,0,0,0.0,correct
 FGF12,1,1,1.0,correct
-F11,1,1,1.0,correct
+F11,1,1,0.9999901361706658,correct
 HHIPL2,0,0,0.0,correct
 RB1,0,0,0.0,correct
 SLC44A4,0,0,0.0,correct
@@ -280,7 +280,7 @@ GBE1,1,1,1.0,correct
 FAN1,0,0,0.0,correct
 GCK,1,1,1.0,correct
 CASR,1,1,1.0,correct
-CDH23,1,1,1.0,correct
+CDH23,1,1,0.9993490823009507,correct
 AP2S1,1,1,1.0,correct
 GAA,1,1,1.0,correct
 CYP11B2,1,1,1.0,correct
@@ -293,7 +293,7 @@ TRIP11,0,0,0.0,correct
 COL4A4,1,1,1.0,correct
 ASXL2,0,0,0.0,correct
 OBSCN,0,0,0.0,correct
-ANXA11,1,0,0.4117076745316139,FN
+ANXA11,1,0,0.2335824667453476,FN
 DNAH17,0,0,0.0,correct
 SLC35A3,0,0,0.0,correct
 RAD54B,0,0,0.0,correct
@@ -354,7 +354,7 @@ ABCC9,1,1,1.0,correct
 HNF1A,0,0,0.0,correct
 PTEN,0,0,0.0,correct
 LMF1,0,0,0.0,correct
-RHOBTB2,0,0,0.058898353678304934,correct
+RHOBTB2,0,0,0.006812513664476963,correct
 ADM,0,0,0.0,correct
 AP2S1,1,1,1.0,correct
 COL1A2,1,1,1.0,correct
@@ -378,7 +378,7 @@ PIGB,0,0,0.0,correct
 SYNE4,0,0,0.0,correct
 SP110,0,0,0.0,correct
 DMGDH,0,0,0.0,correct
-OCA2,1,1,0.7034278098649417,correct
+OCA2,1,0,0.18058424076280674,FN
 CFHR3,0,0,0.0,correct
 MMADHC,0,0,0.0,correct
 APOB,0,0,0.0,correct
@@ -409,13 +409,13 @@ LTBP4,0,0,0.0,correct
 MYOC,1,1,1.0,correct
 COPA,0,0,0.0,correct
 SHANK3,0,0,0.0,correct
-RYR1,1,1,1.0,correct
+RYR1,1,1,0.9967620350780421,correct
 GLA,1,1,1.0,correct
 FITM1,0,0,0.0,correct
 NLRP1,0,0,0.0,correct
 USP44,0,0,0.0,correct
 GRM8,0,0,0.0,correct
-RECQL4,1,1,0.9420745943658179,correct
+RECQL4,1,0,0.23494981787172378,FN
 PKHD1L1,0,0,0.0,correct
 RS1,1,1,1.0,correct
 LDLR,1,1,1.0,correct
@@ -497,7 +497,7 @@ ABL1,0,0,0.0,correct
 MEGF10,0,0,0.0,correct
 GUCA1A,1,1,1.0,correct
 EHMT1,0,0,0.0,correct
-PANK2,1,1,1.0,correct
+PANK2,1,1,0.9945511683028316,correct
 COL4A3,1,1,1.0,correct
 DYNC1H1,0,0,0.0,correct
 ASH1L,0,0,0.0,correct
@@ -522,7 +522,7 @@ DNM1,0,0,0.0,correct
 SH3BP2,1,1,1.0,correct
 ABCD1,1,1,1.0,correct
 CYP1B1,1,1,1.0,correct
-CHL1,0,0,0.0,correct
+CHL1,0,0,0.00016666917214382937,correct
 TNNC1,1,1,1.0,correct
 COL1A1,1,1,1.0,correct
 CREBBP,1,1,1.0,correct
@@ -596,7 +596,7 @@ BBS1,1,1,1.0,correct
 RYR1,1,1,1.0,correct
 TNXB,0,0,0.0,correct
 SHROOM3,0,0,0.0,correct
-SNAP25,0,1,0.8032010933168734,FP
+SNAP25,0,1,0.562268163190465,FP
 MCCC2,1,1,1.0,correct
 SERPINI1,0,0,0.0,correct
 ATRX,0,0,0.0,correct
@@ -683,7 +683,7 @@ CHCHD2,0,0,0.0,correct
 SLC29A3,1,1,1.0,correct
 KRT4,0,0,0.0,correct
 KAT6B,0,0,0.0,correct
-MSH2,0,0,0.0,correct
+MSH2,0,0,2.6314172120419072e-05,correct
 DNAAF1,0,0,0.0,correct
 ITPA,0,0,0.0,correct
 NDUFA10,0,0,0.0,correct
@@ -756,7 +756,7 @@ RYR2,1,1,1.0,correct
 RHO,1,1,1.0,correct
 ATP8B1,1,1,1.0,correct
 NKTR,0,0,0.0,correct
-CHD2,0,0,0.0,correct
+CHD2,0,0,1.316708461512816e-05,correct
 BRCA2,1,1,1.0,correct
 VHL,1,1,1.0,correct
 F8,1,1,1.0,correct
@@ -816,7 +816,7 @@ TP53,1,1,1.0,correct
 ATP7A,0,0,0.0,correct
 ARID1A,0,0,0.0,correct
 FLAD1,0,0,0.0,correct
-TP53,1,1,1.0,correct
+TP53,1,1,0.999963333234391,correct
 RAI1,0,0,0.0,correct
 KAT2B,0,0,0.0,correct
 DKC1,1,1,1.0,correct
@@ -839,7 +839,7 @@ CLN3,0,0,0.0,correct
 FANCA,1,1,1.0,correct
 RHO,1,1,1.0,correct
 KIF21A,0,0,0.0,correct
-BRCA1,0,0,0.0,correct
+BRCA1,0,0,0.00016639491502384187,correct
 LIPI,0,0,0.0,correct
 FMN1,0,0,0.0,correct
 CAPN1,0,0,0.0,correct
@@ -875,7 +875,7 @@ OPA1,1,1,1.0,correct
 FLNA,0,0,0.0,correct
 RAB3GAP2,1,1,1.0,correct
 ALDH4A1,0,0,0.0,correct
-CHD4,0,1,1.0,FP
+CHD4,0,1,0.9991362039428872,FP
 SHBG,0,0,0.0,correct
 FLG,0,0,0.0,correct
 WNK3,0,0,0.0,correct
@@ -890,7 +890,7 @@ USP34,0,0,0.0,correct
 CLCC1,0,0,0.0,correct
 CFTR,1,1,1.0,correct
 FBN1,1,1,1.0,correct
-CACNA1E,0,0,0.0,correct
+CACNA1E,0,0,0.00035678834462808976,correct
 ABCD1,1,1,1.0,correct
 POLE,0,0,0.0,correct
 ALG13,0,0,0.0,correct
@@ -901,7 +901,7 @@ CASZ1,0,0,0.0,correct
 GNAO1,0,0,0.0,correct
 ABCC8,1,1,1.0,correct
 DDX10,0,0,0.0,correct
-GLB1,1,1,1.0,correct
+GLB1,1,1,0.9999446260701135,correct
 BEST1,1,1,1.0,correct
 HNRNPDL,0,0,0.0,correct
 SGCA,1,1,1.0,correct
@@ -973,7 +973,7 @@ FH,1,1,1.0,correct
 SEMA3C,0,0,0.0,correct
 MECP2,0,0,0.0,correct
 ENG,1,1,1.0,correct
-GCK,1,1,1.0,correct
+GCK,1,1,0.9990001024702805,correct
 RDH12,1,1,1.0,correct
 COL7A1,1,1,1.0,correct
 NSMCE3,0,0,0.0,correct
@@ -984,13 +984,13 @@ SON,0,0,0.0,correct
 RUNX1,0,0,0.0,correct
 RSPRY1,0,0,0.0,correct
 CYFIP2,0,0,0.0,correct
-CHRNA2,0,1,0.5221448150716588,FP
+CHRNA2,0,0,0.16740479482596418,correct
 ABCA4,1,1,1.0,correct
 ACADS,1,1,1.0,correct
 TNK2,0,0,0.0,correct
 AURKB,0,0,0.0,correct
 MTOR,1,1,1.0,correct
-CLIC5,0,0,0.0,correct
+CLIC5,0,0,0.0004218208168003167,correct
 ZNF462,0,0,0.0,correct
 CHEK2,0,0,0.0,correct
 COL2A1,1,1,1.0,correct
@@ -1043,7 +1043,7 @@ ESRRB,0,0,0.0,correct
 NFE2L2,0,0,0.0,correct
 F5,0,0,0.0,correct
 ACADS,1,1,1.0,correct
-CTLA4,0,1,1.0,FP
+CTLA4,0,1,0.9999112147764694,FP
 KCTD18,0,0,0.0,correct
 MUC15,0,0,0.0,correct
 SESN2,0,0,0.0,correct
@@ -1055,7 +1055,7 @@ COL1A2,1,1,1.0,correct
 SLC12A3,1,1,1.0,correct
 PLXND1,0,0,0.0,correct
 DCTN1,1,1,1.0,correct
-COL9A2,0,0,0.16966079461563005,correct
+COL9A2,0,0,0.3273689347582518,correct
 RS1,1,1,1.0,correct
 KCNB1,0,0,0.0,correct
 MYH6,0,0,0.0,correct
@@ -1086,7 +1086,7 @@ HHAT,0,0,0.0,correct
 PIGB,0,0,0.0,correct
 MYH7,1,1,1.0,correct
 GCK,1,1,1.0,correct
-NFKBIA,0,0,0.0,correct
+NFKBIA,0,0,0.0004723748196166053,correct
 ASB10,0,0,0.0,correct
 LZTR1,0,0,0.0,correct
 MYL2,1,1,1.0,correct
@@ -1113,7 +1113,7 @@ SLC26A3,0,0,0.0,correct
 LDLR,1,1,1.0,correct
 BMPR2,1,1,1.0,correct
 DHCR7,1,1,1.0,correct
-NHLRC1,1,1,0.9694253130824102,correct
+NHLRC1,1,1,0.9804489933157765,correct
 F13A1,1,1,1.0,correct
 SYCP2,0,0,0.0,correct
 HOXD13,1,1,1.0,correct
@@ -1123,7 +1123,7 @@ SLC26A4,1,1,1.0,correct
 G6PD,1,1,1.0,correct
 EHMT1,0,0,0.0,correct
 AFG2A,0,0,0.0,correct
-CNGB1,1,1,1.0,correct
+CNGB1,1,1,0.9999450123975869,correct
 IFIH1,0,0,0.0,correct
 COQ8B,0,0,0.0,correct
 FYCO1,0,0,0.0,correct
@@ -1138,7 +1138,7 @@ SPINK5,0,0,0.0,correct
 STK11,1,1,1.0,correct
 SORBS3,0,0,0.0,correct
 DNMT3A,0,0,0.0,correct
-MED25,1,1,1.0,correct
+MED25,1,1,0.999668681996416,correct
 JAG1,0,0,0.0,correct
 ATP7B,1,1,1.0,correct
 SLC25A12,0,0,0.0,correct
@@ -1155,7 +1155,7 @@ SCN2A,1,1,1.0,correct
 CASR,1,1,1.0,correct
 ALPL,1,1,1.0,correct
 LAMB1,0,0,0.0,correct
-SYNGAP1,0,0,0.0,correct
+SYNGAP1,0,0,0.028262102291585708,correct
 NLRP2,0,0,0.0,correct
 KANK4,0,0,0.0,correct
 NPC1,1,1,1.0,correct
@@ -1164,7 +1164,7 @@ KDM6A,0,0,0.0,correct
 SHOC2,0,0,0.0,correct
 SLC2A1,1,1,1.0,correct
 LRIT3,0,0,0.0,correct
-RARS2,1,0,0.0,FN
+RARS2,1,0,0.009560522779692516,FN
 SLC12A3,1,1,1.0,correct
 CLMN,0,0,0.0,correct
 FLG,0,0,0.0,correct
@@ -1194,8 +1194,8 @@ PAH,1,1,1.0,correct
 SGCG,1,1,1.0,correct
 TTN,0,0,0.0,correct
 DDX11,0,0,0.0,correct
-G6PD,1,1,0.9214144669920667,correct
-PCDH19,1,1,0.8529720670128522,correct
+G6PD,1,1,0.9954905418725112,correct
+PCDH19,1,1,0.6888305858979286,correct
 MLXIPL,0,0,0.0,correct
 HABP2,0,0,0.0,correct
 SLC26A4,1,1,1.0,correct
@@ -1225,7 +1225,7 @@ KIF11,0,0,0.0,correct
 EP300,0,0,0.0,correct
 A2ML1,0,0,0.0,correct
 MYO7A,1,1,1.0,correct
-CLDN19,1,0,0.23512049199495627,FN
+CLDN19,1,1,0.9838594597611738,correct
 PTPN11,1,1,1.0,correct
 GALNS,1,1,1.0,correct
 RP1L1,0,0,0.0,correct
@@ -1289,7 +1289,7 @@ HCN4,0,0,0.0,correct
 TNFSF9,0,0,0.0,correct
 ANKRD31,0,0,0.0,correct
 GCK,1,1,1.0,correct
-ALPL,1,1,0.770203167298084,correct
+ALPL,1,0,0.10825365432974969,FN
 LYPD3,0,0,0.0,correct
 LRRK1,0,0,0.0,correct
 MECP2,1,1,1.0,correct
@@ -1371,7 +1371,7 @@ GABRB3,0,0,0.0,correct
 GAA,1,1,1.0,correct
 FECH,1,1,1.0,correct
 TBX5,0,0,0.0,correct
-IDS,0,0,0.0,correct
+IDS,0,0,0.0024927232187765334,correct
 CAD,0,0,0.0,correct
 B3GNT2,0,0,0.0,correct
 GRIA2,1,1,1.0,correct
@@ -1462,7 +1462,7 @@ TUBA1A,1,1,1.0,correct
 KCNQ2,1,1,1.0,correct
 COL4A1,1,1,1.0,correct
 PKHD1,1,1,1.0,correct
-CYP2D6,0,0,0.0,correct
+CYP2D6,0,0,8.302996749290481e-05,correct
 PAH,1,1,1.0,correct
 TSC1,0,0,0.0,correct
 ANKZF1,0,0,0.0,correct
@@ -1499,7 +1499,7 @@ ABCC8,1,1,1.0,correct
 NSD1,1,1,1.0,correct
 WAS,1,1,1.0,correct
 DNAH11,0,0,0.0,correct
-NEXMIF,0,0,0.0,correct
+NEXMIF,0,0,2.0958689575995262e-05,correct
 SCN4A,1,1,1.0,correct
 RAI1,0,0,0.0,correct
 TRPV4,0,0,0.0,correct
@@ -1523,7 +1523,7 @@ KMT2D,0,0,0.0,correct
 TAOK1,0,0,0.0,correct
 HCFC1,0,0,0.0,correct
 KLLN,0,0,0.0,correct
-TELO2,1,0,0.0,FN
+TELO2,1,0,0.03366695942613903,FN
 GABBR2,0,0,0.0,correct
 GNAS,1,1,1.0,correct
 TNXB,0,0,0.0,correct
@@ -1546,7 +1546,7 @@ KRT75,0,0,0.0,correct
 ADA,1,1,1.0,correct
 KRT5,1,1,1.0,correct
 GLI3,0,0,0.0,correct
-NLRP7,1,1,1.0,correct
+NLRP7,1,1,0.9990813062224415,correct
 PRR12,0,0,0.0,correct
 LBP,0,0,0.0,correct
 PRKDC,0,0,0.0,correct
@@ -1567,7 +1567,7 @@ GBA1,1,1,1.0,correct
 DNM2,0,0,0.0,correct
 LBP,0,0,0.0,correct
 LDLR,1,1,1.0,correct
-TP53,0,0,0.23194281453978247,correct
+TP53,0,0,0.03956841044183923,correct
 CHRNG,1,1,1.0,correct
 KANSL1,0,0,0.0,correct
 EXPH5,0,0,0.0,correct
@@ -1634,7 +1634,7 @@ MACF1,0,0,0.0,correct
 CAV1,0,0,0.0,correct
 ATRX,0,0,0.0,correct
 MAN2B1,0,0,0.0,correct
-COL3A1,1,1,1.0,correct
+COL3A1,1,1,0.9920702742711911,correct
 ANKRD11,0,0,0.0,correct
 ADAM22,0,0,0.0,correct
 SLC26A4,1,1,1.0,correct
@@ -1646,7 +1646,7 @@ GUCY2D,1,1,1.0,correct
 ORC1,0,0,0.0,correct
 RAB11B,0,0,0.0,correct
 RPGRIP1L,0,0,0.0,correct
-IDS,0,1,0.6208762075444635,FP
+IDS,0,1,0.8451485713697162,FP
 PTCH2,0,0,0.0,correct
 IL1RL1,0,0,0.0,correct
 FRAS1,0,0,0.0,correct
@@ -1713,7 +1713,7 @@ MYL2,1,1,1.0,correct
 MAF,1,1,1.0,correct
 TBX1,0,0,0.0,correct
 EXPH5,0,0,0.0,correct
-RET,0,0,0.0,correct
+RET,0,0,0.06695953546684427,correct
 TRIP11,0,0,0.0,correct
 GNAS,0,0,0.0,correct
 IFT172,0,0,0.0,correct
@@ -1726,7 +1726,7 @@ TBCD,0,0,0.0,correct
 FOXE3,0,0,0.0,correct
 CFAP69,0,0,0.0,correct
 SOX17,0,0,0.0,correct
-MSTO1,1,0,0.0,FN
+MSTO1,1,0,0.03092490861442852,FN
 TP53,1,1,1.0,correct
 KMT2D,0,0,0.0,correct
 STIL,0,0,0.0,correct
@@ -1754,14 +1754,14 @@ EIF2B5,1,1,1.0,correct
 ODAD2,0,0,0.0,correct
 SORBS3,0,0,0.0,correct
 SLC25A13,1,1,1.0,correct
-TGM6,0,0,0.0,correct
+TGM6,0,0,1.952398387740548e-05,correct
 SERPING1,0,0,0.0,correct
 DDX3X,1,1,1.0,correct
 SETD1B,0,0,0.0,correct
 FN1,0,0,0.0,correct
 CNGA1,1,1,1.0,correct
 RYR1,1,1,1.0,correct
-CFC1,0,0,0.0,correct
+CFC1,0,0,0.0001457589648640134,correct
 SLC12A3,1,1,1.0,correct
 GRIN2A,1,1,1.0,correct
 KRT6B,0,0,0.0,correct
@@ -1887,7 +1887,7 @@ SETD2,0,0,0.0,correct
 NEB,0,0,0.0,correct
 FLNA,0,0,0.0,correct
 SUMF1,1,1,1.0,correct
-GPX4,1,1,1.0,correct
+GPX4,1,1,0.9875987089343048,correct
 FBN1,1,1,1.0,correct
 DBT,0,0,0.0,correct
 TSC2,1,1,1.0,correct
@@ -1919,7 +1919,7 @@ ACTA1,1,1,1.0,correct
 NLRP3,1,1,1.0,correct
 ANGPT2,0,0,0.0,correct
 EHHADH,0,0,0.0,correct
-GNRHR,1,1,1.0,correct
+GNRHR,1,1,0.9970259457912731,correct
 PCDH15,0,0,0.0,correct
 LRBA,0,0,0.0,correct
 CD2AP,0,0,0.0,correct
@@ -1986,7 +1986,7 @@ EFEMP2,1,1,1.0,correct
 ALMS1,0,0,0.0,correct
 EML1,0,0,0.0,correct
 MRPS34,0,0,0.0,correct
-RDH5,1,1,1.0,correct
+RDH5,1,1,0.9896688687904907,correct
 ZCCHC13,0,0,0.0,correct
 LAMA3,0,0,0.0,correct
 PRAM1,0,0,0.0,correct
@@ -2022,7 +2022,7 @@ FBXL8,0,0,0.0,correct
 GJA1,1,1,1.0,correct
 PLCB1,0,0,0.0,correct
 CCT5,0,0,0.0,correct
-VARS1,1,1,0.6041248938100773,correct
+VARS1,1,0,0.039017920018631,FN
 GLI3,1,1,1.0,correct
 SDHB,1,1,1.0,correct
 MMUT,1,1,1.0,correct
@@ -2052,7 +2052,7 @@ HSD17B3,1,1,1.0,correct
 SFI1,0,0,0.0,correct
 MTHFD1,0,0,0.0,correct
 LDLR,1,1,1.0,correct
-SLC12A3,1,1,1.0,correct
+SLC12A3,1,1,0.9998996538091529,correct
 KANSL1,0,0,0.0,correct
 HR,0,0,0.0,correct
 KCNQ2,1,1,1.0,correct
@@ -2117,7 +2117,7 @@ ABCC6,1,1,1.0,correct
 PRG4,0,0,0.0,correct
 CHD7,0,0,0.0,correct
 NMNAT1,1,1,1.0,correct
-CFHR5,0,0,0.3050720862500309,correct
+CFHR5,0,0,0.020998578649648738,correct
 OBSCN,0,0,0.0,correct
 NF1,1,1,1.0,correct
 CA12,0,0,0.0,correct
@@ -2136,7 +2136,7 @@ LMF1,0,0,0.0,correct
 MYH7,1,1,1.0,correct
 MSTO1,0,0,0.0,correct
 DEF6,0,0,0.0,correct
-PRKDC,0,1,0.6834196972359813,FP
+PRKDC,0,0,0.3777507310837371,correct
 TEK,0,0,0.0,correct
 NF1,1,1,1.0,correct
 COL4A4,0,0,0.0,correct
@@ -2153,8 +2153,8 @@ CHD7,1,1,1.0,correct
 SGCB,1,1,1.0,correct
 ANAPC1,0,0,0.0,correct
 ABCC8,1,1,1.0,correct
-HBB,1,1,1.0,correct
-SYNGAP1,0,1,1.0,FP
+HBB,1,1,0.998898594051903,correct
+SYNGAP1,0,1,0.7874032808016275,FP
 KCNH2,1,1,1.0,correct
 HNF1A,1,1,1.0,correct
 PITRM1,0,0,0.0,correct
@@ -2184,7 +2184,7 @@ CFTR,1,1,1.0,correct
 SHROOM3,0,0,0.0,correct
 A2ML1,0,0,0.0,correct
 CLN3,0,0,0.0,correct
-PTGER2,0,0,0.0,correct
+PTGER2,0,0,0.09446683119761569,correct
 DMRT2,0,0,0.0,correct
 RYR1,1,1,1.0,correct
 PRKN,0,0,0.0,correct
@@ -2201,7 +2201,7 @@ RAG2,1,1,1.0,correct
 HMCN1,0,0,0.0,correct
 ITGAM,0,0,0.0,correct
 ADAMTS3,0,0,0.0,correct
-ESR2,0,0,0.0,correct
+ESR2,0,0,0.00016539933470779153,correct
 CHD2,0,0,0.0,correct
 MED13L,0,0,0.0,correct
 RHO,1,1,1.0,correct
@@ -2229,13 +2229,13 @@ ERMARD,0,0,0.0,correct
 GLA,1,1,1.0,correct
 NKX2-2,0,0,0.0,correct
 KRT5,0,0,0.0,correct
-MCM7,1,1,1.0,correct
+MCM7,1,1,0.9999461616024176,correct
 NEB,0,0,0.0,correct
 COL1A1,1,1,1.0,correct
 CDAN1,0,0,0.0,correct
-AR,1,1,1.0,correct
+AR,1,1,0.9996328996575234,correct
 MYH7,1,1,1.0,correct
-SLC26A4,1,1,1.0,correct
+SLC26A4,1,1,0.9971319319755956,correct
 CFTR,1,1,1.0,correct
 MYO7A,1,1,1.0,correct
 BRCA2,0,0,0.0,correct
@@ -2256,7 +2256,7 @@ PCCB,1,1,1.0,correct
 FOXG1,0,0,0.0,correct
 ADNP,0,0,0.0,correct
 AKT3,1,1,1.0,correct
-BRCA2,1,1,1.0,correct
+BRCA2,1,1,0.9998851105706248,correct
 SPTBN4,0,0,0.0,correct
 GAA,1,1,1.0,correct
 CACNA1G,0,0,0.0,correct
@@ -2286,7 +2286,7 @@ PAH,1,1,1.0,correct
 ABCA4,1,1,1.0,correct
 CASR,1,1,1.0,correct
 ENG,0,0,0.0,correct
-DPYD,1,1,1.0,correct
+DPYD,1,1,0.9938639618107296,correct
 PYGM,1,1,1.0,correct
 LIPE,0,0,0.0,correct
 SOD1,1,1,1.0,correct
@@ -2352,7 +2352,7 @@ MYPN,0,0,0.0,correct
 TICRR,0,0,0.0,correct
 ARSB,1,1,1.0,correct
 BEST1,0,0,0.0,correct
-ALDOB,1,1,1.0,correct
+ALDOB,1,1,0.9999993981676327,correct
 PTS,1,1,1.0,correct
 RYR2,1,1,1.0,correct
 MYOM1,0,0,0.0,correct
@@ -2380,7 +2380,7 @@ RHO,1,1,1.0,correct
 C9,0,0,0.0,correct
 CACNA1A,1,1,1.0,correct
 MECP2,0,0,0.0,correct
-DMD,0,0,0.3561423690581943,correct
+DMD,0,0,0.14587312620467982,correct
 SDHB,1,1,1.0,correct
 FLG,0,0,0.0,correct
 CST3,0,0,0.0,correct
@@ -2420,7 +2420,7 @@ ACADM,1,1,1.0,correct
 CAPN3,1,1,1.0,correct
 AP5Z1,0,0,0.0,correct
 CD33,0,0,0.0,correct
-PDE6A,1,1,0.8773439719094894,correct
+PDE6A,1,1,0.8772486515100545,correct
 LAMA3,0,0,0.0,correct
 BPTF,0,0,0.0,correct
 MTFMT,1,1,1.0,correct
@@ -2450,13 +2450,13 @@ KMT2B,0,0,0.0,correct
 ABCA4,1,1,1.0,correct
 IDS,1,1,1.0,correct
 SOX11,1,1,1.0,correct
-UGDH,1,1,0.5564098069482835,correct
+UGDH,1,0,0.05289552110026303,FN
 CFTR,1,1,1.0,correct
 MECP2,1,1,1.0,correct
 CELA3B,0,0,0.0,correct
 AHSA1,0,0,0.0,correct
 ACAD9,0,0,0.0,correct
-TMPRSS15,0,0,0.22227831785417304,correct
+TMPRSS15,0,0,0.0010793816000012899,correct
 LYST,0,0,0.0,correct
 MTTP,0,0,0.0,correct
 LRP1B,0,0,0.0,correct
@@ -2475,7 +2475,7 @@ TRAPPC9,0,0,0.0,correct
 STXBP1,1,1,1.0,correct
 LMNA,1,1,1.0,correct
 KAT6B,0,0,0.0,correct
-ACADM,1,0,0.0,FN
+ACADM,1,0,0.005077733212459944,FN
 DNAH10,0,0,0.0,correct
 ACAN,0,0,0.0,correct
 TP53,0,0,0.0,correct
@@ -2522,7 +2522,7 @@ CPB1,0,0,0.0,correct
 ASS1,1,1,1.0,correct
 SLC22A4,0,0,0.0,correct
 CDK13,1,1,1.0,correct
-MED12,1,1,0.9141516256550744,correct
+MED12,1,1,0.999307231491692,correct
 GJB3,0,0,0.0,correct
 CYP17A1,1,1,1.0,correct
 ADA,1,1,1.0,correct
@@ -2538,7 +2538,7 @@ POLRMT,0,0,0.0,correct
 GCM2,0,0,0.0,correct
 ASS1,1,1,1.0,correct
 ABCA12,0,0,0.0,correct
-SETD1A,1,0,0.0,FN
+SETD1A,1,0,0.0016770460911740858,FN
 TP63,1,1,1.0,correct
 FHOD3,0,0,0.0,correct
 FOXG1,1,1,1.0,correct
@@ -2592,7 +2592,7 @@ GHR,1,1,1.0,correct
 BRCA1,0,0,0.0,correct
 CACNA1A,1,1,1.0,correct
 UBE3A,1,1,1.0,correct
-MLH1,0,1,1.0,FP
+MLH1,0,1,0.9026677942275104,FP
 TECTA,0,0,0.0,correct
 PSEN1,1,1,1.0,correct
 BRCA1,0,0,0.0,correct
@@ -2643,7 +2643,7 @@ KATNIP,0,0,0.0,correct
 KIAA0586,0,0,0.0,correct
 OBSCN,0,0,0.0,correct
 JMJD1C,0,0,0.0,correct
-ZNHIT3,1,0,0.35060016763554097,FN
+ZNHIT3,1,0,0.09488251497889685,FN
 BRCA1,0,0,0.0,correct
 ESPN,0,0,0.0,correct
 ATP4A,0,0,0.0,correct
@@ -2698,7 +2698,7 @@ ZNF141,0,0,0.0,correct
 NLRP1,0,0,0.0,correct
 ALPL,1,1,1.0,correct
 DSG2,1,1,1.0,correct
-FOXG1,0,0,0.0,correct
+FOXG1,0,0,0.000888740228417688,correct
 FANCD2,0,0,0.0,correct
 TAPT1,0,0,0.0,correct
 PSEN1,1,1,1.0,correct
@@ -2729,7 +2729,7 @@ TAF15,0,0,0.0,correct
 IQSEC2,0,0,0.0,correct
 HRNR,0,0,0.0,correct
 ZNF236,0,0,0.0,correct
-DYSF,1,1,0.6806624551502491,correct
+DYSF,1,1,0.5913341201565532,correct
 HDAC6,0,0,0.0,correct
 SLC39A8,0,0,0.0,correct
 GNPTAB,1,1,1.0,correct
@@ -2760,7 +2760,7 @@ CYP4V2,1,1,1.0,correct
 AGXT,0,0,0.0,correct
 MYO7A,1,1,1.0,correct
 SETX,0,0,0.0,correct
-CYP21A2,1,1,1.0,correct
+CYP21A2,1,1,0.9989513323635529,correct
 SPTA1,0,0,0.0,correct
 GCDH,1,1,1.0,correct
 TTN,0,0,0.0,correct
@@ -2817,7 +2817,7 @@ PGR,0,0,0.0,correct
 BRCA1,0,0,0.0,correct
 EYS,0,0,0.0,correct
 CFI,0,0,0.0,correct
-ITGB3,0,0,0.0,correct
+ITGB3,0,0,0.0241878977398121,correct
 TBC1D24,0,0,0.0,correct
 FGFR1,1,1,1.0,correct
 MLC1,0,0,0.0,correct
@@ -2832,7 +2832,7 @@ ATRX,0,0,0.0,correct
 CYP11B1,1,1,1.0,correct
 PMP22,1,1,1.0,correct
 RPGRIP1L,0,0,0.0,correct
-HADHA,1,0,0.4143075308605952,FN
+HADHA,1,1,0.6655910641322981,correct
 HNF1A,1,1,1.0,correct
 TRAPPC2L,0,0,0.0,correct
 SOX3,0,0,0.0,correct
@@ -2893,7 +2893,7 @@ KCND2,0,0,0.0,correct
 MERTK,0,0,0.0,correct
 LAMA5,0,0,0.0,correct
 HPSE2,0,0,0.0,correct
-CLRN1,1,1,0.7550742561997624,correct
+CLRN1,1,1,0.5477616746153431,correct
 MUC5B,0,0,0.0,correct
 INVS,0,0,0.0,correct
 OCA2,1,1,1.0,correct
@@ -2917,7 +2917,7 @@ TAF2,0,0,0.0,correct
 SOX5,1,1,1.0,correct
 DNAJC6,0,0,0.0,correct
 SLC40A1,1,1,1.0,correct
-COCH,0,0,0.0,correct
+COCH,0,0,0.0009302531638920873,correct
 MAGI2,0,0,0.0,correct
 ALK,0,0,0.0,correct
 SAMD9,1,1,1.0,correct
@@ -2948,7 +2948,7 @@ INTU,0,0,0.0,correct
 TMEM43,0,0,0.0,correct
 APOB,0,0,0.0,correct
 ATP13A3,0,0,0.0,correct
-DKC1,1,1,1.0,correct
+DKC1,1,1,0.9999917431929239,correct
 LDLR,1,1,1.0,correct
 BRAF,1,1,1.0,correct
 TTN,0,0,0.0,correct
@@ -2999,7 +2999,7 @@ FXYD6-FXYD2,0,0,0.0,correct
 PITRM1,0,0,0.0,correct
 WT1,1,1,1.0,correct
 FBN1,1,1,1.0,correct
-TRRAP,1,1,0.9752014331539478,correct
+TRRAP,1,1,0.9992789641273798,correct
 STAT1,1,1,1.0,correct
 CREBBP,1,1,1.0,correct
 CHM,1,1,1.0,correct
@@ -3031,7 +3031,7 @@ DEPDC5,0,0,0.0,correct
 PI4KA,1,1,1.0,correct
 MBD5,0,0,0.0,correct
 NCF4,1,1,1.0,correct
-NHLRC2,1,1,1.0,correct
+NHLRC2,1,1,0.9985377275545255,correct
 SRCAP,0,0,0.0,correct
 KDM5B,0,0,0.0,correct
 GCK,1,1,1.0,correct
@@ -3068,7 +3068,7 @@ SCN1A,1,1,1.0,correct
 BRCA2,1,1,1.0,correct
 IFIH1,0,0,0.0,correct
 WFS1,1,1,1.0,correct
-STAR,1,1,1.0,correct
+STAR,1,1,0.9992599827090589,correct
 MLH1,1,1,1.0,correct
 ASPM,0,0,0.0,correct
 TF,0,0,0.0,correct
@@ -3077,7 +3077,7 @@ BRCA1,0,0,0.0,correct
 CACNA1H,0,0,0.0,correct
 C4BPA,0,0,0.0,correct
 ABCA3,0,0,0.0,correct
-MLH1,0,0,0.0,correct
+MLH1,0,0,0.00875525791950918,correct
 AUTS2,0,0,0.0,correct
 YWHAG,1,1,1.0,correct
 MSH6,1,1,1.0,correct
@@ -3159,11 +3159,11 @@ ABCA4,1,1,1.0,correct
 BRCA1,0,0,0.0,correct
 BICD2,0,0,0.0,correct
 ATP7B,1,1,1.0,correct
-FLNA,0,0,0.0,correct
+FLNA,0,0,0.00029381665957677446,correct
 APOB,0,0,0.0,correct
 RB1,0,0,0.0,correct
 F9,1,1,1.0,correct
-ADSL,1,1,1.0,correct
+ADSL,1,1,0.9999825567404765,correct
 TSHR,1,1,1.0,correct
 ABCA12,1,1,1.0,correct
 FLG,0,0,0.0,correct
@@ -3313,7 +3313,7 @@ RNF43,0,0,0.0,correct
 GALK1,1,1,1.0,correct
 PAH,1,1,1.0,correct
 PCARE,0,0,0.0,correct
-F7,1,1,1.0,correct
+F7,1,1,0.9997980499039778,correct
 NOTCH3,1,1,1.0,correct
 TMC1,0,0,0.0,correct
 WT1,1,1,1.0,correct
@@ -3364,7 +3364,7 @@ PTEN,1,1,1.0,correct
 KCNQ5,1,1,1.0,correct
 GCDH,1,1,1.0,correct
 NPC1,1,1,1.0,correct
-EHMT1,0,0,0.0,correct
+EHMT1,0,0,0.0010975955485594876,correct
 CDH1,0,0,0.0,correct
 GPBAR1,0,0,0.0,correct
 PNKD,0,0,0.0,correct
@@ -3442,7 +3442,7 @@ VPS13B,0,0,0.0,correct
 NRK,0,0,0.0,correct
 RPE65,1,1,1.0,correct
 BNC2,0,0,0.0,correct
-LRP5,1,1,1.0,correct
+LRP5,1,1,0.9933499608526722,correct
 HSD17B2,0,0,0.0,correct
 MLIP,0,0,0.0,correct
 ACVRL1,1,1,1.0,correct
@@ -3522,7 +3522,7 @@ FGF14,0,0,0.0,correct
 SEPSECS,1,1,1.0,correct
 KCNQ1,1,1,1.0,correct
 GRIN2A,1,1,1.0,correct
-NLRP7,1,0,0.0,FN
+NLRP7,1,0,4.849661651340978e-06,FN
 ARSA,1,1,1.0,correct
 COL9A1,0,0,0.0,correct
 SELENBP1,0,0,0.0,correct
@@ -3629,7 +3629,7 @@ ODAD1,0,0,0.0,correct
 ABCA12,0,0,0.0,correct
 KAT6A,0,0,0.0,correct
 ITGA2B,1,1,1.0,correct
-BRCA2,0,0,0.0,correct
+BRCA2,0,0,0.00016394999152627557,correct
 KCNJ11,1,1,1.0,correct
 CRB1,1,1,1.0,correct
 MED12,0,0,0.0,correct
@@ -3671,7 +3671,7 @@ MYO15A,0,0,0.0,correct
 DEF8,0,0,0.0,correct
 MMP17,0,0,0.0,correct
 DCLRE1C,1,1,1.0,correct
-IHH,0,0,0.0,correct
+IHH,0,0,0.0026270893703687096,correct
 TCF20,0,0,0.0,correct
 PDF,0,0,0.0,correct
 PLG,0,0,0.0,correct
@@ -3745,12 +3745,12 @@ FXN,0,0,0.0,correct
 PTCH2,0,0,0.0,correct
 SCN1A,1,1,1.0,correct
 SCN10A,0,0,0.0,correct
-PIGL,1,1,0.5984485674355788,correct
+PIGL,1,1,0.836335778927036,correct
 NOTCH3,1,1,1.0,correct
 ITGB3,1,1,1.0,correct
 PPL,0,0,0.0,correct
 SLITRK6,0,0,0.0,correct
-RYR1,0,1,1.0,FP
+RYR1,0,1,0.9999556904561318,FP
 ATF4,0,0,0.0,correct
 ADA,1,1,1.0,correct
 GAK,0,0,0.0,correct
@@ -3782,7 +3782,7 @@ FBLIM1,0,0,0.0,correct
 ADAMTS17,0,0,0.0,correct
 SLC12A3,1,1,1.0,correct
 STXBP2,0,0,0.0,correct
-JAG1,0,0,0.0,correct
+JAG1,0,0,0.013810187234177143,correct
 CTNS,1,1,1.0,correct
 OFD1,0,0,0.0,correct
 KIF5A,1,1,1.0,correct
@@ -3879,8 +3879,8 @@ KRT85,0,0,0.0,correct
 MMADHC,1,1,1.0,correct
 MYH14,0,0,0.0,correct
 EP300,0,0,0.0,correct
-HBB,1,1,1.0,correct
-TP63,1,1,0.6866726167817523,correct
+HBB,1,1,0.9977961442508978,correct
+TP63,1,1,0.9972563863491278,correct
 HNF1A,1,1,1.0,correct
 ABCA5,0,0,0.0,correct
 PTPRN2,0,0,0.0,correct
@@ -3940,7 +3940,7 @@ COL4A4,1,1,1.0,correct
 GJB2,1,1,1.0,correct
 IL1RAPL1,0,0,0.0,correct
 FBN1,1,1,1.0,correct
-IFIH1,0,0,0.0,correct
+IFIH1,0,0,8.110785374614862e-06,correct
 DDN,0,0,0.0,correct
 BRCA1,1,1,1.0,correct
 MYBBP1A,0,0,0.0,correct
@@ -3964,10 +3964,10 @@ NAT10,0,0,0.0,correct
 TAS1R1,0,0,0.0,correct
 SCN1A,1,1,1.0,correct
 NOTCH1,0,0,0.0,correct
-AUTS2,0,0,0.0,correct
+AUTS2,0,0,0.03672608256358901,correct
 PTPN14,0,0,0.0,correct
 MTERF1,0,0,0.0,correct
-C1R,0,0,0.0,correct
+C1R,0,0,4.3034294687322716e-05,correct
 NF1,1,1,1.0,correct
 COL4A4,1,1,1.0,correct
 TMPRSS6,0,0,0.0,correct
@@ -3997,7 +3997,7 @@ KIF7,0,0,0.0,correct
 ADA,1,1,1.0,correct
 LDLR,1,1,1.0,correct
 BCKDHB,1,1,1.0,correct
-KCNQ3,0,0,0.0,correct
+KCNQ3,0,0,0.00033594816569032396,correct
 SLC40A1,1,1,1.0,correct
 TRMT5,0,0,0.0,correct
 ANKRD11,0,0,0.0,correct
@@ -4019,7 +4019,7 @@ FLG,0,0,0.0,correct
 RAI1,0,0,0.0,correct
 TRDN,0,0,0.0,correct
 PTPRQ,0,0,0.0,correct
-PTS,1,1,1.0,correct
+PTS,1,1,0.999859955648824,correct
 ZIC3,1,1,1.0,correct
 DNAH14,0,0,0.0,correct
 F9,1,1,1.0,correct
@@ -4063,7 +4063,7 @@ PIEZO1,0,0,0.0,correct
 USH2A,1,1,1.0,correct
 PROP1,0,0,0.0,correct
 SYNGAP1,1,1,1.0,correct
-LDLR,0,1,0.6937831508236784,FP
+LDLR,0,0,0.26903618126366113,correct
 NSFL1C,0,0,0.0,correct
 BTD,1,1,1.0,correct
 CUL7,0,0,0.0,correct
@@ -4146,7 +4146,7 @@ TBC1D8B,0,0,0.0,correct
 MOCOS,0,0,0.0,correct
 PTPN11,1,1,1.0,correct
 BTD,1,1,1.0,correct
-CHAMP1,0,1,0.8818029476302499,FP
+CHAMP1,0,1,0.6270371595730981,FP
 CFTR,1,1,1.0,correct
 PAH,1,1,1.0,correct
 ZC4H2,0,0,0.0,correct
@@ -4158,7 +4158,7 @@ CDKL5,1,1,1.0,correct
 COQ8A,1,1,1.0,correct
 SOS2,0,0,0.0,correct
 ALPL,1,1,1.0,correct
-KCNT1,0,1,0.6901260695244817,FP
+KCNT1,0,0,0.28861514726226056,correct
 MUC5B,0,0,0.0,correct
 KANK1,0,0,0.0,correct
 KCNQ2,1,1,1.0,correct
@@ -4180,7 +4180,7 @@ EMILIN2,0,0,0.0,correct
 NUP98,0,0,0.0,correct
 OBSCN,0,0,0.0,correct
 GLA,1,1,1.0,correct
-TTN,1,1,1.0,correct
+TTN,1,1,0.9991510183199782,correct
 OBSCN,0,0,0.0,correct
 FH,1,1,1.0,correct
 DVL1,0,0,0.0,correct
@@ -4238,7 +4238,7 @@ PGK1,0,0,0.0,correct
 DYNC1H1,0,0,0.0,correct
 KANK2,0,0,0.0,correct
 AGXT,1,1,1.0,correct
-SLC25A21,0,0,0.0,correct
+SLC25A21,0,0,0.00020652261189205005,correct
 NBR1,0,0,0.0,correct
 KAT6B,0,0,0.0,correct
 GCH1,1,1,1.0,correct
@@ -4286,7 +4286,7 @@ PEX6,1,1,1.0,correct
 SLC25A10,0,0,0.0,correct
 WFS1,1,1,1.0,correct
 SEC23B,1,1,1.0,correct
-HEXB,0,0,0.29112347176869824,correct
+HEXB,0,1,0.5989458267842975,FP
 FAM151A,0,0,0.0,correct
 MFN2,1,1,1.0,correct
 PRF1,1,1,1.0,correct
@@ -4297,7 +4297,7 @@ LAMB2,0,0,0.0,correct
 ASXL3,0,0,0.0,correct
 RARB,1,1,1.0,correct
 MOGS,0,0,0.0,correct
-G6PC1,1,1,1.0,correct
+G6PC1,1,1,0.9746248043669966,correct
 CDKL5,1,1,1.0,correct
 HSPG2,0,0,0.0,correct
 GLA,1,1,1.0,correct
@@ -4407,7 +4407,7 @@ COL6A2,0,0,0.0,correct
 MUC5B,0,0,0.0,correct
 KRT83,0,0,0.0,correct
 MGAT4A,0,0,0.0,correct
-DYNC2H1,1,1,0.7873010065834161,correct
+DYNC2H1,1,0,0.4331636193019071,FN
 BTK,1,1,1.0,correct
 DMRTA2,0,0,0.0,correct
 TUBA1A,1,1,1.0,correct
@@ -4490,7 +4490,7 @@ DNMT1,0,0,0.0,correct
 APOB,0,0,0.0,correct
 MYH6,0,0,0.0,correct
 NKX2-5,0,0,0.0,correct
-RAG1,1,1,1.0,correct
+RAG1,1,1,0.990109580009232,correct
 HECTD1,0,0,0.0,correct
 SETD5,0,0,0.0,correct
 SETD2,0,0,0.0,correct
@@ -4586,7 +4586,7 @@ POLH,0,0,0.0,correct
 TUBB4A,1,1,1.0,correct
 PROS1,1,1,1.0,correct
 SETX,0,0,0.0,correct
-CAPN3,1,1,1.0,correct
+CAPN3,1,1,0.9999634070175765,correct
 ACER3,0,0,0.0,correct
 AP3B1,0,0,0.0,correct
 CDH15,0,0,0.0,correct
@@ -4718,7 +4718,7 @@ ABL1,1,1,1.0,correct
 GCK,1,1,1.0,correct
 COL4A5,1,1,1.0,correct
 SLC2A1,1,1,1.0,correct
-GATA2,0,1,1.0,FP
+GATA2,0,1,0.9972070914767127,FP
 IFT57,0,0,0.0,correct
 ACAN,0,0,0.0,correct
 MOV10L1,0,0,0.0,correct
@@ -4755,7 +4755,7 @@ ABCA4,1,1,1.0,correct
 KCTD17,0,0,0.0,correct
 SIGMAR1,0,0,0.0,correct
 RUNX1,1,1,1.0,correct
-OCA2,1,1,1.0,correct
+OCA2,1,1,0.9994743280717091,correct
 ASXL1,0,0,0.0,correct
 FGFR1,1,1,1.0,correct
 FMN1,0,0,0.0,correct
@@ -4871,7 +4871,7 @@ PMM2,1,1,1.0,correct
 BEST1,1,1,1.0,correct
 KRT83,0,0,0.0,correct
 KANK1,0,0,0.0,correct
-DUOX2,1,1,0.9574209420567668,correct
+DUOX2,1,1,0.8709338604019959,correct
 NWD1,0,0,0.0,correct
 COL3A1,1,1,1.0,correct
 ERCC6L2,0,0,0.0,correct
@@ -4958,7 +4958,7 @@ APOC2,0,0,0.0,correct
 DCLRE1C,1,1,1.0,correct
 NR3C2,0,0,0.0,correct
 CPOX,0,0,0.0,correct
-PKD1,0,0,0.0,correct
+PKD1,0,0,6.120257941070218e-05,correct
 ZFP57,0,0,0.0,correct
 CYP24A1,0,0,0.0,correct
 KIF1A,1,1,1.0,correct
@@ -4972,7 +4972,7 @@ HGD,1,1,1.0,correct
 IL10RA,0,0,0.0,correct
 PTH1R,0,0,0.0,correct
 CDON,0,0,0.0,correct
-MED13,1,1,1.0,correct
+MED13,1,1,0.9999809614851648,correct
 DMD,0,0,0.0,correct
 CENPF,0,0,0.0,correct
 SBF1,0,0,0.0,correct
@@ -5011,7 +5011,7 @@ MMP9,0,0,0.0,correct
 CFTR,1,1,1.0,correct
 CBS,1,1,1.0,correct
 RPGRIP1,0,0,0.0,correct
-TCF4,0,1,0.8264820900317664,FP
+TCF4,0,1,0.7094611638266441,FP
 IGBP1,0,0,0.0,correct
 CTSC,1,1,1.0,correct
 HMCN1,0,0,0.0,correct
@@ -5036,7 +5036,7 @@ ACAD9,1,1,1.0,correct
 DYRK1A,0,0,0.0,correct
 SLCO1B3,0,0,0.0,correct
 ARHGAP24,0,0,0.0,correct
-RYR1,1,1,0.9782470712187445,correct
+RYR1,1,1,0.9778859745480857,correct
 SETBP1,0,0,0.0,correct
 SCN2A,1,1,1.0,correct
 ATP7A,0,0,0.0,correct
@@ -5051,7 +5051,7 @@ SMPD1,0,0,0.0,correct
 ADAMTS10,0,0,0.0,correct
 COL27A1,0,0,0.0,correct
 SCN3A,1,1,1.0,correct
-ABCA4,0,0,0.04854377277153376,correct
+ABCA4,0,0,0.4791856843888952,correct
 NDUFAF1,0,0,0.0,correct
 COL4A3,1,1,1.0,correct
 SPG7,1,1,1.0,correct
@@ -5097,7 +5097,7 @@ PTCH1,0,0,0.0,correct
 COL3A1,1,1,1.0,correct
 HIVEP2,0,0,0.0,correct
 L1CAM,0,0,0.0,correct
-GLA,1,1,1.0,correct
+GLA,1,1,0.9999238346142796,correct
 TPO,1,1,1.0,correct
 RAF1,1,1,1.0,correct
 AHDC1,0,0,0.0,correct
@@ -5277,17 +5277,17 @@ DYNC2I1,0,0,0.0,correct
 PCBD1,1,1,1.0,correct
 NRIP1,0,0,0.0,correct
 ESPL1,0,0,0.0,correct
-CYFIP2,0,1,0.7777879689197477,FP
+CYFIP2,0,0,0.30445860602901426,correct
 USB1,0,0,0.0,correct
 VHL,1,1,1.0,correct
 NF1,1,1,1.0,correct
 SGCA,1,1,1.0,correct
 KRT2,0,0,0.0,correct
-C9,0,1,0.973318423608248,FP
+C9,0,1,0.5510789003886741,FP
 AOC1,0,0,0.0,correct
 PIGT,1,1,1.0,correct
 TUBA1A,1,1,1.0,correct
-KL,0,0,0.21998958114810413,correct
+KL,0,0,0.015124892442106555,correct
 SCARF2,0,0,0.0,correct
 DGKK,0,0,0.0,correct
 SLC33A1,0,0,0.0,correct
@@ -5384,7 +5384,7 @@ MYH7,1,1,1.0,correct
 KMT2D,0,0,0.0,correct
 GAMT,1,1,1.0,correct
 PAH,1,1,1.0,correct
-GPR143,0,0,0.0,correct
+GPR143,0,0,9.988355080771834e-05,correct
 KANSL1,0,0,0.0,correct
 MAP1B,0,0,0.0,correct
 CUBN,0,0,0.0,correct
@@ -5615,8 +5615,8 @@ MACF1,0,0,0.0,correct
 LYST,0,0,0.0,correct
 TMED5,0,0,0.0,correct
 PLEKHM2,0,0,0.0,correct
-NRG3,0,0,0.0,correct
-NOTCH3,1,1,0.5827597025837677,correct
+NRG3,0,0,5.857828177164468e-06,correct
+NOTCH3,1,0,0.08575215841851956,FN
 NEXMIF,0,0,0.0,correct
 NPC1,1,1,1.0,correct
 ATP7A,1,1,1.0,correct
@@ -5778,7 +5778,7 @@ IL6ST,0,0,0.0,correct
 EYS,1,1,1.0,correct
 XYLT1,0,0,0.0,correct
 ROMO1,0,0,0.0,correct
-HDAC8,0,1,0.7070060488054625,FP
+HDAC8,0,1,0.62179003905894,FP
 CLCN1,1,1,1.0,correct
 MYO1C,0,0,0.0,correct
 GJC2,1,1,1.0,correct
@@ -5798,7 +5798,7 @@ CNGA3,1,1,1.0,correct
 KCNQ1,1,1,1.0,correct
 KMT2B,0,0,0.0,correct
 GTPBP3,0,0,0.0,correct
-MYH7,0,0,0.0,correct
+MYH7,0,0,0.0001337367807587105,correct
 ANKZF1,0,0,0.0,correct
 CPS1,1,1,1.0,correct
 ADGRV1,0,0,0.0,correct
@@ -5855,7 +5855,7 @@ EDA,1,0,0.0,FN
 ATP7B,1,1,1.0,correct
 DEAF1,1,1,1.0,correct
 SEC23B,1,1,1.0,correct
-RYR1,1,0,0.38381531547667574,FN
+RYR1,1,0,0.04825793540900698,FN
 ZIC1,0,0,0.0,correct
 EDA,1,1,1.0,correct
 DNAH8,0,0,0.0,correct
@@ -5870,7 +5870,7 @@ NOTCH3,1,1,1.0,correct
 MUC5B,0,0,0.0,correct
 TP53,1,1,1.0,correct
 AFG3L2,1,1,1.0,correct
-GABRA1,0,0,0.14187279402639125,correct
+GABRA1,0,0,0.02045704406390508,correct
 MFRP,0,0,0.0,correct
 ZAP70,0,0,0.0,correct
 BEST1,1,1,1.0,correct
@@ -5903,7 +5903,7 @@ ARHGAP31,0,0,0.0,correct
 ATP7B,1,1,1.0,correct
 TTN,0,0,0.0,correct
 BRCA1,0,0,0.0,correct
-ADA,0,1,0.9326382188952503,FP
+ADA,0,1,0.9779245934894648,FP
 NME8,0,0,0.0,correct
 CPT1A,0,0,0.0,correct
 BTC,0,0,0.0,correct
@@ -5943,7 +5943,7 @@ CDH23,0,0,0.0,correct
 COL7A1,0,0,0.0,correct
 IL1RAPL2,0,0,0.0,correct
 A2ML1,0,0,0.0,correct
-ABCA4,1,0,0.15085351637545105,FN
+ABCA4,1,0,0.12586250892429593,FN
 HERC1,0,0,0.0,correct
 IL12B,0,0,0.0,correct
 NCAPD2,0,0,0.0,correct
@@ -5979,7 +5979,7 @@ SHROOM4,0,0,0.0,correct
 MPDZ,0,0,0.0,correct
 PAH,1,1,1.0,correct
 DAB2IP,0,0,0.0,correct
-TBK1,0,0,0.0,correct
+TBK1,0,0,0.0006390992881745701,correct
 BRSK2,0,0,0.0,correct
 ZDHHC9,1,1,1.0,correct
 NLRC3,0,0,0.0,correct
@@ -6023,7 +6023,7 @@ LDLR,1,1,1.0,correct
 MYLK,0,0,0.0,correct
 GLI1,0,0,0.0,correct
 SGSM3,0,0,0.0,correct
-FAM111A,1,1,1.0,correct
+FAM111A,1,1,0.9689657938769297,correct
 SGCA,1,1,1.0,correct
 CEP135,0,0,0.0,correct
 SCN5A,1,1,1.0,correct
@@ -6059,7 +6059,7 @@ GPAA1,0,0,0.0,correct
 MEN1,1,1,1.0,correct
 APOL3,0,0,0.0,correct
 NEB,0,0,0.0,correct
-MECP2,1,1,1.0,correct
+MECP2,1,1,0.9999000875671264,correct
 ARFGEF1,0,0,0.0,correct
 RYR1,1,1,1.0,correct
 ALK,0,0,0.0,correct
@@ -6110,14 +6110,14 @@ PSEN1,1,1,1.0,correct
 ERF,0,0,0.0,correct
 BCKDHB,1,1,1.0,correct
 FBN1,1,1,1.0,correct
-CDH1,1,1,1.0,correct
+CDH1,1,1,0.9974428333343829,correct
 BMP7,0,0,0.0,correct
 SPTLC1,1,1,1.0,correct
 ZMYND11,1,1,1.0,correct
 COL2A1,1,1,1.0,correct
 SRCAP,0,0,0.0,correct
 VHL,1,1,1.0,correct
-CAPN3,1,1,1.0,correct
+CAPN3,1,1,0.999838401511273,correct
 SPTA1,0,0,0.0,correct
 GJB6,1,1,1.0,correct
 GNB4,0,0,0.0,correct
@@ -6358,9 +6358,9 @@ FH,1,1,1.0,correct
 CHD8,0,0,0.0,correct
 B9D2,1,1,1.0,correct
 F8,1,1,1.0,correct
-ECHS1,1,1,1.0,correct
+ECHS1,1,1,0.9917953976675215,correct
 CELSR2,0,0,0.0,correct
-NUP214,1,0,0.0,FN
+NUP214,1,0,0.005670706596588969,FN
 IVL,0,0,0.0,correct
 FOXC1,0,0,0.0,correct
 RANBP2,0,0,0.0,correct
@@ -6461,7 +6461,7 @@ FZD2,0,0,0.0,correct
 TNF,0,0,0.0,correct
 NF1,1,1,1.0,correct
 LRP5,0,0,0.0,correct
-CYP21A2,1,1,1.0,correct
+CYP21A2,1,1,0.9996642502279667,correct
 FRMPD4,0,0,0.0,correct
 VCAN,0,0,0.0,correct
 KAT6A,0,0,0.0,correct
@@ -6497,7 +6497,7 @@ DHCR7,1,1,1.0,correct
 BEST1,1,1,1.0,correct
 TPO,1,1,1.0,correct
 DGUOK,1,1,1.0,correct
-MBD5,0,0,0.0,correct
+MBD5,0,0,0.00011869692050814141,correct
 NLRP3,1,1,1.0,correct
 PTPRJ,0,0,0.0,correct
 PCBP4,0,0,0.0,correct
@@ -6525,8 +6525,8 @@ EMC1,0,0,0.0,correct
 SOX11,0,0,0.0,correct
 FH,1,1,1.0,correct
 SDHB,1,1,1.0,correct
-ABCA4,1,1,1.0,correct
-GNRHR,1,1,1.0,correct
+ABCA4,1,1,0.9998184240633947,correct
+GNRHR,1,1,0.9847625488504742,correct
 MECP2,0,0,0.0,correct
 GBE1,1,1,1.0,correct
 CUX2,0,0,0.0,correct
@@ -6553,7 +6553,7 @@ RYR2,0,0,0.0,correct
 NF1,1,1,1.0,correct
 TRAPPC6B,0,0,0.0,correct
 CPT1A,1,1,1.0,correct
-SPTAN1,0,1,1.0,FP
+SPTAN1,0,1,0.9980015929097692,FP
 ZNF462,0,0,0.0,correct
 BTD,1,1,1.0,correct
 PROC,1,1,1.0,correct
@@ -6567,7 +6567,7 @@ ERCC8,1,1,1.0,correct
 ROGDI,0,0,0.0,correct
 DNASE1L3,0,0,0.0,correct
 ADAMTS10,0,0,0.0,correct
-AGXT,1,0,0.2455399851012895,FN
+AGXT,1,0,0.002748167806308506,FN
 ABCA4,1,1,1.0,correct
 MORC2,1,1,1.0,correct
 PLB1,0,0,0.0,correct
@@ -6639,7 +6639,7 @@ HAP1,0,0,0.0,correct
 ALDH3A2,1,1,1.0,correct
 GNA11,1,1,1.0,correct
 TNNT2,1,1,1.0,correct
-WDR45,0,0,0.4405014903567127,correct
+WDR45,0,0,0.0003003058654833838,correct
 COL4A3,1,1,1.0,correct
 PRKCSH,0,0,0.0,correct
 KMT2A,0,0,0.0,correct
@@ -6662,7 +6662,7 @@ TTN,0,0,0.0,correct
 SLC34A1,0,0,0.0,correct
 SRD5A2,1,1,1.0,correct
 COG8,0,0,0.0,correct
-WDR45,0,1,1.0,FP
+WDR45,0,1,0.9940677142856076,FP
 SNAP47,0,0,0.0,correct
 FAS,1,1,1.0,correct
 TCF4,1,1,1.0,correct
@@ -6672,7 +6672,7 @@ IRS1,0,0,0.0,correct
 BBS12,1,1,1.0,correct
 ADAMTS1,0,0,0.0,correct
 MMUT,1,1,1.0,correct
-ATL1,1,1,0.8821980868717205,correct
+ATL1,1,1,0.6544361719858084,correct
 KANSL1,0,0,0.0,correct
 LMNA,1,1,1.0,correct
 THRB,1,1,1.0,correct
@@ -6823,7 +6823,7 @@ TYR,1,1,1.0,correct
 MEN1,1,1,1.0,correct
 KAT6A,0,0,0.0,correct
 ADGRV1,0,0,0.0,correct
-TP53,1,0,0.0,FN
+TP53,1,0,0.0009853390777598446,FN
 FLVCR1,0,0,0.0,correct
 BRCA1,1,1,1.0,correct
 H6PD,0,0,0.0,correct
@@ -6925,7 +6925,7 @@ FANCB,0,0,0.0,correct
 BRAF,1,1,1.0,correct
 CENPF,0,0,0.0,correct
 PRDM16,0,0,0.0,correct
-DMGDH,1,1,1.0,correct
+DMGDH,1,1,0.9988159933433058,correct
 ADGRV1,0,0,0.0,correct
 ASXL2,0,0,0.0,correct
 ADA2,1,1,1.0,correct
@@ -6935,7 +6935,7 @@ GJB2,1,1,1.0,correct
 GAA,1,1,1.0,correct
 FLG,0,0,0.0,correct
 TMC6,0,0,0.0,correct
-ACADM,1,0,0.0,FN
+ACADM,1,0,0.0003676850796914501,FN
 STXBP2,0,0,0.0,correct
 TTN,0,0,0.0,correct
 DLX5,0,0,0.0,correct
@@ -6994,7 +6994,7 @@ TTN,0,0,0.0,correct
 DNAH11,0,0,0.0,correct
 RAB23,0,0,0.0,correct
 CTC1,1,1,1.0,correct
-GMPPB,1,1,0.8429195949639744,correct
+GMPPB,1,0,0.026315869858766223,FN
 LDLR,1,1,1.0,correct
 CDH23,1,1,1.0,correct
 CDKL5,1,1,1.0,correct
@@ -7058,7 +7058,7 @@ KRAS,1,1,1.0,correct
 SAMD9L,0,0,0.0,correct
 TAP1,0,0,0.0,correct
 LTBR,0,0,0.0,correct
-PIBF1,1,0,0.0,FN
+PIBF1,1,0,0.0014495383403900167,FN
 DNM2,0,0,0.0,correct
 MYLK,0,0,0.0,correct
 CUBN,0,0,0.0,correct
@@ -7122,13 +7122,13 @@ PAPSS2,0,0,0.0,correct
 DNAH1,0,0,0.0,correct
 GJB1,1,1,1.0,correct
 ADAMTS13,0,0,0.0,correct
-TP53,1,1,1.0,correct
+TP53,1,1,0.99988119207044,correct
 CLCN5,0,0,0.0,correct
 TTN,0,0,0.0,correct
 ENG,0,0,0.0,correct
 LDLR,1,1,1.0,correct
 NLRP1,0,0,0.0,correct
-IL2RG,0,0,0.0,correct
+IL2RG,0,0,1.836473401869109e-05,correct
 SRD5A2,0,0,0.0,correct
 FGFR2,1,1,1.0,correct
 ERBIN,0,0,0.0,correct
@@ -7149,7 +7149,7 @@ PNP,0,0,0.0,correct
 AP5Z1,0,0,0.0,correct
 PLD2,0,0,0.0,correct
 NCF2,0,0,0.0,correct
-SLC2A1,1,1,1.0,correct
+SLC2A1,1,1,0.9994320720928989,correct
 CFTR,1,1,1.0,correct
 CDH23,1,1,1.0,correct
 COL4A5,0,0,0.0,correct
@@ -7177,7 +7177,7 @@ IL1RAPL1,0,0,0.0,correct
 MAPKBP1,0,0,0.0,correct
 RS1,1,1,1.0,correct
 HTR7,0,0,0.0,correct
-HBA2,1,1,0.9842709643275889,correct
+HBA2,1,0,0.2379657685342152,FN
 TBC1D4,0,0,0.0,correct
 PLEKHG5,0,0,0.0,correct
 ANKDD1B,0,0,0.0,correct
@@ -7268,10 +7268,10 @@ GAA,1,1,1.0,correct
 LGALS3,0,0,0.0,correct
 GPATCH8,0,0,0.0,correct
 MYLK3,0,0,0.0,correct
-F8,1,0,0.36404579083438965,FN
+F8,1,0,0.0022499251650508986,FN
 CIT,0,0,0.0,correct
 VWF,1,1,1.0,correct
-SLC22A5,1,1,0.9942003566877362,correct
+SLC22A5,1,1,0.9230010223968005,correct
 NR3C1,0,0,0.0,correct
 GJB4,0,0,0.0,correct
 ENO3,0,0,0.0,correct
@@ -7302,7 +7302,7 @@ MSH2,1,1,1.0,correct
 PCARE,0,0,0.0,correct
 ABCA3,1,1,1.0,correct
 TBC1D8B,0,0,0.0,correct
-MC2R,1,1,1.0,correct
+MC2R,1,1,0.9950596762309681,correct
 PKD1,0,0,0.0,correct
 MAPT,0,0,0.0,correct
 GTF2IRD1,0,0,0.0,correct
@@ -7473,14 +7473,14 @@ KCNQ1,1,1,1.0,correct
 UGT2B15,0,0,0.0,correct
 SCN1A,1,1,1.0,correct
 BBS10,1,1,1.0,correct
-CLCN1,1,1,1.0,correct
+CLCN1,1,1,0.9525313218679984,correct
 ATP2A3,0,0,0.0,correct
 RIGI,0,0,0.0,correct
 EVC2,0,0,0.0,correct
 DTX3L,0,0,0.0,correct
 PCDH19,1,1,1.0,correct
 HNF1A,0,0,0.0,correct
-APC,0,0,0.0,correct
+APC,0,0,0.0011302154656536595,correct
 SEC23B,1,1,1.0,correct
 PRF1,1,1,1.0,correct
 TTN,0,0,0.0,correct
@@ -7504,10 +7504,10 @@ ASXL3,0,0,0.0,correct
 HBB,1,1,1.0,correct
 TDRD7,0,0,0.0,correct
 CACNA1H,0,0,0.0,correct
-GNRHR,1,1,1.0,correct
+GNRHR,1,1,0.9987691640577538,correct
 AQP2,1,1,1.0,correct
 MANBA,0,0,0.0,correct
-MECP2,0,0,0.018212423960193968,correct
+MECP2,0,0,0.0014884435784145045,correct
 HGD,1,1,1.0,correct
 GRHL3,0,0,0.0,correct
 KDM6A,0,0,0.0,correct
@@ -7548,7 +7548,7 @@ NCR3,0,0,0.0,correct
 IQGAP2,0,0,0.0,correct
 IL7R,0,0,0.0,correct
 CACNA1E,0,0,0.0,correct
-PKHD1,1,1,1.0,correct
+PKHD1,1,1,0.9960517948110281,correct
 POLA1,0,0,0.0,correct
 MUTYH,1,1,1.0,correct
 NPHS1,1,1,1.0,correct
@@ -7742,7 +7742,7 @@ LAMC3,0,0,0.0,correct
 BCKDHA,1,1,1.0,correct
 RAI1,0,0,0.0,correct
 PCSK9,0,0,0.0,correct
-ALK,0,0,0.0,correct
+ALK,0,0,2.9598104902224934e-05,correct
 ANKRD11,0,0,0.0,correct
 KRTAP4-4,0,0,0.0,correct
 CAPN3,1,1,1.0,correct
@@ -7817,7 +7817,7 @@ PCSK6,0,0,0.0,correct
 MSH2,1,1,1.0,correct
 ARHGAP31,0,0,0.0,correct
 SPEF2,0,0,0.0,correct
-NF1,1,1,1.0,correct
+NF1,1,1,0.9999896478022817,correct
 SLC26A3,0,0,0.0,correct
 EXPH5,0,0,0.0,correct
 MCCC2,1,1,1.0,correct
@@ -7880,7 +7880,7 @@ COL1A2,1,1,1.0,correct
 SCN4A,1,1,1.0,correct
 RAG2,1,1,1.0,correct
 HNF1A,1,1,1.0,correct
-LAMA1,0,1,1.0,FP
+LAMA1,0,1,0.9999549398073987,FP
 VWF,0,0,0.0,correct
 AIPL1,1,1,1.0,correct
 ACADS,1,1,1.0,correct
@@ -7900,7 +7900,7 @@ ATM,1,1,1.0,correct
 LDLR,1,1,1.0,correct
 MFSD9,0,0,0.0,correct
 TSC2,0,0,0.0,correct
-MTM1,0,0,0.0046364864258097655,correct
+MTM1,0,0,0.0034234682929305924,correct
 SMPD1,0,0,0.0,correct
 TRPM6,0,0,0.0,correct
 ITGB3,1,1,1.0,correct
@@ -8005,9 +8005,9 @@ CDH1,0,0,0.0,correct
 GOLGA2,0,0,0.0,correct
 NHS,0,0,0.0,correct
 GCK,1,1,1.0,correct
-PTCH1,1,1,1.0,correct
+PTCH1,1,1,0.9984735326909936,correct
 COL1A2,1,1,1.0,correct
-NBAS,1,1,1.0,correct
+NBAS,1,1,0.9995288910329917,correct
 ATP2B2,0,0,0.0,correct
 ALDH18A1,1,1,1.0,correct
 OCRL,1,1,1.0,correct
@@ -8237,7 +8237,7 @@ CASR,1,1,1.0,correct
 IL12RB1,0,0,0.0,correct
 ITGA6,0,0,0.0,correct
 DNAH5,0,0,0.0,correct
-G6PD,1,1,1.0,correct
+G6PD,1,1,0.9997432338895478,correct
 BCAS1,0,0,0.0,correct
 MUC5B,0,0,0.0,correct
 NKX2-2,0,0,0.0,correct
@@ -8321,7 +8321,7 @@ ANK2,0,0,0.0,correct
 CACNA1E,0,0,0.0,correct
 DMD,0,0,0.0,correct
 RAI1,0,0,0.0,correct
-TCOF1,0,0,0.0,correct
+TCOF1,0,0,0.0009188146444630686,correct
 CACNA1E,0,0,0.0,correct
 ABCA4,1,1,1.0,correct
 RB1,0,0,0.0,correct
@@ -8340,7 +8340,7 @@ ACVRL1,1,1,1.0,correct
 KMT2C,0,0,0.0,correct
 CREM,0,0,0.0,correct
 COL4A5,1,1,1.0,correct
-ABCA4,1,1,1.0,correct
+ABCA4,1,1,0.9999957555772652,correct
 NSD1,0,0,0.0,correct
 IFNAR1,0,0,0.0,correct
 DEF6,0,0,0.0,correct
@@ -8349,7 +8349,7 @@ KRAS,1,1,1.0,correct
 ALG11,0,0,0.0,correct
 SMARCB1,1,1,1.0,correct
 OTOF,1,1,1.0,correct
-CACNA1E,0,0,0.0,correct
+CACNA1E,0,0,3.213685731559275e-05,correct
 ZBTB4,0,0,0.0,correct
 FOXN1,0,0,0.0,correct
 POLA1,0,0,0.0,correct
@@ -8363,12 +8363,12 @@ LRP5,1,1,1.0,correct
 ARID1B,0,0,0.0,correct
 MLH1,1,1,1.0,correct
 MCPH1,0,0,0.0,correct
-ABCA4,1,1,1.0,correct
+ABCA4,1,1,0.9997574856989789,correct
 PPP1R3A,0,0,0.0,correct
 NEXMIF,0,0,0.0,correct
 PLOD3,0,0,0.0,correct
 LPL,1,1,1.0,correct
-IFIH1,0,1,0.6118881413741597,FP
+IFIH1,0,0,0.0012788480287263281,correct
 SLC26A4,1,1,1.0,correct
 INF2,0,0,0.0,correct
 DNAH9,0,0,0.0,correct
@@ -8412,7 +8412,7 @@ G6PC1,1,1,1.0,correct
 FMN1,0,0,0.0,correct
 ABCC8,1,1,1.0,correct
 F8,0,0,0.0,correct
-ZNF41,0,0,0.0,correct
+ZNF41,0,0,0.0006716603186248082,correct
 FBN1,1,1,1.0,correct
 CLN6,0,0,0.0,correct
 CDKL5,0,0,0.0,correct
@@ -8516,7 +8516,7 @@ ESCO2,0,0,0.0,correct
 MEN1,1,1,1.0,correct
 GJA1,1,1,1.0,correct
 KCNQ2,1,1,1.0,correct
-TTC19,0,0,0.0,correct
+TTC19,0,0,0.00011567260954160804,correct
 KCNB1,0,0,0.0,correct
 MECP2,0,0,0.0,correct
 ACSL4,0,0,0.0,correct
@@ -8575,7 +8575,7 @@ GCH1,1,1,1.0,correct
 RAD54B,0,0,0.0,correct
 SLC4A11,1,1,1.0,correct
 BCKDHB,1,1,1.0,correct
-APOB,0,0,0.0,correct
+APOB,0,0,0.00514614806165231,correct
 ZNF341,0,0,0.0,correct
 SGSH,0,0,0.0,correct
 VHL,1,1,1.0,correct
@@ -8699,7 +8699,7 @@ RHBDF2,0,0,0.0,correct
 CCDC168,0,0,0.0,correct
 TRDN,0,0,0.0,correct
 ACTA1,1,1,1.0,correct
-MSH2,0,1,1.0,FP
+MSH2,0,1,0.9998631435922248,FP
 NLRP6,0,0,0.0,correct
 HFE,1,1,1.0,correct
 MLH1,1,1,1.0,correct
@@ -8731,7 +8731,7 @@ CIZ1,0,0,0.0,correct
 TP63,1,1,1.0,correct
 ANKRD11,0,0,0.0,correct
 CIITA,0,0,0.0,correct
-SCN1A,1,1,1.0,correct
+SCN1A,1,1,0.9981961064688373,correct
 MYT1L,0,0,0.0,correct
 COL18A1,0,0,0.0,correct
 SLC46A1,0,0,0.0,correct
@@ -8761,7 +8761,7 @@ RAC1,1,1,1.0,correct
 LIPI,0,0,0.0,correct
 BRCA2,0,0,0.0,correct
 SCN4A,1,1,1.0,correct
-NF1,1,1,1.0,correct
+NF1,1,1,0.9997841530381868,correct
 IQSEC2,0,0,0.0,correct
 KRT13,0,0,0.0,correct
 IDS,1,1,1.0,correct
@@ -8824,7 +8824,7 @@ SMARCA2,1,1,1.0,correct
 LAMA5,0,0,0.0,correct
 SDHB,1,1,1.0,correct
 MYOT,0,0,0.0,correct
-TTN,1,1,1.0,correct
+TTN,1,1,0.9809099058945048,correct
 SYNE2,0,0,0.0,correct
 ZNF469,0,0,0.0,correct
 SOD1,1,1,1.0,correct
@@ -8934,7 +8934,7 @@ RP1L1,0,0,0.0,correct
 STXBP1,0,1,1.0,FP
 MMACHC,0,0,0.0,correct
 ADSL,1,1,1.0,correct
-COL6A1,0,0,0.0,correct
+COL6A1,0,0,0.0007721143674599409,correct
 SLC25A26,0,0,0.0,correct
 TAPT1,0,0,0.0,correct
 TSEN54,0,0,0.0,correct
@@ -8976,7 +8976,7 @@ SLMAP,0,0,0.0,correct
 DNAH5,0,0,0.0,correct
 COL4A3,1,1,1.0,correct
 AP4S1,0,0,0.0,correct
-CDAN1,1,1,1.0,correct
+CDAN1,1,1,0.9997223533856343,correct
 SCARB2,0,0,0.0,correct
 CFAP44,0,0,0.0,correct
 COL2A1,1,1,1.0,correct
@@ -9018,7 +9018,7 @@ PIEZO1,0,0,0.0,correct
 TTN,0,0,0.0,correct
 NUMA1,0,0,0.0,correct
 CPT2,0,0,0.0,correct
-CDH1,1,0,0.0,FN
+CDH1,1,0,0.3378243902921994,FN
 TRAF3IP1,0,0,0.0,correct
 GCK,1,1,1.0,correct
 PRG4,0,0,0.0,correct
@@ -9057,7 +9057,7 @@ IL7R,1,1,1.0,correct
 GCK,1,1,1.0,correct
 ALPL,1,1,1.0,correct
 CSNK2A1,1,1,1.0,correct
-NPHS2,1,1,1.0,correct
+NPHS2,1,1,0.9994328544049529,correct
 LRRK1,0,0,0.0,correct
 COL3A1,1,1,1.0,correct
 HOGA1,1,1,1.0,correct
@@ -9094,8 +9094,8 @@ MFN2,1,1,1.0,correct
 SCN1A,1,1,1.0,correct
 KLLN,0,0,0.0,correct
 CD96,0,0,0.0,correct
-RP1L1,0,0,0.0,correct
-SLC22A5,1,1,1.0,correct
+RP1L1,0,0,5.605124875702128e-05,correct
+SLC22A5,1,1,0.8666191228840594,correct
 ACHE,0,0,0.0,correct
 PIEZO2,0,0,0.0,correct
 MEN1,1,1,1.0,correct
@@ -9248,7 +9248,7 @@ SETD5,0,0,0.0,correct
 CPS1,1,1,1.0,correct
 PIGA,0,0,0.0,correct
 GDF5,0,0,0.0,correct
-FXYD2,0,0,0.0,correct
+FXYD2,0,0,0.010086434659881384,correct
 HEXA,1,1,1.0,correct
 DYNC1H1,1,1,1.0,correct
 MYH7B,0,0,0.0,correct
@@ -9264,7 +9264,7 @@ HEXA,1,1,1.0,correct
 TGFBR2,1,1,1.0,correct
 CFTR,0,0,0.0,correct
 DYRK1B,0,0,0.0,correct
-DNAH11,0,1,0.8629925360353136,FP
+DNAH11,0,0,0.2982258150742771,correct
 CRYBB2,1,1,1.0,correct
 SYNGAP1,1,1,1.0,correct
 NGLY1,0,0,0.0,correct
@@ -9276,7 +9276,7 @@ USP9X,0,0,0.0,correct
 OR1N2,0,0,0.0,correct
 F12,0,0,0.0,correct
 SLC25A42,1,1,1.0,correct
-KAT6B,0,0,0.0,correct
+KAT6B,0,0,0.0001658471083428608,correct
 CARD14,0,0,0.0,correct
 EDA,1,1,1.0,correct
 TTLL6,0,0,0.0,correct
@@ -9303,7 +9303,7 @@ PHKA2,0,0,0.0,correct
 TRAPPC11,0,0,0.0,correct
 SCN2A,1,1,1.0,correct
 SCN1A,1,1,1.0,correct
-SLC6A8,0,0,0.0,correct
+SLC6A8,0,0,0.017958748918713078,correct
 SLX4,0,0,0.0,correct
 TYRP1,0,0,0.0,correct
 SOS1,0,0,0.0,correct
@@ -9314,7 +9314,7 @@ LRP1,0,0,0.0,correct
 GJA8,1,1,1.0,correct
 PRPH2,1,1,1.0,correct
 MLPH,1,1,1.0,correct
-LAS1L,1,1,1.0,correct
+LAS1L,1,1,0.9962771592455685,correct
 DCTN1,0,0,0.0,correct
 CREBBP,1,1,1.0,correct
 UNC80,0,0,0.0,correct
@@ -9336,7 +9336,7 @@ OPA1,1,1,1.0,correct
 BPTF,0,0,0.0,correct
 POLG,1,1,1.0,correct
 PROP1,1,1,1.0,correct
-NME8,0,0,0.0,correct
+NME8,0,0,8.701673957529176e-05,correct
 IDUA,1,1,1.0,correct
 CFTR,1,1,1.0,correct
 DCTN1,0,0,0.0,correct
@@ -9402,11 +9402,11 @@ FAM186B,0,0,0.0,correct
 HMGCL,1,1,1.0,correct
 GBA1,1,1,1.0,correct
 SCNN1B,0,0,0.0,correct
-CTBP1,0,0,0.0,correct
+CTBP1,0,0,8.806321810034516e-05,correct
 ZFP14,0,0,0.0,correct
 TMEM63B,1,1,1.0,correct
 PACS1,0,0,0.0,correct
-DNAH5,1,0,0.17905062853226147,FN
+DNAH5,1,0,0.033451276181464575,FN
 EGF,0,0,0.0,correct
 CTTNBP2,0,0,0.0,correct
 BRCA1,1,1,1.0,correct
@@ -9417,8 +9417,8 @@ ARID1B,0,0,0.0,correct
 PLEC,0,0,0.0,correct
 FBN1,1,1,1.0,correct
 DOCK8,0,0,0.0,correct
-PSAP,1,0,0.16292434257539146,FN
-BRCA1,0,1,1.0,FP
+PSAP,1,0,0.0032031150874376624,FN
+BRCA1,0,1,0.9971698950446869,FP
 MSH2,1,1,1.0,correct
 BRCA2,0,0,0.0,correct
 XPC,0,0,0.0,correct
@@ -9509,10 +9509,10 @@ MTM1,0,0,0.0,correct
 GNA15,0,0,0.0,correct
 IFT172,1,1,1.0,correct
 RUNX2,0,0,0.0,correct
-MEN1,0,0,0.0,correct
+MEN1,0,0,0.0023680613823135045,correct
 BICRA,0,0,0.0,correct
 VPS13B,0,0,0.0,correct
-ZEB2,0,0,0.0,correct
+ZEB2,0,0,4.307170995224789e-05,correct
 WDFY3,0,0,0.0,correct
 DNAH11,0,0,0.0,correct
 NF1,1,1,1.0,correct
@@ -9528,12 +9528,12 @@ GFAP,0,0,0.0,correct
 TCOF1,0,0,0.0,correct
 GLB1,1,1,1.0,correct
 MSH2,1,1,1.0,correct
-ALDOB,1,1,0.8371483665918387,correct
+ALDOB,1,1,0.9967692717955606,correct
 PIK3CA,1,1,1.0,correct
 LDHC,0,0,0.0,correct
 LAMB1,0,0,0.0,correct
 RTN1,0,0,0.0,correct
-TERT,1,1,0.6293192183791754,correct
+TERT,1,0,0.05836507543732739,FN
 AR,1,1,1.0,correct
 ADGRA3,0,0,0.0,correct
 FOXG1,1,1,1.0,correct
@@ -9594,7 +9594,7 @@ LMF1,0,0,0.0,correct
 C2CD3,0,0,0.0,correct
 ALPL,1,1,1.0,correct
 KAT6B,0,0,0.0,correct
-ABCA4,1,1,1.0,correct
+ABCA4,1,1,0.9721283249861539,correct
 NF1,1,1,1.0,correct
 ACVRL1,1,1,1.0,correct
 ENSG00000289791,0,0,0.0,correct
@@ -9614,7 +9614,7 @@ FLNB,0,0,0.0,correct
 SLC25A13,1,1,1.0,correct
 SPP1,0,0,0.0,correct
 LIG4,1,1,1.0,correct
-RET,1,0,0.0,FN
+RET,1,0,4.2621472684753856e-06,FN
 GP1BA,1,1,1.0,correct
 SLC25A21,0,0,0.0,correct
 MSH2,1,1,1.0,correct
@@ -9626,7 +9626,7 @@ L1CAM,0,0,0.0,correct
 ATP7A,0,0,0.0,correct
 PAX3,1,1,1.0,correct
 GLI2,0,0,0.0,correct
-LMNA,1,1,1.0,correct
+LMNA,1,1,0.9738924366505036,correct
 SCN4A,1,1,1.0,correct
 LDLR,1,1,1.0,correct
 DMD,0,0,0.0,correct
@@ -9636,7 +9636,7 @@ PLAGL1,0,0,0.0,correct
 DNAH11,1,1,1.0,correct
 FBN1,1,1,1.0,correct
 GNAS,1,1,1.0,correct
-SPTA1,1,1,1.0,correct
+SPTA1,1,1,0.6433159065406576,correct
 AHI1,1,1,1.0,correct
 A2M,0,0,0.0,correct
 FANCE,0,0,0.0,correct
@@ -9661,7 +9661,7 @@ ANKZF1,0,0,0.0,correct
 RPGR,0,0,0.0,correct
 KCNT1,1,1,1.0,correct
 TLR5,0,0,0.0,correct
-KCNT1,0,0,0.0,correct
+KCNT1,0,0,0.02007580744211388,correct
 USH2A,1,1,1.0,correct
 TNFRSF10D,0,0,0.0,correct
 EP300,0,0,0.0,correct
@@ -9672,7 +9672,7 @@ LRRK1,0,0,0.0,correct
 CACNA1A,1,1,1.0,correct
 COL27A1,0,0,0.0,correct
 SLC6A5,0,0,0.0,correct
-RET,1,1,1.0,correct
+RET,1,1,0.9998787885292656,correct
 FBN1,1,1,1.0,correct
 EVC2,0,0,0.0,correct
 BCKDHB,0,0,0.0,correct
@@ -9681,7 +9681,7 @@ TTLL5,0,0,0.0,correct
 SYNGAP1,1,1,1.0,correct
 SYT1,1,1,1.0,correct
 RAI1,0,0,0.0,correct
-PACS2,0,1,0.9246355888400081,FP
+PACS2,0,1,0.9813100140267489,FP
 CTNND2,0,0,0.0,correct
 TPD52L2,0,0,0.0,correct
 NPHS1,0,0,0.0,correct
@@ -9700,9 +9700,9 @@ RASGRP1,0,0,0.0,correct
 DOCK2,0,0,0.0,correct
 MED13L,1,1,1.0,correct
 COPA,1,1,1.0,correct
-TTN,0,1,0.49915420894709833,FP
+TTN,0,1,0.8074116239815249,FP
 COG1,0,0,0.0,correct
-UNC13D,1,1,1.0,correct
+UNC13D,1,1,0.9847598487199187,correct
 KCNT1,1,1,1.0,correct
 MKI67,0,0,0.0,correct
 NUP205,0,0,0.0,correct
@@ -9710,7 +9710,7 @@ CLCN2,1,1,1.0,correct
 CRX,0,0,0.0,correct
 CDSN,0,0,0.0,correct
 GHR,1,1,1.0,correct
-IDS,0,0,0.0948761572683726,correct
+IDS,0,0,0.01436944717637184,correct
 STXBP1,1,1,1.0,correct
 TGFBI,1,1,1.0,correct
 CLN3,1,1,1.0,correct
@@ -9757,7 +9757,7 @@ ARID1A,0,0,0.0,correct
 KMT2D,0,0,0.0,correct
 MYO5B,0,0,0.0,correct
 NCOR1,0,0,0.0,correct
-TMEM199,1,1,1.0,correct
+TMEM199,1,1,0.9993756719396073,correct
 SDHB,1,1,1.0,correct
 OTX2,0,0,0.0,correct
 MAPK8IP3,0,0,0.0,correct
@@ -9796,7 +9796,7 @@ CEP55,0,0,0.0,correct
 AHNAK,0,0,0.0,correct
 SCN2A,1,1,1.0,correct
 COL4A5,1,1,1.0,correct
-AIFM1,1,1,1.0,correct
+AIFM1,1,1,0.9994869436921381,correct
 MTOR,0,0,0.0,correct
 SFTPD,0,0,0.0,correct
 UNC13B,0,0,0.0,correct
@@ -9838,7 +9838,7 @@ NSD1,0,0,0.0,correct
 TAFAZZIN,0,0,0.0,correct
 STXBP2,1,1,1.0,correct
 RP1L1,0,0,0.0,correct
-DNAH5,1,1,0.7972733412359755,correct
+DNAH5,1,1,0.9947101580457199,correct
 ETFDH,1,1,1.0,correct
 CCDC40,0,0,0.0,correct
 CEP290,1,1,1.0,correct
@@ -9878,7 +9878,7 @@ GCK,1,1,1.0,correct
 PCCA,1,1,1.0,correct
 ANKRD1,0,0,0.0,correct
 CHD8,0,0,0.0,correct
-NR2E3,1,1,0.9397678353223023,correct
+NR2E3,1,1,0.96161067595565,correct
 CTSA,0,0,0.0,correct
 RB1,0,0,0.0,correct
 MED13L,0,0,0.0,correct
@@ -10024,7 +10024,7 @@ TRPS1,0,0,0.0,correct
 EGFR,0,0,0.0,correct
 NPHP4,0,0,0.0,correct
 PAH,1,1,1.0,correct
-ABCB11,1,1,1.0,correct
+ABCB11,1,1,0.9999328541835953,correct
 TRAF7,1,1,1.0,correct
 CUBN,0,0,0.0,correct
 AMER1,0,0,0.0,correct
@@ -10062,7 +10062,7 @@ BRIP1,0,0,0.0,correct
 VHL,1,1,1.0,correct
 PGAP3,0,0,0.0,correct
 BBS10,1,1,1.0,correct
-EIF2AK2,1,1,1.0,correct
+EIF2AK2,1,1,0.997514312173047,correct
 PTGS1,0,0,0.0,correct
 NDUFS7,0,0,0.0,correct
 AMER1,0,0,0.0,correct
@@ -10110,7 +10110,7 @@ SCN2A,1,1,1.0,correct
 NOTCH3,1,1,1.0,correct
 DYNC2H1,1,1,1.0,correct
 SCN9A,0,0,0.0,correct
-IL36RN,1,1,0.9084476711447533,correct
+IL36RN,1,1,0.8573736636463332,correct
 PPFIA3,1,1,1.0,correct
 TGM6,0,0,0.0,correct
 ABCA4,1,1,1.0,correct
@@ -10133,7 +10133,7 @@ ACAT1,1,1,1.0,correct
 PLEC,0,0,0.0,correct
 COL4A5,1,1,1.0,correct
 OPLAH,0,0,0.0,correct
-TCF4,0,0,0.0,correct
+TCF4,0,0,0.00031590157019910765,correct
 MPZ,1,1,1.0,correct
 SUCLG2,0,0,0.0,correct
 SLC22A5,0,0,0.0,correct
@@ -10239,7 +10239,7 @@ IVD,1,1,1.0,correct
 PIGN,1,1,1.0,correct
 LRP2,0,0,0.0,correct
 AHDC1,0,0,0.0,correct
-IFT140,1,1,1.0,correct
+IFT140,1,1,0.9945497330181691,correct
 CDK13,0,0,0.0,correct
 MERTK,0,0,0.0,correct
 TRAK1,0,0,0.0,correct
@@ -10328,7 +10328,7 @@ ACTA2,1,1,1.0,correct
 BRCA2,0,0,0.0,correct
 COL9A3,0,0,0.0,correct
 NLRP7,0,0,0.0,correct
-ABCA4,0,0,0.0,correct
+ABCA4,0,0,0.000820739452281412,correct
 FLNC,0,0,0.0,correct
 TP53,1,1,1.0,correct
 DSC1,0,0,0.0,correct
@@ -10415,7 +10415,7 @@ ATP7B,1,1,1.0,correct
 MKI67,0,0,0.0,correct
 HEXB,0,0,0.0,correct
 NF1,1,1,1.0,correct
-RLIM,1,1,1.0,correct
+RLIM,1,1,0.9997846445028536,correct
 MSH2,1,1,1.0,correct
 SLC12A3,1,1,1.0,correct
 NFKBIA,1,1,1.0,correct
@@ -10425,7 +10425,7 @@ SEMA3E,0,0,0.0,correct
 AR,0,0,0.0,correct
 TTC21B,0,0,0.0,correct
 PTPN11,1,1,1.0,correct
-JAK3,1,1,0.5175134713986345,correct
+JAK3,1,1,0.8592905686219107,correct
 GATM,0,0,0.0,correct
 DHCR7,1,1,1.0,correct
 ZBTB16,0,0,0.0,correct
@@ -10450,7 +10450,7 @@ PMS2,1,1,1.0,correct
 SKI,0,0,0.0,correct
 ATM,1,1,1.0,correct
 POU1F1,1,1,1.0,correct
-FBN1,0,1,1.0,FP
+FBN1,0,1,0.9887304193787051,FP
 GAA,1,1,1.0,correct
 DCLRE1C,1,1,1.0,correct
 MYT1L,1,1,1.0,correct
@@ -10489,7 +10489,7 @@ KANSL1,0,0,0.0,correct
 TSC1,0,0,0.0,correct
 ABAT,0,0,0.0,correct
 MUTYH,1,1,1.0,correct
-GRIN2B,0,0,0.0,correct
+GRIN2B,0,0,6.036488057970597e-05,correct
 RAG1,1,1,1.0,correct
 ALPL,1,1,1.0,correct
 GLUD1,0,0,0.0,correct
@@ -10549,7 +10549,7 @@ FLG,0,0,0.0,correct
 KANK2,0,0,0.0,correct
 LAMA5,0,0,0.0,correct
 SOD1,1,1,1.0,correct
-KIF1B,0,0,0.0,correct
+KIF1B,0,0,0.00017157916322510446,correct
 PXDN,0,0,0.0,correct
 TPO,0,0,0.0,correct
 PCARE,0,0,0.0,correct
@@ -10626,8 +10626,8 @@ CNGA3,1,1,1.0,correct
 SEC16A,0,0,0.0,correct
 GRIP1,0,0,0.0,correct
 GJB1,1,1,1.0,correct
-BRCA1,0,0,0.0,correct
-NADSYN1,1,1,1.0,correct
+BRCA1,0,0,0.0017666539247491622,correct
+NADSYN1,1,1,0.9998448161350644,correct
 OCA2,1,1,1.0,correct
 TMEM70,0,0,0.0,correct
 NEB,0,0,0.0,correct
@@ -10663,7 +10663,7 @@ AP5Z1,0,0,0.0,correct
 KLHL3,1,1,1.0,correct
 GATAD2B,0,0,0.0,correct
 ATP13A2,1,1,1.0,correct
-PNPT1,1,0,0.0,FN
+PNPT1,1,0,0.018635284060793303,FN
 PRB4,0,0,0.0,correct
 PLXNA3,0,0,0.0,correct
 GMPPB,1,1,1.0,correct
@@ -10713,7 +10713,7 @@ REN,0,0,0.0,correct
 APOB,0,0,0.0,correct
 DDOST,0,0,0.0,correct
 DCTN1,0,0,0.0,correct
-PRR12,1,1,1.0,correct
+PRR12,1,0,0.42439612605638904,FN
 GLI1,0,0,0.0,correct
 COL6A2,1,1,1.0,correct
 TTF2,0,0,0.0,correct
@@ -10764,7 +10764,7 @@ COL2A1,1,1,1.0,correct
 IKZF1,0,0,0.0,correct
 SLC2A10,1,1,1.0,correct
 AHDC1,0,0,0.0,correct
-MECP2,0,0,0.0,correct
+MECP2,0,0,7.575455354091876e-05,correct
 MTTP,0,0,0.0,correct
 NDUFA10,0,0,0.0,correct
 DNAH11,0,0,0.0,correct
@@ -10782,7 +10782,7 @@ TRIP11,0,0,0.0,correct
 LHB,0,0,0.0,correct
 KMT2A,1,1,1.0,correct
 WLS,1,1,1.0,correct
-RUNX1,0,0,0.0,correct
+RUNX1,0,0,0.0008548493616366161,correct
 VWF,1,1,1.0,correct
 MYH7,1,1,1.0,correct
 FBN1,1,1,1.0,correct
@@ -10816,7 +10816,7 @@ NPHS1,1,1,1.0,correct
 ALG13,0,0,0.0,correct
 MN1,0,0,0.0,correct
 ERCC6L2,0,0,0.0,correct
-MBD5,0,0,0.0,correct
+MBD5,0,0,0.0027773313824126663,correct
 HUWE1,0,0,0.0,correct
 IFT172,0,0,0.0,correct
 TERT,1,1,1.0,correct
@@ -10871,12 +10871,12 @@ FH,1,1,1.0,correct
 FBN2,0,0,0.0,correct
 KMT2D,0,0,0.0,correct
 TIMP3,0,0,0.0,correct
-CRYGD,1,1,1.0,correct
+CRYGD,1,1,0.9995240038871157,correct
 ARSB,1,1,1.0,correct
 SLC9A6,0,0,0.0,correct
 KMT2D,0,0,0.0,correct
 CRB1,1,1,1.0,correct
-KAT6B,0,1,1.0,FP
+KAT6B,0,1,0.9562759925639996,FP
 CACNA1C,1,1,1.0,correct
 DLL4,0,0,0.0,correct
 CCDC39,0,0,0.0,correct
@@ -10919,7 +10919,7 @@ HSPG2,1,1,1.0,correct
 ALMS1,0,0,0.0,correct
 CCDC102B,0,0,0.0,correct
 AHI1,1,1,1.0,correct
-TSC2,0,1,1.0,FP
+TSC2,0,1,0.9932543879293636,FP
 DLG5,0,0,0.0,correct
 WNK4,0,0,0.0,correct
 KCNQ2,1,1,1.0,correct
@@ -10956,7 +10956,7 @@ EPCAM,0,0,0.0,correct
 SYNE2,0,0,0.0,correct
 CCDC22,0,0,0.0,correct
 VWA3B,0,0,0.0,correct
-F8,1,1,1.0,correct
+F8,1,1,0.9999990821518561,correct
 BTD,1,1,1.0,correct
 GPATCH1,0,0,0.0,correct
 BPTF,0,0,0.0,correct
@@ -10968,7 +10968,7 @@ PAH,1,1,1.0,correct
 ARID2,0,0,0.0,correct
 HNF1A,1,1,1.0,correct
 GRIN2B,1,1,1.0,correct
-SETBP1,0,1,0.9500752660245426,FP
+SETBP1,0,1,0.7219422925543132,FP
 PEX26,1,1,1.0,correct
 LDLR,1,1,1.0,correct
 TTN,0,0,0.0,correct
@@ -11071,7 +11071,7 @@ ALDH3A1,0,0,0.0,correct
 F8,1,1,1.0,correct
 LZTS1,0,0,0.0,correct
 MUC5B,0,0,0.0,correct
-APC,1,1,1.0,correct
+APC,1,1,0.9968471516314055,correct
 DSP,0,0,0.0,correct
 ZNF292,0,0,0.0,correct
 OPTN,0,0,0.0,correct
@@ -11083,7 +11083,7 @@ GALNS,1,1,1.0,correct
 ABCA4,1,1,1.0,correct
 TP53,1,1,1.0,correct
 MYOC,1,1,1.0,correct
-HNRNPU,0,0,0.0,correct
+HNRNPU,0,0,0.0007012709086928544,correct
 NPHS1,1,1,1.0,correct
 CACNA1A,0,0,0.0,correct
 ANKRD11,0,0,0.0,correct
@@ -11165,7 +11165,7 @@ CACNA1A,0,0,0.0,correct
 PAH,1,1,1.0,correct
 TNFRSF11A,0,0,0.0,correct
 HNF1A,1,1,1.0,correct
-CDH1,0,0,0.0,correct
+CDH1,0,0,0.0006715114960760717,correct
 DBT,0,0,0.0,correct
 SETBP1,0,0,0.0,correct
 KIAA1755,0,0,0.0,correct
@@ -11175,7 +11175,7 @@ POLG,1,1,1.0,correct
 CAPN3,1,1,1.0,correct
 OSGEP,1,1,1.0,correct
 LDLR,1,1,1.0,correct
-BRCA2,0,0,0.0,correct
+BRCA2,0,0,0.0010155152277432405,correct
 GLA,1,1,1.0,correct
 OBSCN,0,0,0.0,correct
 TH,1,1,1.0,correct
@@ -11204,17 +11204,17 @@ TSEN54,0,0,0.0,correct
 SLC2A1,1,1,1.0,correct
 ARSA,1,1,1.0,correct
 C1R,1,1,1.0,correct
-CLCN1,1,1,1.0,correct
+CLCN1,1,1,0.9999683341971072,correct
 GAMT,0,0,0.0,correct
 ATP6V0A4,1,1,1.0,correct
 VWF,0,0,0.0,correct
-CRB1,0,0,0.0,correct
+CRB1,0,0,2.236400496041431e-05,correct
 PNPLA3,0,0,0.0,correct
 ENG,1,1,1.0,correct
 RUBCN,0,0,0.0,correct
 ASXL3,0,0,0.0,correct
 MSH2,0,0,0.0,correct
-MPL,0,0,0.0,correct
+MPL,0,0,0.1359761648858002,correct
 NPHP4,0,0,0.0,correct
 SSTR5,0,0,0.0,correct
 UGGT2,0,0,0.0,correct
@@ -11381,7 +11381,7 @@ GPR39,0,0,0.0,correct
 RANBP2,0,0,0.0,correct
 KMT2C,0,0,0.0,correct
 MECP2,0,0,0.0,correct
-SCN11A,0,1,1.0,FP
+SCN11A,0,1,0.9951603522373388,FP
 F2,1,1,1.0,correct
 MMAA,0,0,0.0,correct
 MYH14,0,0,0.0,correct
@@ -11478,7 +11478,7 @@ CACNA1G,0,0,0.0,correct
 TTF2,0,0,0.0,correct
 KBTBD13,0,0,0.0,correct
 GPR143,1,1,1.0,correct
-LZTR1,1,1,1.0,correct
+LZTR1,1,1,0.9998989049664881,correct
 UTP4,0,0,0.0,correct
 SHROOM3,0,0,0.0,correct
 ZNF469,0,0,0.0,correct
@@ -11519,7 +11519,7 @@ IDUA,1,1,1.0,correct
 CNTN2,0,0,0.0,correct
 COL5A2,0,0,0.0,correct
 LDLR,1,1,1.0,correct
-GCDH,1,1,1.0,correct
+GCDH,1,1,0.9999862621779602,correct
 FBN1,1,1,1.0,correct
 MCCC1,1,1,1.0,correct
 TPP1,1,1,1.0,correct
@@ -11611,7 +11611,7 @@ KIF1C,0,0,0.0,correct
 IFT88,0,0,0.0,correct
 CHRNA2,0,0,0.0,correct
 CNDP2,0,0,0.0,correct
-LDLR,0,0,0.0,correct
+LDLR,0,0,0.0004961391521599369,correct
 ZMIZ1,0,0,0.0,correct
 PKD1,0,0,0.0,correct
 NSD3,0,0,0.0,correct
@@ -11666,7 +11666,7 @@ ERCC4,0,0,0.0,correct
 FAM20C,0,0,0.0,correct
 PTPRC,0,0,0.0,correct
 XIRP1,0,0,0.0,correct
-GRIN1,0,0,0.0,correct
+GRIN1,0,0,0.0002630844066328034,correct
 PRRC2B,0,0,0.0,correct
 SMC1A,1,1,1.0,correct
 HNRNPU,0,0,0.0,correct
@@ -11678,7 +11678,7 @@ ACTG1,1,1,1.0,correct
 PYROXD1,0,0,0.0,correct
 KCND2,0,0,0.0,correct
 ABL1,0,0,0.0,correct
-HNF1A,1,1,0.5011417356637924,correct
+HNF1A,1,0,0.42024953899409195,FN
 SKIC3,0,0,0.0,correct
 LCP2,0,0,0.0,correct
 MED25,0,0,0.0,correct
@@ -11701,7 +11701,7 @@ CPT2,1,1,1.0,correct
 ABCD1,1,1,1.0,correct
 KCNQ1,1,1,1.0,correct
 NCF4,0,0,0.0,correct
-MYOT,1,1,1.0,correct
+MYOT,1,1,0.9783852393186596,correct
 NOTCH3,1,1,1.0,correct
 LAMC3,0,0,0.0,correct
 TTR,1,1,1.0,correct
@@ -11720,7 +11720,7 @@ MLH1,1,1,1.0,correct
 WNK4,0,0,0.0,correct
 TG,0,0,0.0,correct
 MMAB,1,1,1.0,correct
-CAMK2B,0,0,0.0,correct
+CAMK2B,0,0,0.24532959666100554,correct
 TMEM175,0,0,0.0,correct
 ODAD2,0,0,0.0,correct
 BRAF,1,1,1.0,correct
@@ -11733,7 +11733,7 @@ POLA1,0,0,0.0,correct
 DPP4,0,0,0.0,correct
 NFKB2,1,1,1.0,correct
 GABRB2,1,1,1.0,correct
-FBN1,0,0,0.40434780631314826,correct
+FBN1,0,0,0.35221194698234654,correct
 ZMIZ1,0,0,0.0,correct
 VPS13A,0,0,0.0,correct
 CYP1B1,0,0,0.0,correct
@@ -11771,9 +11771,9 @@ SPEG,0,0,0.0,correct
 NFKB2,0,0,0.0,correct
 GLA,1,1,1.0,correct
 TENM4,0,0,0.0,correct
-COL7A1,1,0,0.0,FN
+COL7A1,1,0,0.00013131730488457038,FN
 HCFC1,0,0,0.0,correct
-TRRAP,1,0,0.0,FN
+TRRAP,1,0,0.0716955771534409,FN
 GAS8,0,0,0.0,correct
 COL1A2,1,1,1.0,correct
 ABCA4,1,1,1.0,correct
@@ -11783,7 +11783,7 @@ HECW2,0,0,0.0,correct
 DLG4,0,0,0.0,correct
 NEK9,0,0,0.0,correct
 CLN8,1,1,1.0,correct
-UGDH,1,1,1.0,correct
+UGDH,1,1,0.9997146667214702,correct
 GFAP,1,1,1.0,correct
 NUP205,0,0,0.0,correct
 SLC12A3,0,0,0.0,correct
@@ -11806,7 +11806,7 @@ CD1C,0,0,0.0,correct
 WDPCP,0,0,0.0,correct
 FLNB,0,0,0.0,correct
 SLC7A14,0,0,0.0,correct
-FAH,0,1,1.0,FP
+FAH,0,1,0.9520853112407627,FP
 MVK,1,1,1.0,correct
 PRKDC,0,0,0.0,correct
 GAA,1,1,1.0,correct
@@ -11847,7 +11847,7 @@ DICER1,0,0,0.0,correct
 SCN4A,1,1,1.0,correct
 VCX2,0,0,0.0,correct
 ALDH18A1,1,1,1.0,correct
-ABCA4,0,0,0.0,correct
+ABCA4,0,0,0.00101302044760297,correct
 CFTR,1,1,1.0,correct
 HGD,1,1,1.0,correct
 TECTA,1,1,1.0,correct
@@ -11862,9 +11862,9 @@ IGHMBP2,1,1,1.0,correct
 PLOD2,0,0,0.0,correct
 GREB1L,0,0,0.0,correct
 BGN,0,0,0.0,correct
-SPTA1,1,1,1.0,correct
+SPTA1,1,1,0.8722057902386774,correct
 ACOX2,0,0,0.0,correct
-NF1,0,0,0.0,correct
+NF1,0,0,0.1638826688271105,correct
 CHD7,0,0,0.0,correct
 HSD17B10,1,1,1.0,correct
 CBS,1,1,1.0,correct
@@ -11883,7 +11883,7 @@ HIVEP2,0,0,0.0,correct
 IQGAP2,0,0,0.0,correct
 TCF20,0,0,0.0,correct
 MCTP2,0,0,0.0,correct
-NR2E3,1,1,1.0,correct
+NR2E3,1,1,0.980721721303054,correct
 OSTM1,0,0,0.0,correct
 RYR3,0,0,0.0,correct
 TRPM2,0,0,0.0,correct
@@ -11910,7 +11910,7 @@ CLIC5,0,0,0.0,correct
 JAK3,0,0,0.0,correct
 FBN1,1,1,1.0,correct
 RIPK4,0,0,0.0,correct
-HNRNPU,0,1,1.0,FP
+HNRNPU,0,1,0.9984116604685476,FP
 GP6,0,0,0.0,correct
 MED12,1,1,1.0,correct
 FANCI,0,0,0.0,correct
@@ -11963,7 +11963,7 @@ USP8,0,0,0.0,correct
 LDLR,1,1,1.0,correct
 KAT6A,0,0,0.0,correct
 MSH2,0,0,0.0,correct
-YARS2,1,1,1.0,correct
+YARS2,1,1,0.9982755444634097,correct
 PDHA1,0,0,0.0,correct
 ANKRD11,0,0,0.0,correct
 FKRP,1,1,1.0,correct
@@ -11980,7 +11980,7 @@ ZNF469,0,0,0.0,correct
 RNF43,0,0,0.0,correct
 SCN1B,0,0,0.0,correct
 NSD1,0,0,0.0,correct
-HOGA1,1,1,1.0,correct
+HOGA1,1,1,0.9984025621363687,correct
 EDA,1,1,1.0,correct
 VARS2,0,0,0.0,correct
 ASIC4,0,0,0.0,correct
@@ -12027,11 +12027,11 @@ AGK,0,0,0.0,correct
 GLA,1,1,1.0,correct
 MC2R,0,0,0.0,correct
 USH2A,1,1,1.0,correct
-GLDN,1,1,0.9772726299715444,correct
+GLDN,1,1,0.9982380256925751,correct
 TECPR2,0,0,0.0,correct
 COL4A5,1,1,1.0,correct
 DOC2A,0,0,0.0,correct
-BMPR1B,0,1,1.0,FP
+BMPR1B,0,1,0.9769470514164665,FP
 ABCA4,1,1,1.0,correct
 SPATA7,0,0,0.0,correct
 CHRNA1,0,0,0.0,correct
@@ -12065,7 +12065,7 @@ SYNE2,0,0,0.0,correct
 GRAP2,0,0,0.0,correct
 SIDT2,0,0,0.0,correct
 MBTPS1,0,0,0.0,correct
-LRRK2,1,0,0.42811298816803917,FN
+LRRK2,1,1,0.6546403732661562,correct
 NSMCE3,0,0,0.0,correct
 GRIN2A,1,1,1.0,correct
 LCT,0,0,0.0,correct
@@ -12135,7 +12135,7 @@ SLC29A3,1,1,1.0,correct
 FBN1,1,1,1.0,correct
 ALPL,0,0,0.0,correct
 TRPM6,0,0,0.0,correct
-PJVK,1,1,1.0,correct
+PJVK,1,1,0.988346995994222,correct
 OCA2,0,0,0.0,correct
 CLCNKB,0,0,0.0,correct
 TP63,1,1,1.0,correct
@@ -12156,7 +12156,7 @@ IVL,0,0,0.0,correct
 PTPRC,0,0,0.0,correct
 TERF2,0,0,0.0,correct
 HARS1,1,1,1.0,correct
-DYNC2H1,1,1,0.6829815629008746,correct
+DYNC2H1,1,1,0.8296494670431056,correct
 MYSM1,0,0,0.0,correct
 PYCR1,1,1,1.0,correct
 KNL1,0,0,0.0,correct
@@ -12165,7 +12165,7 @@ PAH,1,1,1.0,correct
 CEL,0,0,0.0,correct
 HNF1A,0,0,0.0,correct
 RIT1,1,1,1.0,correct
-G6PD,0,0,0.0,correct
+G6PD,0,0,0.03947684927066699,correct
 RAG1,0,0,0.0,correct
 GLA,1,1,1.0,correct
 ALPL,1,1,1.0,correct
@@ -12184,7 +12184,7 @@ ALPL,1,1,1.0,correct
 CRX,1,1,1.0,correct
 SMOC1,0,0,0.0,correct
 GFM1,0,0,0.0,correct
-MSH2,0,1,1.0,FP
+MSH2,0,1,0.9999822807186701,FP
 ODAPH,0,0,0.0,correct
 ESRRB,0,0,0.0,correct
 MAGI2,0,0,0.0,correct
