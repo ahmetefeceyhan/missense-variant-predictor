@@ -2500,3 +2500,24 @@ Soru: NB56'nın "KESİN sızıntı" dediği sütunlar etiketi gerçekten kodluyo
 - NB51 yüksek-AUC sınıflandırması artık kendiliğinden 23 meta / 4 pop / 2 func / 1 unknown (cardioboost) → makaledeki elle yapılan sınıflandırmayla aynı.
 - **Makale:** `~/Downloads/Missense Paper-v9_efe-revised_meta-fix.docx` — 6 yerde tracked change (yazar "Meta ablation fix"): §3.2, §4.4(3), §4.4(4), §5.2, §5.4, Tablo 2 başlığı. Metinde rerun'dan bahsedilmedi.
 - **Yan etki (kapandı):** SmallMLP (H8) deterministik değil — yeniden koşuda 0.9837 → 0.9833 (gap 0.0061 → 0.0065; H8 kararı aynı). Fit süreleri makine yüküne bağlı: A4 all/top200 56.7/37.6 s → 51.5/31.8 s. Kullanıcı onayıyla makalede de güncellendi (aynı dosya, 5 tracked change daha): §5.4 "57 s to 38 s" → "52 s to 32 s"; Tablo 2 başlığı small MLP 0.9837 → 0.9833; Tablo 3 H7 "34% faster" → "38% faster"; H8 0.9837 → 0.9833, gap 0.0061 → 0.0065. Metin/yorum değişmedi.
+
+---
+
+## ✅ NB58 — Model vs DITTO Eşleştirilmiş Complete-Case Testi + Regime A H1–H8 Kanıt Tablosu (2026-11-28)
+
+**Amaç (danışman isteği, makale v10 §5.1):** DITTO skoru olan test varyantlarında (complete-case) NB54 frozen modeli ile DITTO'yu **aynı varyantlar** üzerinde karşılaştırmak. DITTO, Table 1'deki train-seçili eşikle (0.87, NB55) sınıflandırıldı; model yeniden eğitilmedi (NB54'ün satır-bazlı kalibre olasılıkları `nb54_test_errors.csv` kullanıldı).
+
+| Ölçüt | Değer |
+|---|---|
+| Complete-case n | 12,193 (DITTO test bölümünün tamamını kapsıyor, eksik 0) |
+| Hata: model / DITTO | 90 / 183 |
+| İkisi birden / yalnız model / yalnız DITTO | 68 / 22 / 115 (FP/FN: 35/33, 4/18, 80/35) |
+| Exact McNemar (137 ayrışık çift) | **p = 2.2e-16** → hata oranı farkı anlamlı |
+| AUC-ROC model / DITTO | 0.9976 / 0.9974 (fark +0.0003, %95 CI [−0.0006, +0.0012]) |
+| DeLong (eşleştirilmiş) | **p = 0.552** → sıralama farkı anlamlı değil; paired bootstrap (B=2000) aynı CI |
+
+**Sonuç:** Model DITTO'dan anlamlı derecede daha az hata yapıyor ama sıralama gücü ayırt edilemiyor — "better decision at the threshold, not better ranking" iddiası istatistiksel olarak doğrulandı. Makale §8 Future Work (4) ("paired complete-case comparisons") bu analizle karşılandı.
+
+**Regime A H1–H8 kanıtları (makale Tablo 3a, kaynak dosyalarla doğrulandı):** H1 NB36 pooled BalBag_XGB 0.603 vs CatBoost 0.577/LGBM 0.568; H2 NB14 M3 0.9210 vs M1 0.9165 (12 koşu ort., train-dengesi F1, `v4_stacking/panel_results.csv`); H3 NB39 S1_6040/balbag 0.638 vs S4_weighted/lgbm 0.592; H4 NB16 stack_lr 0.638 vs stack_gbm 0.566 (3 panel ort., with_fe, f1_8020); H5 NB38 ağaç çiftleri 0.90–0.94, heterojen ort. 0.754, V1_calib 0.6165 vs best single rf 0.6087; H6 NB16 FE farkı (8 model ort.) CFTR +0.069 / KANSER +0.015 / PAH −0.003, NB36 MASTER −0.012; H7 feature-depth MASTER top-200 0.8935 vs all 0.8793 (train-dağılımı) ve NB41 0.568 vs 0.558 (%80/20, gürültü bandında); H8 NB16 KANSER with_fe dnn_ft 0.7046 vs catboost 0.6894, NB38 MASTER mlp 0.509 vs rf 0.609.
+
+**Çıktılar:** `notebooks/58_63k_ditto_paired_test.ipynb`, `results/v41_63k_ditto_paired/` (nb58_summary.json, nb58_paired_predictions.csv, nb58_summary.png), `reports/nb58_ditto_paired_report.pdf`.

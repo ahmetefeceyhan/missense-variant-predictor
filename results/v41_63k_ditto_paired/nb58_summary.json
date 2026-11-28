@@ -1,0 +1,51 @@
+{
+  "n_complete_case": 12193,
+  "n_test": 12193,
+  "prevalence_cc": 0.37259083080456,
+  "floor_f1_cc": 0.5429015296367113,
+  "model_threshold": 0.4899999999999998,
+  "ditto_threshold_train": 0.8699999999999997,
+  "model_errors": 90,
+  "ditto_errors": 183,
+  "both_wrong": 68,
+  "model_only_wrong": 22,
+  "ditto_only_wrong": 115,
+  "both_right": 11988,
+  "error_type_breakdown": {
+    "both": {
+      "FP": 35,
+      "FN": 33
+    },
+    "model_only": {
+      "FP": 4,
+      "FN": 18
+    },
+    "ditto_only": {
+      "FP": 80,
+      "FN": 35
+    }
+  },
+  "f1_model_cc": 0.9900815516861362,
+  "f1_ditto_cc": 0.9799627723639549,
+  "mcnemar_exact_p": 2.1537760147050023e-16,
+  "n_discordant": 137,
+  "auc_model": 0.9976238528282397,
+  "auc_ditto": 0.9973562861199949,
+  "auc_diff": 0.000267566708244793,
+  "auc_diff_se": 0.0004503626856937818,
+  "auc_diff_ci95": [
+    -0.0006151279426583343,
+    0.0011502613591479202
+  ],
+  "delong_z": 0.5941138481146759,
+  "delong_p": 0.5524359692955867,
+  "auc_corr": 0.5064290756941656,
+  "bootstrap_auc_diff_ci95": [
+    -0.0006308939183588408,
+    0.0011773572130389124
+  ],
+  "bootstrap_p_approx": 0.574,
+  "bootstrap_B": 2000,
+  "delong_verdict": "did not differ significantly in ranking",
+  "paper_sentence": "On the n = 12,193 test variants scored by DITTO, the model made 90 errors and DITTO 183; 68 variants were misclassified by both, 22 by the model only and 115 by DITTO only (McNemar p = 2.2e-16). AUC-ROC was 0.9976 against 0.9974 (DeLong p = 0.552)."
+}
