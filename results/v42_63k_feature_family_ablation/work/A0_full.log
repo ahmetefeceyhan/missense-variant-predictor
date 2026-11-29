@@ -1,0 +1,23 @@
+09:37:20 [A0_full] havuz=484 -> top-200 (kategorik 24); meta=37 frekans=66; cores=2 (paralel fold=2 x lgbm thread=1)
+09:40:22 [A0_full] trial 5/100 best=0.9897 gecen=3.0 dk, kalan~57 dk
+09:44:12 [A0_full] trial 10/100 best=0.9899 gecen=6.9 dk, kalan~62 dk
+09:49:46 [A0_full] trial 15/100 best=0.9899 gecen=12.4 dk, kalan~70 dk
+09:55:47 [A0_full] trial 20/100 best=0.9899 gecen=18.4 dk, kalan~74 dk
+10:00:57 [A0_full] trial 25/100 best=0.9899 gecen=23.6 dk, kalan~71 dk
+10:05:14 [A0_full] trial 30/100 best=0.9899 gecen=27.9 dk, kalan~65 dk
+10:08:12 [A0_full] trial 35/100 best=0.9900 gecen=30.9 dk, kalan~57 dk
+10:12:27 [A0_full] trial 40/100 best=0.9900 gecen=35.1 dk, kalan~53 dk
+10:15:52 [A0_full] trial 45/100 best=0.9902 gecen=38.5 dk, kalan~47 dk
+10:18:53 [A0_full] trial 50/100 best=0.9902 gecen=41.5 dk, kalan~42 dk
+10:21:47 [A0_full] trial 55/100 best=0.9902 gecen=44.4 dk, kalan~36 dk
+10:26:26 [A0_full] trial 60/100 best=0.9902 gecen=49.1 dk, kalan~33 dk
+10:30:00 [A0_full] trial 65/100 best=0.9902 gecen=52.6 dk, kalan~28 dk
+10:34:30 [A0_full] trial 70/100 best=0.9902 gecen=57.1 dk, kalan~24 dk
+10:38:17 [A0_full] trial 75/100 best=0.9902 gecen=60.9 dk, kalan~20 dk
+10:42:00 [A0_full] trial 80/100 best=0.9902 gecen=64.7 dk, kalan~16 dk
+10:45:08 [A0_full] trial 85/100 best=0.9902 gecen=67.8 dk, kalan~12 dk
+10:47:35 [A0_full] trial 90/100 best=0.9902 gecen=70.2 dk, kalan~8 dk
+10:50:19 [A0_full] trial 95/100 best=0.9902 gecen=73.0 dk, kalan~4 dk
+10:52:34 [A0_full] trial 100/100 best=0.9902 gecen=75.2 dk, kalan~0 dk
+10:55:10 [A0_full] BITTI test F1=0.9901 AUC=0.9939 hata=90 CV F1@thr=0.9902 gen-gruplu=0.9887 thr=0.51 (78 dk)
+NB59_RESULT_JSON {"arm": "A0_full", "n_pool": 484, "n_features": 200, "n_meta_in_top": 37, "n_freq_in_top": 66, "best_params": {"num_leaves": 15, "max_depth": 6, "learning_rate": 0.10590860993879327, "n_estimators": 388, "min_child_samples": 85, "subsample": 0.6886461254181596, "colsample_bytree": 0.6071109799876591, "reg_alpha": 2.4974711728987346e-07, "reg_lambda": 2.9474728407879183}, "optuna_best_cv_f1": 0.9902148380212512, "cv_f1_mean_at_0.5": 0.9902148380212512, "cv_f1_sd_at_0.5": 0.001229999272688854, "calibration": "isotonic", "ece": {"none": 0.00395475997512078, "platt": 0.0007127472100400986, "isotonic": 0.0003735042998990472}, "threshold": 0.5099999999999998, "cv_f1_at_thr": 0.9902394765060075, "cv_mcc_at_thr": 0.9844361985067586, "cv_auc": 0.9993899401290502, "gene_group_f1_at_thr": 0.9886732281299829, "test_f1": 0.9900771775082691, "test_mcc": 0.9842048808707065, "test_auc_roc": 0.9939392500708552, "test_auc_pr": 0.9892285775739964, "test_precision": 0.9918268168765186, "test_recall": 0.988333700198107, "test_specificity": 0.9951633986928105, "test_errors": 90, "cm": {"tn": 7613, "fp": 37, "fn": 53, "tp": 4490}, "train_f1": 1.0, "train_test_gap": 0.009922822491730932, "floor_f1_test": 0.5429015296367113, "test_f1_fixed_frozen_params": 0.9903083700440528, "elapsed_min": 78.43192213376363, "n_trials": 100, "cores": 2, "smoke": false}

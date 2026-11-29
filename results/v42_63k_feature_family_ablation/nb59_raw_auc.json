@@ -1,0 +1,40 @@
+{
+ "A0_full": {
+  "calibration": "isotonic",
+  "reproduced_max_abs_dev": 0.0,
+  "test_auc_raw": 0.999617770066424,
+  "test_auc_calibrated": 0.9939392500708552,
+  "n_unique_calibrated_test": 73,
+  "n_unique_raw_test": 12193
+ },
+ "A1_no_freq": {
+  "calibration": "isotonic",
+  "reproduced_max_abs_dev": 0.0,
+  "test_auc_raw": 0.9994997115435799,
+  "test_auc_calibrated": 0.9911179736404062,
+  "n_unique_calibrated_test": 9,
+  "n_unique_raw_test": 12193,
+  "delta_auc_raw_vs_A0": -0.00011805852284418883,
+  "delong_p_raw": 0.09502525682703868
+ },
+ "A2_no_meta": {
+  "calibration": "platt",
+  "reproduced_max_abs_dev": 5.551115123125783e-16,
+  "test_auc_raw": 0.9994408693112582,
+  "test_auc_calibrated": 0.9994408693112582,
+  "n_unique_calibrated_test": 12192,
+  "n_unique_raw_test": 12192,
+  "delta_auc_raw_vs_A0": -0.00017690075516596515,
+  "delong_p_raw": 0.02684310959924699
+ },
+ "A3_no_meta_no_freq": {
+  "calibration": "isotonic",
+  "reproduced_max_abs_dev": 0.0,
+  "test_auc_raw": 0.9987298134456658,
+  "test_auc_calibrated": 0.990471097529921,
+  "n_unique_calibrated_test": 131,
+  "n_unique_raw_test": 12193,
+  "delta_auc_raw_vs_A0": -0.0008879566207582457,
+  "delong_p_raw": 2.490347802175684e-06
+ }
+}

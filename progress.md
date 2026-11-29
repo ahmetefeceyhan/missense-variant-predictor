@@ -2521,3 +2521,26 @@ Soru: NB56'nın "KESİN sızıntı" dediği sütunlar etiketi gerçekten kodluyo
 **Regime A H1–H8 kanıtları (makale Tablo 3a, kaynak dosyalarla doğrulandı):** H1 NB36 pooled BalBag_XGB 0.603 vs CatBoost 0.577/LGBM 0.568; H2 NB14 M3 0.9210 vs M1 0.9165 (12 koşu ort., train-dengesi F1, `v4_stacking/panel_results.csv`); H3 NB39 S1_6040/balbag 0.638 vs S4_weighted/lgbm 0.592; H4 NB16 stack_lr 0.638 vs stack_gbm 0.566 (3 panel ort., with_fe, f1_8020); H5 NB38 ağaç çiftleri 0.90–0.94, heterojen ort. 0.754, V1_calib 0.6165 vs best single rf 0.6087; H6 NB16 FE farkı (8 model ort.) CFTR +0.069 / KANSER +0.015 / PAH −0.003, NB36 MASTER −0.012; H7 feature-depth MASTER top-200 0.8935 vs all 0.8793 (train-dağılımı) ve NB41 0.568 vs 0.558 (%80/20, gürültü bandında); H8 NB16 KANSER with_fe dnn_ft 0.7046 vs catboost 0.6894, NB38 MASTER mlp 0.509 vs rf 0.609.
 
 **Çıktılar:** `notebooks/58_63k_ditto_paired_test.ipynb`, `results/v41_63k_ditto_paired/` (nb58_summary.json, nb58_paired_predictions.csv, nb58_summary.png), `reports/nb58_ditto_paired_report.pdf`.
+
+## ✅ NB59 — Feature-Family Ablasyonu (frekanssız / meta'sız / ikisi de yok), kol başına reçete yeniden türetildi (2026-11-29)
+
+**Danışman isteği.** Her kol için reçete yalnızca train'de baştan türetildi: train-only XGB top-200 → Optuna 100 deneme (NB53 uzayı, 5-fold F1@0.5) → OOF kalibrasyon (ECE-min) + F1-max eşik → train'de final fit → test bir kez. Colab (8 vCPU, 55 GB), 4 kol paralel, kol başına 78–119 dk. Kod: `scripts/nb59_family_ablation.py`, `notebooks/59_63k_feature_family_ablation_colab.ipynb`. Sonuç: `results/v42_63k_feature_family_ablation/`, `reports/nb59_feature_family_ablation_report.pdf`.
+
+Aileler: frekans = 159 sütun (gnomad/allofus/alfa/hgdp/1000G/uk10k/esp6500/abraom/regeneron önekleri); meta blok = NB50 `meta_score+rankscore+pred` = 63 sütun. Floor F1 (test) = 0.5429.
+
+| Kol | Havuz | CV F1@τ (sd) | Gen-gruplu F1 | Test F1 | Hata | Ham AUC | McNemar p (vs A0) | DeLong p (ham) | Frozen-param F1 |
+|---|---|---|---|---|---|---|---|---|---|
+| A0 full | 484 | 0.9902 (0.0012) | 0.9887 | 0.9901 | 90 | 0.9996 | – | – | 0.9903 |
+| A1 frekanssız | 325 | 0.9885 (0.0012) | 0.9865 | 0.9887 | 102 | 0.9995 | 0.096 (28 vs 16) | 0.095 | 0.9889 |
+| A2 meta'sız | 421 | 0.9883 (0.0009) | 0.9826 | 0.9877 | 112 | 0.9994 | 0.020 (52 vs 30) | 0.027 | 0.9882 |
+| A3 meta+frekans yok | 262 | 0.9824 (0.0012) | 0.9757 | 0.9825 | 159 | 0.9987 | 1.3e-10 (94 vs 25) | 2.5e-6 | 0.9821 |
+
+**Bulgular.**
+- Tek aileyi çıkarmak az maliyetli (A1 −0.0013, A2 −0.0024 F1); iki aile birlikte çıkınca −0.0076 F1, hata 90→159 (+%77). Aileler birbirinin yerini tutuyor (redundancy).
+- A0, frozen modeli yeniden üretti (90 hata, F1 0.9901) — farklı Optuna parametreleriyle bile.
+- Her kolda frozen hiperparametre ≈ yeniden tuning (fark ≤ 0.0005) → kol başına tuning sonucu değiştirmedi.
+
+**⚠️ Kalibrasyon artefaktı (AUC).** Isotonic, train tahminlerine (train F1 ≈ 1.0) fit edildiği için test skorlarını az sayıda basamağa indiriyor (A0: 73, A1: 9 farklı değer); eşit skorlar AUC'yi yapay düşürüyor (A0 kalibre 0.9939 vs ham 0.9996). A2 Platt seçtiği için etkilenmedi → kalibre AUC'lerle kollar arası DeLong kalibrasyon farkını ölçüyordu. Düzeltme: DeLong artık ham skorda (`scripts/nb59_raw_auc.py`; yeniden fit kaydedilmiş skorları birebir üretti, sapma 0). Worker ve Cell 6 ham skoru da kaydedip kullanacak şekilde güncellendi. F1/hata/McNemar eşiklenmiş tahminde olduğu için etkilenmez.
+- **Aynı artefakt NB58'i etkiliyor:** frozen model kalibre AUC 0.9976 vs DITTO 0.9974 (DeLong p=0.552); **ham skorla 0.9997 vs 0.9974, DeLong p=2.5e-9** (`scripts/nb58_raw_auc_check.py`, `results/v41_63k_ditto_paired/nb58_raw_score_check.json`). Makaledeki "ranked almost identically" ifadesi kalibrasyon basamaklarına dayanıyor — danışmana iletilecek.
+
+**⚠️ Meta tanımı eksik.** NB50 meta listesi skor/rankscore/pred sütunlarını kapsıyor ama aynı araçların ACMG eşik türevlerini (`*__pp3_pathogenic`, `*__bp4_benign`) ve bazı `_pred` sütunlarını kapsamıyor: aynı 36 araçtan 74 sütun havuzda kaldı. A2/A3'ün en önemli feature'ları `metarnn__bp4_benign`, `metarnn__pp3_pathogenic`, `bayesdel__bayesdel_addAF_pred`, `revel__*` → A2/A3 "meta'sız" değil, "meta skorları eşiklenmiş halde". A1 de tamamen frekanssız değil (BayesDel-addAF, MetaRNN, ClinPred frekansı içsel kullanır). Araç-önekiyle genişletilmiş tanım ile yeniden koşu açık karar.

@@ -1,0 +1,21 @@
+{
+ "n": 12193,
+ "n_unique_model_calibrated": 280,
+ "n_unique_model_raw": 12180,
+ "n_unique_ditto": 4006,
+ "calibrated": {
+  "auc_model": 0.9976238528282397,
+  "auc_ditto": 0.9973562861199949,
+  "auc_diff": 0.000267566708244793,
+  "delong_p": 0.5524359692955867,
+  "auc_pr_model": 0.9957326815932476
+ },
+ "raw": {
+  "auc_model": 0.9996785113634565,
+  "auc_ditto": 0.9973562861199949,
+  "auc_diff": 0.0023222252434615953,
+  "delong_p": 2.524108313687544e-09,
+  "auc_pr_model": 0.9994888403836892
+ },
+ "auc_pr_ditto": 0.9948462397006016
+}

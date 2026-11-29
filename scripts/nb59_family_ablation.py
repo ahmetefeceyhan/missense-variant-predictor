@@ -308,6 +308,9 @@ def run_arm(ctx, arm, work_dir, n_trials, cores, log=print):
     trm = compute_all_metrics(y_train.values, (p_tr >= thr).astype(int), p_tr)
     tn, fp, fn, tp = confusion_matrix(y_test, pred).ravel()
     np.save(os.path.join(work_dir, f'{arm}__test_proba.npy'), p_te)
+    # Ham skor da saklanir: isotonic, train tahminine fit edilince esit-skor basamaklari uretir ve
+    # kalibre skordaki AUC'yi yapay olarak dusurur (bkz. scripts/nb59_raw_auc.py). DeLong ham skorda yapilir.
+    np.save(os.path.join(work_dir, f'{arm}__test_proba_raw.npy'), p_te_raw)
 
     # Ucuz referans: frozen hiperparametre + frozen esik (yeniden tuning yok)
     rv2 = ctx['recipe_v2']
@@ -320,6 +323,7 @@ def run_arm(ctx, arm, work_dir, n_trials, cores, log=print):
            'best_params': best, 'optuna_best_cv_f1': float(study.best_value),
            'cv_f1_mean_at_0.5': cv_mean, 'cv_f1_sd_at_0.5': cv_sd, **ck3,
            'test_f1': tm['f1'], 'test_mcc': tm['mcc'], 'test_auc_roc': tm['auc_roc'], 'test_auc_pr': tm['auc_pr'],
+           'test_auc_roc_raw': float(roc_auc_score(y_test, p_te_raw)),
            'test_precision': tm['precision'], 'test_recall': tm['recall'], 'test_specificity': tm['specificity'],
            'test_errors': int(fp + fn), 'cm': {'tn': int(tn), 'fp': int(fp), 'fn': int(fn), 'tp': int(tp)},
            'train_f1': trm['f1'], 'train_test_gap': trm['f1'] - tm['f1'], 'floor_f1_test': ctx['floor_test'],
