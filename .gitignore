@@ -24,3 +24,27 @@ catboost_info/
 # kaynaklanan sisirilmis boyut; GitHub'in 50MB limitini asiyor. Yerelde
 # notebooks/54_63k_final.ipynb calistirilarak yeniden uretilebilir.
 models/v31_63k/nb54_cat_encoder.joblib
+# Yerel Python ortami
+.venv/
+
+# Makale taslaklari ve surum diff'leri - kod arsivine (GitHub/Zenodo) girmez
+reports/draft-paper.pdf
+reports/paper_*.md
+reports/*.docx
+results/v40_63k_idcols_dedup/v6_v7_worddiff.txt
+*Missense*Paper*
+
+# Ic calisma notlari / yarisma basvuru belgeleri - arsive girmez
+CLAUDE.md
+progress.md
+to-do.md
+reports/claude_report.md
+reports/proje_sunus_raporu_taslak.md
+reports/advisor_report.pdf
+
+# Yarisma verisinden turetilmis satir-duzeyi (Variant_ID + etiket) ciktilar -
+# paylasim izni belirsiz oldugu icin repoya konmaz
+results/v12_optimization/g3_pah_label_noise.csv
+
+# Dedup oncesi eski sonuclarin yerel arsivi
+results/_archive_pre_idcols_drop_2026-10-22/

@@ -1,0 +1,38 @@
+{
+  "upload_type": "software",
+  "title": "missense-variant-predictor: code for leakage auditing and pathogenicity prediction of ClinVar missense variants",
+  "description": "Data preparation, leakage audit, ablation, training and evaluation code accompanying the manuscript on missense pathogenicity prediction with OpenCRAVAT-annotated ClinVar variants (Regime B) and an anonymized disease-panel collection (Regime A).",
+  "creators": [
+    {
+      "name": "Ceyhan, Ahmet Efe",
+      "affiliation": "Hacettepe University",
+      "orcid": "0009-0006-9528-035X"
+    },
+    {
+      "name": "Topcu, Doruk",
+      "affiliation": "Hacettepe University",
+      "orcid": "0009-0008-1946-5859"
+    },
+    {
+      "name": "Akdas, Sahra",
+      "affiliation": "Hacettepe University",
+      "orcid": "0009-0002-4645-2371"
+    },
+    {
+      "name": "Akcapinar Sezer, Ebru",
+      "affiliation": "Hacettepe University",
+      "orcid": "0000-0002-9287-2679"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "missense variants",
+    "pathogenicity prediction",
+    "data leakage",
+    "circularity",
+    "gradient boosting",
+    "OpenCRAVAT",
+    "ClinVar"
+  ],
+  "access_right": "open"
+}
